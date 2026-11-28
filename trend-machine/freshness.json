@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-11-28T15:29:41Z",
- "runStartedAt": "2026-11-28T15:29:41Z",
+ "generatedAt": "2026-11-28T23:40:34Z",
+ "runStartedAt": "2026-11-28T23:40:34Z",
  "cadenceHours": 3,
- "freshUntil": "2026-11-28T19:29:41Z",
- "staleAfter": "2026-11-29T03:29:41Z",
+ "freshUntil": "2026-11-29T03:40:34Z",
+ "staleAfter": "2026-11-29T11:40:34Z",
  "board": {
   "topics": 408,
   "tracked": 300,
-  "confirmed": 11,
-  "singleSource": 289,
-  "newestSighting": "2026-11-28T15:29:40Z"
+  "confirmed": 14,
+  "singleSource": 286,
+  "newestSighting": "2026-11-28T23:40:33Z"
  },
  "laneCounts": {
-  "live": 10,
-  "degraded": 2,
+  "live": 11,
+  "degraded": 1,
   "dead": 2,
   "by-design": 2,
   "retired": 1
@@ -24,7 +24,7 @@
    "label": "Google Trends",
    "state": "live",
    "hits": 10,
-   "lastGoodAt": "2026-11-28T15:28:10Z",
+   "lastGoodAt": "2026-11-28T23:39:49Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -33,7 +33,7 @@
    "label": "Google News",
    "state": "live",
    "hits": 75,
-   "lastGoodAt": "2026-11-28T15:28:12Z",
+   "lastGoodAt": "2026-11-28T23:39:50Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -42,7 +42,7 @@
    "label": "Google News searches",
    "state": "live",
    "hits": 100,
-   "lastGoodAt": "2026-11-28T15:28:27Z",
+   "lastGoodAt": "2026-11-28T23:40:03Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -61,7 +61,7 @@
    "state": "dead",
    "hits": 0,
    "lastGoodAt": "2026-10-24T13:34:52Z",
-   "ageHours": 841.9,
+   "ageHours": 850.1,
    "missesInARow": 1
   },
   {
@@ -69,7 +69,7 @@
    "label": "Hacker News",
    "state": "live",
    "hits": 50,
-   "lastGoodAt": "2026-11-28T15:28:35Z",
+   "lastGoodAt": "2026-11-28T23:40:08Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -78,7 +78,7 @@
    "label": "Mastodon tags",
    "state": "live",
    "hits": 20,
-   "lastGoodAt": "2026-11-28T15:28:35Z",
+   "lastGoodAt": "2026-11-28T23:40:09Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -87,25 +87,25 @@
    "label": "Bluesky trending",
    "state": "live",
    "hits": 10,
-   "lastGoodAt": "2026-11-28T15:28:36Z",
+   "lastGoodAt": "2026-11-28T23:40:09Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
   {
    "id": "charts",
    "label": "Apple charts",
-   "state": "degraded",
-   "hits": 0,
-   "lastGoodAt": null,
-   "ageHours": null,
-   "missesInARow": 2
+   "state": "live",
+   "hits": 30,
+   "lastGoodAt": "2026-11-28T23:40:13Z",
+   "ageHours": 0.0,
+   "missesInARow": 0
   },
   {
    "id": "wiki",
    "label": "Wikipedia most read",
    "state": "live",
    "hits": 15,
-   "lastGoodAt": "2026-11-28T15:29:17Z",
+   "lastGoodAt": "2026-11-28T23:40:13Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -115,7 +115,7 @@
    "state": "dead",
    "hits": 0,
    "lastGoodAt": "2026-10-24T13:38:12Z",
-   "ageHours": 841.9,
+   "ageHours": 850.0,
    "missesInARow": 1
   },
   {
@@ -123,7 +123,7 @@
    "label": "YouTube channels",
    "state": "live",
    "hits": 80,
-   "lastGoodAt": "2026-11-28T15:29:28Z",
+   "lastGoodAt": "2026-11-28T23:40:23Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -132,7 +132,7 @@
    "label": "Streamer news",
    "state": "live",
    "hits": 32,
-   "lastGoodAt": "2026-11-28T15:29:34Z",
+   "lastGoodAt": "2026-11-28T23:40:29Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },
@@ -141,7 +141,7 @@
    "label": "Steam most played",
    "state": "live",
    "hits": 25,
-   "lastGoodAt": "2026-11-28T15:29:40Z",
+   "lastGoodAt": "2026-11-28T23:40:33Z",
    "ageHours": 0.0,
    "missesInARow": 0
   },

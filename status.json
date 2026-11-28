@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-11-28T15:30:56Z",
+ "generated_at": "2026-11-28T23:41:59Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -20,7 +20,7 @@
     [
      "site",
      "ok",
-     "219 ms"
+     "58 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "10.1 h old, limit 50 h"
     ],
     [
      "sources",
@@ -77,11 +77,11 @@
     [
      "site",
      "ok",
-     "404 ms"
+     "274 ms"
     ]
    ],
-   "data_age_h": 1.9,
-   "changed_age_h": 1.9,
+   "data_age_h": 10.1,
+   "changed_age_h": 10.1,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "10.1 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "111 ms"
+     "41 ms"
     ]
    ],
-   "data_age_h": 1.9,
+   "data_age_h": 10.1,
    "changed_age_h": null,
    "sources": [
     {
@@ -178,7 +178,7 @@
     [
      "site",
      "ok",
-     "353 ms"
+     "191 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 106,
+     "fails": 107,
      "items": 0
     },
     {
@@ -247,7 +247,7 @@
     [
      "site",
      "ok",
-     "123 ms"
+     "55 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 106,
+     "fails": 107,
      "items": 0
     },
     {
@@ -269,7 +269,7 @@
      "id": "lane-charts",
      "ok": true,
      "fails": 0,
-     "items": 0
+     "items": 30
     },
     {
      "id": "lane-gtrends",
@@ -340,7 +340,7 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 106,
+     "fails": 107,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 106,
+     "fails": 107,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "10.1 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "408 ms"
+     "360 ms"
     ]
    ],
-   "data_age_h": 1.9,
-   "changed_age_h": 1.9,
+   "data_age_h": 10.1,
+   "changed_age_h": 10.1,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "10.1 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "190 ms"
+     "56 ms"
     ]
    ],
-   "data_age_h": 1.9,
+   "data_age_h": 10.1,
    "changed_age_h": null,
    "sources": [
     {
@@ -496,11 +496,11 @@
     [
      "site",
      "ok",
-     "178 ms"
+     "242 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 12.2,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "bat",
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "183 ms"
+     "58 ms"
     ]
    ],
    "state": "ok"
@@ -548,7 +548,7 @@
     [
      "site",
      "ok",
-     "128 ms"
+     "55 ms"
     ],
     [
      "health",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "144 ms"
+     "92 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "changed_age_h": 8.2,
    "sources": [
     {
      "id": "store",

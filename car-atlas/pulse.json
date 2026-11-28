@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-28T15:30:51Z",
+ "generated_at": "2026-11-28T23:41:55Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-11-28T03:20:32Z",
+ "last_data_change_at": "2026-11-28T23:41:55Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-11-28T15:30:49Z",
-   "last_ok_at": "2026-11-28T15:30:49Z",
+   "checked_at": "2026-11-28T23:41:54Z",
+   "last_ok_at": "2026-11-28T23:41:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,73 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12442,
-   "checked_at": "2026-11-28T15:30:51Z",
-   "last_ok_at": "2026-11-28T15:30:51Z",
+   "checked_at": "2026-11-28T23:41:55Z",
+   "last_ok_at": "2026-11-28T23:41:55Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "2002 Pontiac Firebird Trans Am WS6 Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2002-pontiac-firebird-trans-am-coupe-106/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "15k-Mile 2015 Chevrolet Corvette Z06 Coupe 2LZ Z07 7-Speed",
+   "ref": "https://bringatrailer.com/listing/2015-chevrolet-corvette-z06-coupe-96/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "454-Powered 1969 Chevrolet Camaro Coupe",
+   "ref": "https://bringatrailer.com/listing/1969-chevrolet-camaro-666/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "1999 GMC Sierra 1500 SLT Z71 4×4",
+   "ref": "https://bringatrailer.com/listing/1999-gmc-sierra-1500-10/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "2004 Chevrolet Corvette Coupe Commemorative Edition",
+   "ref": "https://bringatrailer.com/listing/2004-chevrolet-corvette-coupe-44/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "2008 Toyota Tacoma 5-Speed",
+   "ref": "https://bringatrailer.com/listing/2008-toyota-tacoma-22/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "1984 Porsche 911 Carrera Targa",
+   "ref": "https://bringatrailer.com/listing/1984-porsche-911-carrera-targa-89/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "1,641cc-Powered 1977 Volkswagen Type 2 Double Cab Pickup",
+   "ref": "https://bringatrailer.com/listing/1977-volkswagen-type-2-double-cab-pickup-2/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "1992 Ford Mustang LX 5.0 Convertible 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1992-ford-mustang-81/"
+  },
+  {
+   "at": "2026-11-28T23:41:55Z",
+   "kind": "sale",
+   "title": "23k-Mile 2014 Audi TT S Line Competition",
+   "ref": "https://bringatrailer.com/listing/2014-audi-tt-4/"
+  },
   {
    "at": "2026-11-28T03:20:32Z",
    "kind": "sale",
@@ -330,66 +390,6 @@
    "kind": "sale",
    "title": "47k-Mile 1983 Chevrolet Camaro Z28 L69 5-Speed",
    "ref": "https://bringatrailer.com/listing/1983-chevrolet-camaro-z28-11/"
-  },
-  {
-   "at": "2026-11-24T02:14:29Z",
-   "kind": "sale",
-   "title": "44k-Mile 1999 Chevrolet Corvette Fixed Roof Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1999-chevrolet-corvette-coupe-81/"
-  },
-  {
-   "at": "2026-11-24T02:14:29Z",
-   "kind": "sale",
-   "title": "1988 Toyota Supra 5-Speed Ute Conversion",
-   "ref": "https://bringatrailer.com/listing/1988-toyota-supra-51/"
-  },
-  {
-   "at": "2026-11-23T01:39:44Z",
-   "kind": "sale",
-   "title": "1970 Ford Mustang SportsRoof M-Code 351 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1970-ford-mustang-201/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "Euro 1994 BMW M3 Coupe 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1994-bmw-m3-42/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "1994 Mazda RX-7 Project",
-   "ref": "https://bringatrailer.com/listing/1994-mazda-rx-7-us-can-56/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "Supercharged 1996 Toyota Land Cruiser FZJ80",
-   "ref": "https://bringatrailer.com/listing/1996-toyota-land-cruiser-fzj80-174/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "1988 Porsche 911 Carrera Coupe G50",
-   "ref": "https://bringatrailer.com/listing/1988-porsche-911-carrera-coupe-99/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "1990 Toyota Land Cruiser FJ62",
-   "ref": "https://bringatrailer.com/listing/1990-toyota-land-cruiser-fj62-112/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "16k-Mile 2021 Toyota Land Cruiser URJ200 Heritage Edition",
-   "ref": "https://bringatrailer.com/listing/2021-toyota-land-cruiser-81/"
-  },
-  {
-   "at": "2026-11-22T19:33:46Z",
-   "kind": "sale",
-   "title": "24k-Mile 2015 Porsche 911 Turbo S Coupe",
-   "ref": "https://bringatrailer.com/listing/2015-porsche-911-turbo-s-coupe-8-2/"
   }
  ]
 }

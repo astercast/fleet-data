@@ -1,7 +1,37 @@
 {
  "format": "wire/1",
- "generated_at": "2026-11-28T15:28:07Z",
+ "generated_at": "2026-11-28T23:39:47Z",
  "items": [
+  {
+   "id": "hf-timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU",
+   "at": "2026-11-28T21:57:48Z",
+   "model": "timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU",
+   "title": "New text-to-video model listed on Hugging Face: timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU",
+   "url": "https://huggingface.co/timmyboy26/LTX-Video-2B-0.9.8-distilled-LiteRT-NPU",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-YongYong/causal-hit-hard-centroid-14k",
+   "at": "2026-11-28T20:38:25Z",
+   "model": "YongYong/causal-hit-hard-centroid-14k",
+   "title": "New text-to-video model listed on Hugging Face: YongYong/causal-hit-hard-centroid-14k",
+   "url": "https://huggingface.co/YongYong/causal-hit-hard-centroid-14k",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-wongteE/Qwen3.5-9B-Minimax-H3",
+   "at": "2026-11-28T16:00:53Z",
+   "model": "wongteE/Qwen3.5-9B-Minimax-H3",
+   "title": "New text-to-video model listed on Hugging Face: wongteE/Qwen3.5-9B-Minimax-H3",
+   "url": "https://huggingface.co/wongteE/Qwen3.5-9B-Minimax-H3",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-freellmclaude/Wan2.2-TI2V-5B",
    "at": "2026-11-28T15:20:08Z",
@@ -1469,36 +1499,6 @@
    "title": "New arXiv paper: SPARC: Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation",
    "url": "http://arxiv.org/abs/2611.34064v1",
    "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-11-25",
-   "at": "2026-11-25T08:19:07+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-11-25",
-   "at": "2026-11-25T08:19:06+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Lyria 3 Pro-2026-11-25",
-   "at": "2026-11-25T08:19:04+00:00",
-   "model": "Lyria 3 Pro",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
-   "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
