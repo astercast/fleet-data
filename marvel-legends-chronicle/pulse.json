@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-28T13:33:58Z",
+ "generated_at": "2026-11-29T13:44:53Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-11-28T13:33:58Z",
+ "last_data_change_at": "2026-11-29T13:44:53Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-11-28T13:33:54Z",
-   "last_ok_at": "2026-11-28T13:33:54Z",
+   "checked_at": "2026-11-29T13:44:49Z",
+   "last_ok_at": "2026-11-29T13:44:49Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-11-28T13:33:58Z",
-   "last_ok_at": "2026-11-28T13:33:58Z",
+   "checked_at": "2026-11-29T13:44:53Z",
+   "last_ok_at": "2026-11-29T13:44:53Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-11-28T13:33:58Z",
-   "last_ok_at": "2026-11-28T13:33:58Z",
+   "checked_at": "2026-11-29T13:44:53Z",
+   "last_ok_at": "2026-11-29T13:44:53Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,43 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 60,
-   "checked_at": "2026-11-28T13:33:58Z",
-   "last_ok_at": "2026-11-28T13:33:58Z",
+   "checked_at": "2026-11-29T13:44:52Z",
+   "last_ok_at": "2026-11-29T13:44:52Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-29T13:44:53Z",
+   "kind": "story",
+   "title": "Marvel Legends Series Cyber Monday Deals launch on Amazon - Flickering Myth",
+   "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWhpMWxGTXEyZ3IzLXkzdjhVTlFvRFA0RjdUeFJhXy1MXzQ3aUV1em9QXzZxbzQxbjVNTWRXc1RrS29yd1JMUDlhQzFKbDJvVWduNjR1SkFLZDE5UTd3QmF5RDRzbFp0dWcyVy04c3JWRnZMSlZ4alJHOTNuV0RhQUlhRDM4SEtkMlFTbTBCTlg2TFU?oc=5"
+  },
+  {
+   "at": "2026-11-29T13:44:53Z",
+   "kind": "story",
+   "title": "Avengers, Assemble! These Black Friday Marvel Deals Are Going Fast - Men's Journal",
+   "ref": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQk5VSmJZMWxkOVJ0VS1GTjV4d2w0b2tJcko4RUswcjdLMmtTY1JCeWpDdUtSQXR0Y0FaQU0yejNKRlAtQkgxUDZJQUx5UUlaNGtMY21xanZEd2F5UUxOVXppZlY2cl92ZHhNaXB6YmthTHBUU0RIRHZxVU05UWFWLWJsaUpHSmhMOVlZQnFESQ?oc=5"
+  },
+  {
+   "at": "2026-11-29T13:44:53Z",
+   "kind": "story",
+   "title": "Star Wars: The Black Series Cyber Monday Deals launch on Amazon - Flickering Myth",
+   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNG9rWk5JbUhJdjJhTl9tbnBIN0ozQ2laOC1YekcwQXZGNm92eFJuOFpoVnhVSGlZOWhFaWl3WVEtOUQxb3VpWHhlQWJ3ckVmUE9xS2dRMUVfRVU5OFpwVVhZdjlhRmRJMWh4eXJwVVk1MGNmWnBwSS1hcTg3clA5VUUwUXY0ZDB2QTJDSThpRG1vWG9wYXlyTkh3?oc=5"
+  },
+  {
+   "at": "2026-11-29T13:44:53Z",
+   "kind": "story",
+   "title": "Marvel Legends Preorders with Exclusive Magic The Gathering Cards - Toy Habits",
+   "ref": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODU4MGVPSHBOLWM2MGtaXy0tdmlQdGY0dHZKUnVadzhobkczeDREUGlDRG9jcDEyU0wwSWFkbjE3WnNuOGZ4cEVLbDcxNHJScVFGVlo5aG9vaHVsblN3b0otRUExa3NPazJaZXVSQlpyMVlNdjE2V3lsZEw0TkZHdWQ5bi05dXdkUGJQTTBoTHhjZw?oc=5"
+  },
+  {
+   "at": "2026-11-29T13:44:53Z",
+   "kind": "story",
+   "title": "Marvel Legends Deathbird and Gladiator review (2025) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91b2JYb2U0RzlXTVhaS1JHZGhJdHZnS2E1bGZ5RWZ4MzJ0TDlzc3VJdUJKVWtfdThiMEQweGZPWHNNM1o0MEw2U0J3UjVteWF3TWgxVW1FSHY4VE9FTVc3UVRGc0VTWHR1YzV2dFNPX3l0ZGpHS1dhcE9Yc1ctVVU?oc=5"
+  },
   {
    "at": "2026-11-28T13:33:58Z",
    "kind": "story",
@@ -382,36 +412,6 @@
    "kind": "story",
    "title": "WWII Ghost Rider joins Hasbro's Marvel Legends Series with Hellhunters figure & motorcycle set - Flickering Myth",
    "ref": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWo5T2dkZFVlU3JIMTlOams2ekhBa0U3UENfNnc2eDFScmhZU0diLUJRSDhIMUJEQnNpTk10NzRVYUl0eXZuVVdKYnZaZDZOSW1hRWhNVFVlS05uclpHVkE0V2FWT2RfOU5PMXhXaXhVR0hob00wa0pLcG11WWRjOXJxRWpUdmg2VUkwQ2hhYThrdkRKTWxSR0ZyNnFKbmthSDJlUklxZ1c0UDFnNE5CdFVhOWxTOWIyUzRNdmU3Ukg1LVl5YnVCczRSaWItYWMzNEdKRA?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "New Marvel Legends and More Hasbro Reveals From New York Comic Con 2018 - Marvel.com",
-   "ref": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWm45X2FGYWktbS1XUlV5OXdPSXF0UWpzekpKOWRPdkpxUmRJMFczX3pYa01JdW9tdUY1d1JNOUxuVF9NODBMZFdtZExXcktTV3ZfRlVyalp1Q29oMHBKdmxxOEJ3NEVKYnFwVXpoR1BYVHZJTjFKb0hDWmFzMWlYd09HMW1XWHFYUjNvYXM1QW5yX1d0SERWbVZDSkJnclo1?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Marvel Legends 'Black Panther' Wave 2 Figures Now Available for Pre-Order - Marvel.com",
-   "ref": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbGYxMTlKSDJlNkhxR3BiSnhPbU9CcUdoMk5NRzJDYWg2MVJlTjZ1SGlDMktCQ2dRSDNjeEUtcVFCOU1IT3NTVlRodVVzWXROb29QQVlvcHBTMklEXzdNY1RrS0tLd29GbFFLOHh6cFEtTDVxQmtTWnZHaElsYTBIczUxWVdfZ1Z1b0Ztd3Q2ekpIeXVWU1FoajlFa2tRM0dRby1sTVNGNUZKZHBS?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Marvel Legends Doctor Doom, WWII Ghost Rider: when preorders open - Pirates and Princesses",
-   "ref": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnBMUzNnTE5wZUZaQ3JIVXp3dHVlM1RFenVhMnd4YTFKTm0zNXFsTzY3TEFlcFRLSy00QzVjT1pxX3MzNVZPQ1pGVXlYZU5qWWJkRzRLZHNpV1Fzd1lNM3dnUUtLUnNOWThMelF2RkRDcVl1aC02YWt3OXl3ZzEwbV9vdk00ZVRFRFViT1FSRmdrWGh4dXo3LUdMSERyZw?oc=5"
-  },
-  {
-   "at": "2026-11-16T13:07:48Z",
-   "kind": "story",
-   "title": "Marvel Legends Maximum Series Thor Unboxing and Figure Review - YouTube",
-   "ref": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44c3VzQmxic242MzdndnliSFU2UXB3N01ZVFhXdW1NZFhQNkUwRnpobWtsMXBhRlRldUo5b1hoZkM2ZTA1REpSTWQ0cVlIUUUzWDRSdHJrQ19WN0ZB?oc=5"
-  },
-  {
-   "at": "2026-11-15T12:14:23Z",
-   "kind": "story",
-   "title": "Marvel legends assemble to inspire next generation of engineering super heroes! - GOV.UK",
-   "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDk2S0dQVDhPOHZ6RFVYa0lLWmJCcEVublA4WFZzNmJLbFpEWTZhWkVIdFFpdGFXdTFlM0VPeE5ScDVrVFdjaDR4QTZ5SWRSMzhOOTF1bzhzQUV0NmRfU20tMEVnN013dzlJSVR4NjRpazJKcXd2MUZ6UkdkRV9RUVJ2WnpqNFFteEpSUXpDTXZfVFlMT2V1Q0tBYThKYzR1bFlCY1pIMGxILUgyODZDdTlGdw?oc=5"
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-28T13:35:04Z",
+ "generated_at": "2026-11-29T13:45:58Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-11-28T13:34:02Z",
+ "last_data_change_at": "2026-11-29T13:44:55Z",
  "sources": [
   {
    "id": "commons-photo-scout",
    "label": "Wikimedia Commons photo scout",
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
-   "items": 272,
-   "checked_at": "2026-11-28T13:35:04Z",
-   "last_ok_at": "2026-11-28T13:35:04Z",
+   "items": 325,
+   "checked_at": "2026-11-29T13:45:58Z",
+   "last_ok_at": "2026-11-29T13:45:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-11-28T13:34:03Z",
-   "last_ok_at": "2026-11-28T13:34:03Z",
+   "checked_at": "2026-11-29T13:44:56Z",
+   "last_ok_at": "2026-11-29T13:44:56Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-11-28T13:34:01Z",
-   "last_ok_at": "2026-11-28T13:34:01Z",
+   "checked_at": "2026-11-29T13:44:55Z",
+   "last_ok_at": "2026-11-29T13:44:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-28T13:34:03Z",
-   "last_ok_at": "2026-11-28T13:34:03Z",
+   "checked_at": "2026-11-29T13:44:55Z",
+   "last_ok_at": "2026-11-29T13:44:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-28T13:34:02Z",
-   "last_ok_at": "2026-11-28T13:34:02Z",
+   "checked_at": "2026-11-29T13:44:55Z",
+   "last_ok_at": "2026-11-29T13:44:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-28T13:34:02Z",
-   "last_ok_at": "2026-11-28T13:34:02Z",
+   "checked_at": "2026-11-29T13:44:55Z",
+   "last_ok_at": "2026-11-29T13:44:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,199 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-11-28T13:34:00Z",
-   "last_ok_at": "2026-11-28T13:34:00Z",
+   "checked_at": "2026-11-29T13:44:54Z",
+   "last_ok_at": "2026-11-29T13:44:54Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-29T13:44:55Z",
+   "kind": "post",
+   "title": "Free Printable Gingerbread Man I Spy Game",
+   "ref": "https://littlebinsforlittlehands.com/printable-gingerbread-man-game-christmas-activity/"
+  },
+  {
+   "at": "2026-11-29T13:44:55Z",
+   "kind": "post",
+   "title": "Fizzing Gingerbread Man Science Experiment",
+   "ref": "https://littlebinsforlittlehands.com/gingerbread-man-chemistry-experiment-science/"
+  },
+  {
+   "at": "2026-11-29T13:44:58Z",
+   "kind": "photo-candidate",
+   "title": "Silent Beat March",
+   "ref": "https://commons.wikimedia.org/wiki/File:Sehitlik_(9).jpg"
+  },
+  {
+   "at": "2026-11-29T13:44:59Z",
+   "kind": "photo-candidate",
+   "title": "Silent Count to Twenty",
+   "ref": "https://commons.wikimedia.org/wiki/File:1811_Birth_of_Napoleon_II_Medal_(46548670864).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:01Z",
+   "kind": "photo-candidate",
+   "title": "Rose, Thorn, Bud",
+   "ref": "https://commons.wikimedia.org/wiki/File:Every_rose_must_have_its_thorn_(NYPL_Hades-447664-1153760).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:02Z",
+   "kind": "photo-candidate",
+   "title": "One-Word Weather Report",
+   "ref": "https://commons.wikimedia.org/wiki/File:DGJ_8388_-_Leaving_the_Island_(4931006506).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:04Z",
+   "kind": "photo-candidate",
+   "title": "Tense and Release",
+   "ref": "https://commons.wikimedia.org/wiki/File:A_tense_moment_of_dialogue_in_the_Al-Bushiya_play_at_the_2012_Gulf_Theater_Festival.png"
+  },
+  {
+   "at": "2026-11-29T13:45:06Z",
+   "kind": "photo-candidate",
+   "title": "Crumple and Toss",
+   "ref": "https://commons.wikimedia.org/wiki/File:%22This_is_the_cow_with_the_crumpled_horn,%22_that_tossed_the_dog_that_barked_so_long_at_the_maiden_who_came_with_the_merry_song_-_%22%27Tis_Williams%27_%27Brightness%27_I_use_each_morn.%22_-_DPLA_-_3f6b7262ee851304c6b04b5791349189_(page_1).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:08Z",
+   "kind": "photo-candidate",
+   "title": "Hand Squeeze Pass",
+   "ref": "https://commons.wikimedia.org/wiki/File:Fjalls%C3%A1rl%C3%B3n_Glacier_Lagoon.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:09Z",
+   "kind": "photo-candidate",
+   "title": "Gratitude Minute",
+   "ref": "https://commons.wikimedia.org/wiki/File:At_Cape_Town_(MP)_2018_008.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:11Z",
+   "kind": "photo-candidate",
+   "title": "Finger Count Breathing",
+   "ref": "https://commons.wikimedia.org/wiki/File:Chinese_Qigong_practice,_from_early_C20_illustrated_MS_Wellcome_L0039767.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:14Z",
+   "kind": "photo-candidate",
+   "title": "Appreciation Web",
+   "ref": "https://commons.wikimedia.org/wiki/File:2017_Retiree_Appreciation_Day_01.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:16Z",
+   "kind": "photo-candidate",
+   "title": "Human Machine",
+   "ref": "https://commons.wikimedia.org/wiki/File:Human_Machine.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:19Z",
+   "kind": "photo-candidate",
+   "title": "Helping Hands Pledge",
+   "ref": "https://commons.wikimedia.org/wiki/File:2017_Unsung_Hero_Awards_Program_and_thanks_from_Sec_Perdue_(20170504-OSEC-LSC-0094).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:20Z",
+   "kind": "photo-candidate",
+   "title": "Shout-Out Sixty",
+   "ref": "https://commons.wikimedia.org/wiki/File:He_Bossed_The_Court_in_The_Jersey_Journal_Jersey_City,_New_Jersey_on_February_21,_1890.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:23Z",
+   "kind": "photo-candidate",
+   "title": "Word of the Day Vote",
+   "ref": "https://commons.wikimedia.org/wiki/File:2022-Climate-Strike-4-52772_(52021921177).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:24Z",
+   "kind": "photo-candidate",
+   "title": "Window Weather Sketch",
+   "ref": "https://commons.wikimedia.org/wiki/File:Ahrends_bruno_buehnenhalle_schule_am_meer_1929.png"
+  },
+  {
+   "at": "2026-11-29T13:45:27Z",
+   "kind": "photo-candidate",
+   "title": "Puddle Poetry",
+   "ref": "https://commons.wikimedia.org/wiki/File:Reflections_(2743908622).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:29Z",
+   "kind": "photo-candidate",
+   "title": "Chalk Number Dash",
+   "ref": "https://commons.wikimedia.org/wiki/File:HOARD_(FindID_437360).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:32Z",
+   "kind": "photo-candidate",
+   "title": "Leaf Catch",
+   "ref": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_SNOW_AND_LEAF_CATCH,_EAST_ELEVATION_-_Rogers_Locomotive_and_Machine_Works,_Millwright_Shop,_Spruce_and_Market_Streets,_Paterson,_Passaic_County,_NJ_HAER_NJ,16-PAT,20-C-1.tif"
+  },
+  {
+   "at": "2026-11-29T13:45:34Z",
+   "kind": "photo-candidate",
+   "title": "Mini-Me Flag",
+   "ref": "https://commons.wikimedia.org/wiki/File:At_Chicago_2024_009.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:35Z",
+   "kind": "photo-candidate",
+   "title": "Gratitude Chain",
+   "ref": "https://commons.wikimedia.org/wiki/File:CafeGratitude_storefront.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:36Z",
+   "kind": "photo-candidate",
+   "title": "Gravity Drop Race",
+   "ref": "https://commons.wikimedia.org/wiki/File:My_Space_Travel_Dreams_(7659357718).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:39Z",
+   "kind": "photo-candidate",
+   "title": "Feel the Hum",
+   "ref": "https://commons.wikimedia.org/wiki/File:Hum_Hum_Waterfall_(1).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:41Z",
+   "kind": "photo-candidate",
+   "title": "Season Sort Sprint",
+   "ref": "https://commons.wikimedia.org/wiki/File:The_compleat_fisher_Fleuron_T117088-1.png"
+  },
+  {
+   "at": "2026-11-29T13:45:42Z",
+   "kind": "photo-candidate",
+   "title": "Weather Compare",
+   "ref": "https://commons.wikimedia.org/wiki/File:Journal_entry_of_John_Murray_comparing_weather_and_diseases_Wellcome_L0041518.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:44Z",
+   "kind": "photo-candidate",
+   "title": "Season Stretch",
+   "ref": "https://commons.wikimedia.org/wiki/File:Home_Stretch_poster.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:46Z",
+   "kind": "photo-candidate",
+   "title": "Celebration Circle",
+   "ref": "https://commons.wikimedia.org/wiki/File:Celebration_Circle,_JUMP.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:47Z",
+   "kind": "photo-candidate",
+   "title": "Thank-You Sprint",
+   "ref": "https://commons.wikimedia.org/wiki/File:1960_Alfa_Romeo_SZ_-_Sarah_Stierch.jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:50Z",
+   "kind": "photo-candidate",
+   "title": "Decorate-a-Witch-Hat",
+   "ref": "https://commons.wikimedia.org/wiki/File:Age_and_Folly,_or_the_Beauties._(BM_1877,1013.867).jpg"
+  },
+  {
+   "at": "2026-11-29T13:45:54Z",
+   "kind": "photo-candidate",
+   "title": "Spiderweb Weight Bridge",
+   "ref": "https://commons.wikimedia.org/wiki/File:Steve_Miller%27s_ca.1983_Modulus_Monocoque_Flight_6,_John_Entwistle_(The_Who)%27s_ca.1976_Alembic_8-String_Custom_Explorer_(serial_no._MINE)_-_Play_It_Loud._MET_(2019-05-13_19.32.43_by_Eden,_Janine_and_Jim).jpg"
+  },
   {
    "at": "2026-11-28T13:34:02Z",
    "kind": "post",
@@ -115,234 +301,6 @@
    "kind": "post",
    "title": "Easy Pine Cone Bird Feeder Craft for Kids",
    "ref": "https://kidsactivitiesblog.com/25329/pine-cone-bird-feeder/"
-  },
-  {
-   "at": "2026-11-28T13:34:03Z",
-   "kind": "post",
-   "title": "Easy Paper Plate Minion Craft",
-   "ref": "https://kidsactivitiesblog.com/109941/easy-paper-plate-minion-craft/"
-  },
-  {
-   "at": "2026-11-28T13:34:03Z",
-   "kind": "post",
-   "title": "Free Christmas Coloring Book: ‘Twas the Night Before Christmas",
-   "ref": "https://kidsactivitiesblog.com/177344/twas-the-night-before-christmas-coloring-book/"
-  },
-  {
-   "at": "2026-11-28T13:34:03Z",
-   "kind": "post",
-   "title": "Free Printable December Calendar",
-   "ref": "https://kidsactivitiesblog.com/248389/december-calendar/"
-  },
-  {
-   "at": "2026-11-28T13:34:03Z",
-   "kind": "post",
-   "title": "Chalk Hydro Dipping Art Project for Kids",
-   "ref": "https://kidsactivitiesblog.com/288092/chalk-hydro-dipping-art/"
-  },
-  {
-   "at": "2026-11-28T13:34:19Z",
-   "kind": "photo-candidate",
-   "title": "Thank-You Cards for School Staff",
-   "ref": "https://commons.wikimedia.org/wiki/File:Ami_Bera_visits_local_elementary_schools_-_Feb_12_20.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:20Z",
-   "kind": "photo-candidate",
-   "title": "Turkey Code Feathers",
-   "ref": "https://commons.wikimedia.org/wiki/File:Mark_Bluestone_of_the_New_Town_Eagle_Feather_Dancers_(754d12e5-5f3e-4d91-a15f-68bf5f882e8e).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:22Z",
-   "kind": "photo-candidate",
-   "title": "Cornucopia Catch",
-   "ref": "https://commons.wikimedia.org/wiki/File:Print,_satirical_print_(BM_1850,1109.15).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:23Z",
-   "kind": "photo-candidate",
-   "title": "Thanksgiving Table Build",
-   "ref": "https://commons.wikimedia.org/wiki/File:Thanksgiving_Dinner_Table,_Broward_County_Florida,_1971_01.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:27Z",
-   "kind": "photo-candidate",
-   "title": "Stocking Holder Build",
-   "ref": "https://commons.wikimedia.org/wiki/File:Barbara_Stocking_WES.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:29Z",
-   "kind": "photo-candidate",
-   "title": "Gift Conveyor Design",
-   "ref": "https://commons.wikimedia.org/wiki/File:Mural-Ariel-Rios-Crimi-1.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:30Z",
-   "kind": "photo-candidate",
-   "title": "Reindeer Grid Coding",
-   "ref": "https://commons.wikimedia.org/wiki/File:Tunguska_explosion_effect_circles_1.png"
-  },
-  {
-   "at": "2026-11-28T13:34:33Z",
-   "kind": "photo-candidate",
-   "title": "Story Gift Pass",
-   "ref": "https://commons.wikimedia.org/wiki/File:A_gift_to_Saint_Monk_Ivan_Rilski_and_the_Rila_Monastery.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:37Z",
-   "kind": "photo-candidate",
-   "title": "Red Nose Green Nose",
-   "ref": "https://commons.wikimedia.org/wiki/File:032924mil001_Curatorial_Collection_Image_-_Model,_Piper_L-4_Grasshopper;_R-C_model_(Remote_Control),_flyable;_Scale-_1-4;_Olive_green,_silver_(aluminum)_with_red_nose;_Markings-_C_5X-5X_C_(53897873638).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:39Z",
-   "kind": "photo-candidate",
-   "title": "Winter Hide and Seek",
-   "ref": "https://commons.wikimedia.org/wiki/File:A_Rusty_Tailed_Flycatcher_playing_hide_and_seek_with_us_(50914504816).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:41Z",
-   "kind": "photo-candidate",
-   "title": "Squat and Spell",
-   "ref": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_((198-))_(18006984788).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:43Z",
-   "kind": "photo-candidate",
-   "title": "Mirror March",
-   "ref": "https://commons.wikimedia.org/wiki/File:Han_Bronze_Mirror_-_5.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:44Z",
-   "kind": "photo-candidate",
-   "title": "Beat the Bell Burst",
-   "ref": "https://commons.wikimedia.org/wiki/File:Arrival_of_Guards_at_Portsmouth_ILN_1856.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:47Z",
-   "kind": "photo-candidate",
-   "title": "Traffic Cop",
-   "ref": "https://commons.wikimedia.org/wiki/File:Mexico_City_traffic_cop.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:49Z",
-   "kind": "photo-candidate",
-   "title": "Zip Zap Zop",
-   "ref": "https://commons.wikimedia.org/wiki/File:10005_zip_code.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:52Z",
-   "kind": "photo-candidate",
-   "title": "Word Ball Toss",
-   "ref": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_20_August_1852_(2fc28cd4-06ff-4a26-af58-b04382a833ec).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:56Z",
-   "kind": "photo-candidate",
-   "title": "Secret High-Five",
-   "ref": "https://commons.wikimedia.org/wiki/File:Alarm_system_of_the_Treasury_Dept.,_Secret_Service,_10-38_LCCN2016874184.jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:58Z",
-   "kind": "photo-candidate",
-   "title": "Pass the Face",
-   "ref": "https://commons.wikimedia.org/wiki/File:South_face_of_the_Enchantments_from_near_Longs_Pass_(21_October_2024).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:59Z",
-   "kind": "photo-candidate",
-   "title": "Guess the Leader",
-   "ref": "https://commons.wikimedia.org/wiki/File:Follow_my_leader_-_geograph.org.uk_-_1017662.jpg"
-  },
-  {
-   "at": "2026-11-28T13:35:03Z",
-   "kind": "photo-candidate",
-   "title": "Body Percussion Build-Up",
-   "ref": "https://commons.wikimedia.org/wiki/File:Bans_Off_Our_Bodies_IMG_2320a_(52117138238).jpg"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Winter Slime Recipe (Sparkly Snowflake Slime)",
-   "ref": "https://littlebinsforlittlehands.com/winter-snowflake-homemade-slime/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "DIY Christmas Slime Ornaments",
-   "ref": "https://littlebinsforlittlehands.com/how-to-make-christmas-slime-recipe-science/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Edible Gingerbread Slime Recipe",
-   "ref": "https://littlebinsforlittlehands.com/gingerbread-slime/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Candy Cane Slime Recipes",
-   "ref": "https://littlebinsforlittlehands.com/candy-cane-slime-recipe/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Christmas Tree Slime Recipe",
-   "ref": "https://littlebinsforlittlehands.com/christmas-tree-homemade-slime/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Elf Snot: Easy Christmas Slime!",
-   "ref": "https://littlebinsforlittlehands.com/christmas-slime/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Elf on the Shelf Slime Recipe and Ideas",
-   "ref": "https://littlebinsforlittlehands.com/elf-on-the-shelf-slime/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Gingerbread Slime Recipe",
-   "ref": "https://littlebinsforlittlehands.com/scented-gingerbread-slime-science/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Fluffy Candy Cane Slime Recipe",
-   "ref": "https://littlebinsforlittlehands.com/candy-cane-christmas-fluffy-slime-recipe-video/"
-  },
-  {
-   "at": "2026-11-27T14:17:52Z",
-   "kind": "post",
-   "title": "Grinch Slime Recipe",
-   "ref": "https://littlebinsforlittlehands.com/grinch-slime-book-sensory-play-activity-kids/"
-  },
-  {
-   "at": "2026-11-27T14:17:53Z",
-   "kind": "post",
-   "title": "Best Turkey Sandwich Recipe Ever.",
-   "ref": "https://kidsactivitiesblog.com/158601/how-to-make-the-best-turkey-sandwich/"
-  },
-  {
-   "at": "2026-11-27T14:17:53Z",
-   "kind": "post",
-   "title": "20 Genius Recipes for Thanksgiving Turkey Leftovers",
-   "ref": "https://kidsactivitiesblog.com/62153/thanksgiving-leftovers/"
-  },
-  {
-   "at": "2026-11-27T14:18:01Z",
-   "kind": "photo-candidate",
-   "title": "Warm-Up Countdown",
-   "ref": "https://commons.wikimedia.org/wiki/File:2009_Summer_Deaflympics_Power_in_Me_Warming_Event_Media_Interview.jpg"
-  },
-  {
-   "at": "2026-11-27T14:18:07Z",
-   "kind": "photo-candidate",
-   "title": "Drip Drip Drop",
-   "ref": "https://commons.wikimedia.org/wiki/File:Camp_Naue_duck_duck_goose.jpg"
   }
  ]
 }
