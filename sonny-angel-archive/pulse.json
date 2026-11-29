@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-28T23:41:56Z",
+ "generated_at": "2026-11-29T07:14:29Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-11-28T15:30:52Z",
+ "last_data_change_at": "2026-11-29T07:14:29Z",
  "sources": [
   {
    "id": "store",
@@ -13,13 +13,25 @@
    "url": "https://sonnyangelusa.com",
    "ok": true,
    "items": 18,
-   "checked_at": "2026-11-28T23:41:56Z",
-   "last_ok_at": "2026-11-28T23:41:56Z",
+   "checked_at": "2026-11-29T07:14:29Z",
+   "last_ok_at": "2026-11-29T07:14:29Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-29T07:14:29Z",
+   "kind": "stock",
+   "title": "Flower Gift Series: sold out at the official store",
+   "ref": "flower-gift"
+  },
+  {
+   "at": "2026-11-29T07:14:29Z",
+   "kind": "stock",
+   "title": "Flower Series: sold out at the official store",
+   "ref": "flower"
+  },
   {
    "at": "2026-11-28T15:30:52Z",
    "kind": "stock",
@@ -85,12 +97,6 @@
    "kind": "stock",
    "title": "HIPPERS Dreaming Series: sold out at the official store",
    "ref": "hippers-dreaming"
-  },
-  {
-   "at": "2026-11-11T19:37:13Z",
-   "kind": "stock",
-   "title": "Flower Gift Series: sold out at the official store",
-   "ref": "flower-gift"
   },
   {
    "at": "2026-11-10T01:34:47Z",
