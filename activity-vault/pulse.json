@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-29T13:45:58Z",
+ "generated_at": "2026-11-30T16:09:46Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-11-29T13:44:55Z",
+ "last_data_change_at": "2026-11-30T16:08:39Z",
  "sources": [
   {
    "id": "commons-photo-scout",
    "label": "Wikimedia Commons photo scout",
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
-   "items": 325,
-   "checked_at": "2026-11-29T13:45:58Z",
-   "last_ok_at": "2026-11-29T13:45:58Z",
+   "items": 360,
+   "checked_at": "2026-11-30T16:09:46Z",
+   "last_ok_at": "2026-11-30T16:09:46Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-11-29T13:44:56Z",
-   "last_ok_at": "2026-11-29T13:44:56Z",
+   "checked_at": "2026-11-30T16:08:43Z",
+   "last_ok_at": "2026-11-30T16:08:43Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-11-29T13:44:55Z",
-   "last_ok_at": "2026-11-29T13:44:55Z",
+   "checked_at": "2026-11-30T16:08:41Z",
+   "last_ok_at": "2026-11-30T16:08:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-29T13:44:55Z",
-   "last_ok_at": "2026-11-29T13:44:55Z",
+   "checked_at": "2026-11-30T16:08:43Z",
+   "last_ok_at": "2026-11-30T16:08:43Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-29T13:44:55Z",
-   "last_ok_at": "2026-11-29T13:44:55Z",
+   "checked_at": "2026-11-30T16:08:41Z",
+   "last_ok_at": "2026-11-30T16:08:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-29T13:44:55Z",
-   "last_ok_at": "2026-11-29T13:44:55Z",
+   "checked_at": "2026-11-30T16:08:41Z",
+   "last_ok_at": "2026-11-30T16:08:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,151 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-11-29T13:44:54Z",
-   "last_ok_at": "2026-11-29T13:44:54Z",
+   "checked_at": "2026-11-30T16:08:39Z",
+   "last_ok_at": "2026-11-30T16:08:39Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-30T16:08:39Z",
+   "kind": "post",
+   "title": "85 Interesting 8th Grade Science Projects & Learning Activities",
+   "ref": "https://www.weareteachers.com/8th-grade-science-projects/?utm_source=rss&utm_medium=rss&utm_campaign=8th-grade-science-projects"
+  },
+  {
+   "at": "2026-11-30T16:08:41Z",
+   "kind": "post",
+   "title": "Free Printable Christmas I Spy Game for Kids",
+   "ref": "https://teachbesideme.com/free-printable-christmas-i-spy-game-for-kids/"
+  },
+  {
+   "at": "2026-11-30T16:08:41Z",
+   "kind": "post",
+   "title": "Grinch Day Activities for Kids: Fun Grinchmas Ideas",
+   "ref": "https://littlebinsforlittlehands.com/grinch-activities/"
+  },
+  {
+   "at": "2026-11-30T16:08:44Z",
+   "kind": "photo-candidate",
+   "title": "Leaf Pile Monster Dig",
+   "ref": "https://commons.wikimedia.org/wiki/File:A_horse_with_a_beautifully_groomed_mane.jpg"
+  },
+  {
+   "at": "2026-11-30T16:08:48Z",
+   "kind": "photo-candidate",
+   "title": "Ornament Geometry Stars",
+   "ref": "https://commons.wikimedia.org/wiki/File:A_mathematical_manual-_or,_delightful_associate_Fleuron_T113334-18.png"
+  },
+  {
+   "at": "2026-11-30T16:08:52Z",
+   "kind": "photo-candidate",
+   "title": "Holiday Card Print Shop",
+   "ref": "https://commons.wikimedia.org/wiki/File:Broadway_on_a_Jewish_holiday_LCCN2002720335.jpg"
+  },
+  {
+   "at": "2026-11-30T16:08:56Z",
+   "kind": "photo-candidate",
+   "title": "Hanukkah Story Circle",
+   "ref": "https://commons.wikimedia.org/wiki/File:One_Human_Family.png"
+  },
+  {
+   "at": "2026-11-30T16:09:02Z",
+   "kind": "photo-candidate",
+   "title": "New Year Noise Parade",
+   "ref": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Stadtjubil%C3%A4um_700_Jahre,_Umzug_(L%C3%BCdinghauser_Stra%C3%9Fe),_Wiesmann_Roadster_--_2011_--_0861.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:03Z",
+   "kind": "photo-candidate",
+   "title": "Year in Review Comic",
+   "ref": "https://commons.wikimedia.org/wiki/File:May_Calamawy_at_Brussels_Comic_Con_2024.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:09Z",
+   "kind": "photo-candidate",
+   "title": "Body Percussion Patterns",
+   "ref": "https://commons.wikimedia.org/wiki/File:Andrea_de_luca01.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:12Z",
+   "kind": "photo-candidate",
+   "title": "Indoor Camping Day",
+   "ref": "https://commons.wikimedia.org/wiki/File:WikiCamp_Morocco_2026_Day_3_-_Man_seated_on_couch_with_lanyard_in_indoor_setting_-_0001.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:15Z",
+   "kind": "photo-candidate",
+   "title": "Story Building Blocks",
+   "ref": "https://commons.wikimedia.org/wiki/File:Andrew_Jackson_-_THE_LOG_HERMITAGE_1805_The_building_in_the_foreground_was_once_a_two-story_block-house.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:17Z",
+   "kind": "photo-candidate",
+   "title": "Big Brush Painting",
+   "ref": "https://commons.wikimedia.org/wiki/File:%27Self_Portrait%27_Eva_Gonzales_01.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:19Z",
+   "kind": "photo-candidate",
+   "title": "Animal Parade March",
+   "ref": "https://commons.wikimedia.org/wiki/File:A_Queen%27s_Guard_in_Horse_Guards_Parade_-_geograph.org.uk_-_4384588.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:23Z",
+   "kind": "photo-candidate",
+   "title": "Lightning Debates",
+   "ref": "https://commons.wikimedia.org/wiki/File:EneeDidon.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:24Z",
+   "kind": "photo-candidate",
+   "title": "Survival Rank Challenge",
+   "ref": "https://commons.wikimedia.org/wiki/File:PACKARD_120_CONVERTIBLE_COUPE_(1939)_(50072477626).jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:28Z",
+   "kind": "photo-candidate",
+   "title": "Event Budget Challenge",
+   "ref": "https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:30Z",
+   "kind": "photo-candidate",
+   "title": "Photo Story Sequence",
+   "ref": "https://commons.wikimedia.org/wiki/File:1960._Progress_of_decay_in_100-year-old_beetle-killed_Douglas-fir_after_8_years._Cut_at_18_feet._Panther_Creek_Experimental_Forest._Carson,_Washington._(Photo_2_of_a_7-photo_sequence)._(39147747620).jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:31Z",
+   "kind": "photo-candidate",
+   "title": "Town Hall Simulation",
+   "ref": "https://commons.wikimedia.org/wiki/File:SEAC_visits_JB-MDL_DVIDS561221.jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:33Z",
+   "kind": "photo-candidate",
+   "title": "Parade Route Planners",
+   "ref": "https://commons.wikimedia.org/wiki/File:SAM_S-75_Dvina._%D0%97%D0%A0%D0%9A_%D0%A1-75_%22%D0%94%D0%B2%D0%B8%D0%BD%D0%B0%22_(7322067464).jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:35Z",
+   "kind": "photo-candidate",
+   "title": "Independence Debate",
+   "ref": "https://commons.wikimedia.org/wiki/File:2022-03-09_Dhaka_International_University_Independence_Day_Debate_Competition_Awards_Ceremony_(PID-0024346).jpg"
+  },
+  {
+   "at": "2026-11-30T16:09:41Z",
+   "kind": "photo-candidate",
+   "title": "A Dream for Our Community",
+   "ref": "https://commons.wikimedia.org/wiki/File:Boy_with_his_plastic_Mercedes_in_a_gated_community_in_Bangalore.tif"
+  },
+  {
+   "at": "2026-11-30T16:09:42Z",
+   "kind": "photo-candidate",
+   "title": "Floating Ink Ghost",
+   "ref": "https://commons.wikimedia.org/wiki/File:Mis_van_de_Heilige_Gregorius_met_verschijning_van_Christus,_RP-P-BI-2738.jpg"
+  },
   {
    "at": "2026-11-29T13:44:55Z",
    "kind": "post",
@@ -217,90 +355,6 @@
    "kind": "photo-candidate",
    "title": "Gratitude Chain",
    "ref": "https://commons.wikimedia.org/wiki/File:CafeGratitude_storefront.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:36Z",
-   "kind": "photo-candidate",
-   "title": "Gravity Drop Race",
-   "ref": "https://commons.wikimedia.org/wiki/File:My_Space_Travel_Dreams_(7659357718).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:39Z",
-   "kind": "photo-candidate",
-   "title": "Feel the Hum",
-   "ref": "https://commons.wikimedia.org/wiki/File:Hum_Hum_Waterfall_(1).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:41Z",
-   "kind": "photo-candidate",
-   "title": "Season Sort Sprint",
-   "ref": "https://commons.wikimedia.org/wiki/File:The_compleat_fisher_Fleuron_T117088-1.png"
-  },
-  {
-   "at": "2026-11-29T13:45:42Z",
-   "kind": "photo-candidate",
-   "title": "Weather Compare",
-   "ref": "https://commons.wikimedia.org/wiki/File:Journal_entry_of_John_Murray_comparing_weather_and_diseases_Wellcome_L0041518.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:44Z",
-   "kind": "photo-candidate",
-   "title": "Season Stretch",
-   "ref": "https://commons.wikimedia.org/wiki/File:Home_Stretch_poster.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:46Z",
-   "kind": "photo-candidate",
-   "title": "Celebration Circle",
-   "ref": "https://commons.wikimedia.org/wiki/File:Celebration_Circle,_JUMP.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:47Z",
-   "kind": "photo-candidate",
-   "title": "Thank-You Sprint",
-   "ref": "https://commons.wikimedia.org/wiki/File:1960_Alfa_Romeo_SZ_-_Sarah_Stierch.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:50Z",
-   "kind": "photo-candidate",
-   "title": "Decorate-a-Witch-Hat",
-   "ref": "https://commons.wikimedia.org/wiki/File:Age_and_Folly,_or_the_Beauties._(BM_1877,1013.867).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:54Z",
-   "kind": "photo-candidate",
-   "title": "Spiderweb Weight Bridge",
-   "ref": "https://commons.wikimedia.org/wiki/File:Steve_Miller%27s_ca.1983_Modulus_Monocoque_Flight_6,_John_Entwistle_(The_Who)%27s_ca.1976_Alembic_8-String_Custom_Explorer_(serial_no._MINE)_-_Play_It_Loud._MET_(2019-05-13_19.32.43_by_Eden,_Janine_and_Jim).jpg"
-  },
-  {
-   "at": "2026-11-28T13:34:02Z",
-   "kind": "post",
-   "title": "Gingerbread Playdough Recipe",
-   "ref": "https://littlebinsforlittlehands.com/gingerbread-playdough/"
-  },
-  {
-   "at": "2026-11-28T13:34:02Z",
-   "kind": "post",
-   "title": "Dissolving Gingerbread Man Science Experiment",
-   "ref": "https://littlebinsforlittlehands.com/dissolving-gingerbread-men-christmas-science/"
-  },
-  {
-   "at": "2026-11-28T13:34:02Z",
-   "kind": "post",
-   "title": "Gingerbread STEM Activities and Science Experiments",
-   "ref": "https://littlebinsforlittlehands.com/gingerbread-man-christmas-science-experiments/"
-  },
-  {
-   "at": "2026-11-28T13:34:03Z",
-   "kind": "post",
-   "title": "Elf on the Shelf Mad Scientist Fun Christmas Idea",
-   "ref": "https://kidsactivitiesblog.com/114620/elf-shelf-mad-scientist/"
-  },
-  {
-   "at": "2026-11-28T13:34:03Z",
-   "kind": "post",
-   "title": "Easy Pine Cone Bird Feeder Craft for Kids",
-   "ref": "https://kidsactivitiesblog.com/25329/pine-cone-bird-feeder/"
   }
  ]
 }
