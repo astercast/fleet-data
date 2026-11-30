@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-30T07:59:03Z",
+ "generated_at": "2026-11-30T22:25:33Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-11-30T07:59:03Z",
+ "last_data_change_at": "2026-11-30T22:25:33Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 306,
-   "checked_at": "2026-11-30T07:59:01Z",
-   "last_ok_at": "2026-11-30T07:59:01Z",
+   "checked_at": "2026-11-30T22:25:31Z",
+   "last_ok_at": "2026-11-30T22:25:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-30T07:59:03Z",
-   "last_ok_at": "2026-11-30T07:59:03Z",
+   "checked_at": "2026-11-30T22:25:33Z",
+   "last_ok_at": "2026-11-30T22:25:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-11-30T07:59:00Z",
-   "last_ok_at": "2026-11-30T07:59:00Z",
+   "checked_at": "2026-11-30T22:25:31Z",
+   "last_ok_at": "2026-11-30T22:25:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-11-30T07:59:01Z",
-   "last_ok_at": "2026-11-30T07:59:01Z",
+   "checked_at": "2026-11-30T22:25:32Z",
+   "last_ok_at": "2026-11-30T22:25:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,49 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-11-30T07:59:00Z",
-   "last_ok_at": "2026-11-30T07:59:00Z",
+   "checked_at": "2026-11-30T22:25:31Z",
+   "last_ok_at": "2026-11-30T22:25:31Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-30T22:25:33Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Harsh23470/LongCat-Video",
+   "ref": "https://huggingface.co/Harsh23470/LongCat-Video"
+  },
+  {
+   "at": "2026-11-30T22:25:33Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: VisualGenMi/StepBridge-4step-bridge",
+   "ref": "https://huggingface.co/VisualGenMi/StepBridge-4step-bridge"
+  },
+  {
+   "at": "2026-11-30T22:25:33Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: VisualGenMi/StepBridge-2step-LoRA",
+   "ref": "https://huggingface.co/VisualGenMi/StepBridge-2step-LoRA"
+  },
+  {
+   "at": "2026-11-30T22:25:33Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: nihui-szyl/magi2-ncnn",
+   "ref": "https://huggingface.co/nihui-szyl/magi2-ncnn"
+  },
+  {
+   "at": "2026-11-30T22:25:33Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: SarthakRawool/FastH3-8-Step-V2-MLX-4bit-LowMem",
+   "ref": "https://huggingface.co/SarthakRawool/FastH3-8-Step-V2-MLX-4bit-LowMem"
+  },
+  {
+   "at": "2026-11-30T22:25:33Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: YeyingLab/ReactiveGWM-Models",
+   "ref": "https://huggingface.co/YeyingLab/ReactiveGWM-Models"
+  },
   {
    "at": "2026-11-30T07:59:03Z",
    "kind": "price-signal",
@@ -387,30 +423,6 @@
    "kind": "price-signal",
    "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://en.wikipedia.org/wiki/Suno"
-  },
-  {
-   "at": "2026-11-30T00:02:35Z",
-   "kind": "price-signal",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
-  },
-  {
-   "at": "2026-11-30T00:02:35Z",
-   "kind": "price-signal",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.topazlabs.com/astra"
-  },
-  {
-   "at": "2026-11-30T00:02:35Z",
-   "kind": "price-signal",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction"
-  },
-  {
-   "at": "2026-11-30T00:02:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Mar4i/wan-3-0-video",
-   "ref": "https://huggingface.co/Mar4i/wan-3-0-video"
   }
  ]
 }

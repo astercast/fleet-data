@@ -1,7 +1,57 @@
 {
  "format": "wire/1",
- "generated_at": "2026-11-30T07:59:03Z",
+ "generated_at": "2026-11-30T22:25:33Z",
  "items": [
+  {
+   "id": "hf-Harsh23470/LongCat-Video",
+   "at": "2026-11-30T17:00:36Z",
+   "model": "Harsh23470/LongCat-Video",
+   "title": "New text-to-video model listed on Hugging Face: Harsh23470/LongCat-Video",
+   "url": "https://huggingface.co/Harsh23470/LongCat-Video",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-VisualGenMi/StepBridge-4step-bridge",
+   "at": "2026-11-30T14:39:01Z",
+   "model": "VisualGenMi/StepBridge-4step-bridge",
+   "title": "New text-to-video model listed on Hugging Face: VisualGenMi/StepBridge-4step-bridge",
+   "url": "https://huggingface.co/VisualGenMi/StepBridge-4step-bridge",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-VisualGenMi/StepBridge-2step-LoRA",
+   "at": "2026-11-30T14:38:56Z",
+   "model": "VisualGenMi/StepBridge-2step-LoRA",
+   "title": "New text-to-video model listed on Hugging Face: VisualGenMi/StepBridge-2step-LoRA",
+   "url": "https://huggingface.co/VisualGenMi/StepBridge-2step-LoRA",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-nihui-szyl/magi2-ncnn",
+   "at": "2026-11-30T12:51:06Z",
+   "model": "nihui-szyl/magi2-ncnn",
+   "title": "New text-to-video model listed on Hugging Face: nihui-szyl/magi2-ncnn",
+   "url": "https://huggingface.co/nihui-szyl/magi2-ncnn",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-SarthakRawool/FastH3-8-Step-V2-MLX-4bit-LowMem",
+   "at": "2026-11-30T11:41:06Z",
+   "model": "SarthakRawool/FastH3-8-Step-V2-MLX-4bit-LowMem",
+   "title": "New text-to-video model listed on Hugging Face: SarthakRawool/FastH3-8-Step-V2-MLX-4bit-LowMem",
+   "url": "https://huggingface.co/SarthakRawool/FastH3-8-Step-V2-MLX-4bit-LowMem",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Gemini Omni-2026-11-30",
    "at": "2026-11-30T07:57:35+00:00",
@@ -753,6 +803,16 @@
    "source": "heartbeat"
   },
   {
+   "id": "hf-YeyingLab/ReactiveGWM-Models",
+   "at": "2026-11-29T03:38:19Z",
+   "model": "YeyingLab/ReactiveGWM-Models",
+   "title": "New text-to-video model listed on Hugging Face: YeyingLab/ReactiveGWM-Models",
+   "url": "https://huggingface.co/YeyingLab/ReactiveGWM-Models",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "hf-INV-WZQ/ReactiveGWM-Models",
    "at": "2026-11-29T03:38:19Z",
    "model": "INV-WZQ/ReactiveGWM-Models",
@@ -1439,66 +1499,6 @@
    "title": "New text-to-video model listed on Hugging Face: engenho-ai/KuroVideo-Gen-BR",
    "url": "https://huggingface.co/engenho-ai/KuroVideo-Gen-BR",
    "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-11-27",
-   "at": "2026-11-27T01:43:58+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-11-27",
-   "at": "2026-11-27T01:43:56+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Lyria 3 Pro-2026-11-27",
-   "at": "2026-11-27T01:43:54+00:00",
-   "model": "Lyria 3 Pro",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Suno v5.5-2026-11-27",
-   "at": "2026-11-27T01:43:52+00:00",
-   "model": "Suno v5.5",
-   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Suno",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-ElevenLabs Eleven v3-2026-11-27",
-   "at": "2026-11-27T01:43:50+00:00",
-   "model": "ElevenLabs Eleven v3",
-   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aitoolblaze.com/blog/elevenlabs-review-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Adobe Firefly-2026-11-27",
-   "at": "2026-11-27T01:43:48+00:00",
-   "model": "Adobe Firefly",
-   "title": "Adobe Firefly: source pages changed - queued for human review",
-   "url": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent",
-   "kind": "source-change",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
