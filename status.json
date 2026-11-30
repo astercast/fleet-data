@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-11-29T17:46:47Z",
+ "generated_at": "2026-11-30T00:04:40Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -14,22 +14,22 @@
     ],
     [
      "sources",
-     "ok",
-     "all ok"
+     "warn",
+     "down: arxiv"
     ],
     [
      "site",
      "ok",
-     "212 ms"
+     "46 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 10.6,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "arxiv",
-     "ok": true,
-     "fails": 0,
+     "ok": false,
+     "fails": 1,
      "items": 286
     },
     {
@@ -57,7 +57,7 @@
      "items": 44
     }
    ],
-   "state": "ok"
+   "state": "warn"
   },
   {
    "site": "marvel-legends-chronicle",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "4.0 h old, limit 50 h"
+     "10.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -77,11 +77,11 @@
     [
      "site",
      "ok",
-     "411 ms"
+     "436 ms"
     ]
    ],
-   "data_age_h": 4.0,
-   "changed_age_h": 4.0,
+   "data_age_h": 10.3,
+   "changed_age_h": 10.3,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "4.0 h old, limit 50 h"
+     "10.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "236 ms"
+     "36 ms"
     ]
    ],
-   "data_age_h": 4.0,
+   "data_age_h": 10.3,
    "changed_age_h": null,
    "sources": [
     {
@@ -178,7 +178,7 @@
     [
      "site",
      "ok",
-     "326 ms"
+     "214 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 109,
+     "fails": 110,
      "items": 0
     },
     {
@@ -247,7 +247,7 @@
     [
      "site",
      "ok",
-     "110 ms"
+     "34 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 109,
+     "fails": 110,
      "items": 0
     },
     {
@@ -269,7 +269,7 @@
      "id": "lane-charts",
      "ok": true,
      "fails": 0,
-     "items": 30
+     "items": 10
     },
     {
      "id": "lane-gtrends",
@@ -299,7 +299,7 @@
      "id": "lane-netflix",
      "ok": true,
      "fails": 0,
-     "items": 0
+     "items": 20
     },
     {
      "id": "lane-news",
@@ -340,19 +340,19 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 109,
+     "fails": 110,
      "items": 0
     },
     {
      "id": "lane-wiki",
      "ok": true,
      "fails": 0,
-     "items": 15
+     "items": 0
     },
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 109,
+     "fails": 110,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "4.0 h old, limit 50 h"
+     "10.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "496 ms"
+     "129 ms"
     ]
    ],
-   "data_age_h": 4.0,
-   "changed_age_h": 4.0,
+   "data_age_h": 10.3,
+   "changed_age_h": 10.3,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "4.0 h old, limit 50 h"
+     "10.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "139 ms"
+     "105 ms"
     ]
    ],
-   "data_age_h": 4.0,
+   "data_age_h": 10.3,
    "changed_age_h": null,
    "sources": [
     {
@@ -496,11 +496,11 @@
     [
      "site",
      "ok",
-     "139 ms"
+     "178 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 18.1,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "bat",
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "127 ms"
+     "112 ms"
     ]
    ],
    "state": "ok"
@@ -548,7 +548,7 @@
     [
      "site",
      "ok",
-     "139 ms"
+     "55 ms"
     ],
     [
      "health",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "125 ms"
+     "38 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 10.5,
+   "changed_age_h": 16.8,
    "sources": [
     {
      "id": "store",
