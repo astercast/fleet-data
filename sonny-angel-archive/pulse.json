@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-30T00:04:37Z",
+ "generated_at": "2026-11-30T08:01:27Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-11-29T07:14:29Z",
+ "last_data_change_at": "2026-11-30T08:01:27Z",
  "sources": [
   {
    "id": "store",
@@ -13,13 +13,19 @@
    "url": "https://sonnyangelusa.com",
    "ok": true,
    "items": 18,
-   "checked_at": "2026-11-30T00:04:37Z",
-   "last_ok_at": "2026-11-30T00:04:37Z",
+   "checked_at": "2026-11-30T08:01:27Z",
+   "last_ok_at": "2026-11-30T08:01:27Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-30T08:01:27Z",
+   "kind": "stock",
+   "title": "Animal Series Ver. 4: sold out at the official store",
+   "ref": "animal-4"
+  },
   {
    "at": "2026-11-29T07:14:29Z",
    "kind": "stock",

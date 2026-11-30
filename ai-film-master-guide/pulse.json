@@ -1,22 +1,22 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-30T00:02:35Z",
+ "generated_at": "2026-11-30T07:59:03Z",
  "stale_after_h": 26,
- "healthy": false,
- "sources_ok": 4,
+ "healthy": true,
+ "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-11-30T00:02:35Z",
+ "last_data_change_at": "2026-11-30T07:59:03Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
-   "ok": false,
-   "items": 286,
-   "checked_at": "2026-11-30T00:02:28Z",
-   "last_ok_at": "2026-11-29T17:43:53Z",
-   "error": "http 429",
-   "fails_in_a_row": 1
+   "ok": true,
+   "items": 306,
+   "checked_at": "2026-11-30T07:59:01Z",
+   "last_ok_at": "2026-11-30T07:59:01Z",
+   "error": null,
+   "fails_in_a_row": 0
   },
   {
    "id": "github",
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-30T00:02:35Z",
-   "last_ok_at": "2026-11-30T00:02:35Z",
+   "checked_at": "2026-11-30T07:59:03Z",
+   "last_ok_at": "2026-11-30T07:59:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-11-30T00:01:22Z",
-   "last_ok_at": "2026-11-30T00:01:22Z",
+   "checked_at": "2026-11-30T07:59:00Z",
+   "last_ok_at": "2026-11-30T07:59:00Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-11-30T00:02:34Z",
-   "last_ok_at": "2026-11-30T00:02:34Z",
+   "checked_at": "2026-11-30T07:59:01Z",
+   "last_ok_at": "2026-11-30T07:59:01Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,235 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-11-30T00:01:22Z",
-   "last_ok_at": "2026-11-30T00:01:22Z",
+   "checked_at": "2026-11-30T07:59:00Z",
+   "last_ok_at": "2026-11-30T07:59:00Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://cellcog.ai/blog/seedance-2-5-pricing/"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.highonfilms.com/seedance-3-0-provider-checks/"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Veo 3.1: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Veo 3.1 Fast / Veo 3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://mer.vin/2026/09/which-ai-video-models-actually-take-a-first-and-last-frame/"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Sora 2 / Pro / Max: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://dev.to/stimlau/sora-vs-runway-openai-killed-sora-now-what-2692"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Wan 3.0 / 3.0 Prime: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.makeinfluencer.ai/guides/best-ai-video-generators-2026"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Hailuo 02 / 2.3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://magichour.ai/blog/hailuo-23-pricing"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "MiniMax H3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://pixo.video/blog/what-is-minimax-h3"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Luma App / Ray 3.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://magichour.ai/blog/kling-vs-pika-vs-luma"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Pika 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://alphasignal.ai/news/pika-rebuilds-into-a-full-creative-studio-routing-across-seven-ai-tools"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Marketing Studio video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://higgsfield.ai/pricing"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Grok Imagine Video 1.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://venice.ai/models/grok-imagine-1-5-lite"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Midjourney V1 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.krea.ai/blog/is-midjourney-free-pricing-video-and-free-alternatives-in-2026"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Kling 4.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "price-signal",
+   "title": "Gemini Omni: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: roman220220/LTX-2.5-GGUF",
+   "ref": "https://huggingface.co/roman220220/LTX-2.5-GGUF"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Mundo: Towards Customizable World Models",
+   "ref": "http://arxiv.org/abs/2611.37932v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation",
+   "ref": "http://arxiv.org/abs/2611.37711v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference",
+   "ref": "http://arxiv.org/abs/2611.37574v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation",
+   "ref": "http://arxiv.org/abs/2611.37541v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+   "ref": "http://arxiv.org/abs/2611.37479v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Social Interaction Video Generation Needs a Social Plan",
+   "ref": "http://arxiv.org/abs/2611.37376v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Scene-Graph Steering for Video Diffusion Models",
+   "ref": "http://arxiv.org/abs/2611.37241v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+   "ref": "http://arxiv.org/abs/2611.37090v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+   "ref": "http://arxiv.org/abs/2611.37049v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Continuo: Ledger-Based Planning and Request-Space Evaluation for Ultra-Long-Form Video Generation",
+   "ref": "http://arxiv.org/abs/2611.37030v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: SAGA: A Surgical Agentic Generation Architecture for Perception-in-the-Loop Controllable Video Generation",
+   "ref": "http://arxiv.org/abs/2611.37029v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Revisit with Evidence: Agentic Video Generation with Spatial Memory",
+   "ref": "http://arxiv.org/abs/2611.37026v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: World-R0: A Unified Representation for World Modeling",
+   "ref": "http://arxiv.org/abs/2611.37003v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: CodingVBench: Rethinking Video Quality Evaluation Beyond Generative Models",
+   "ref": "http://arxiv.org/abs/2611.36927v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning",
+   "ref": "http://arxiv.org/abs/2611.36916v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+   "ref": "http://arxiv.org/abs/2611.36634v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
+   "ref": "http://arxiv.org/abs/2611.36565v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
+   "ref": "http://arxiv.org/abs/2611.36418v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: ChangeWAM: Bidirectional Change Guidance for World-Action Models",
+   "ref": "http://arxiv.org/abs/2611.36356v1"
+  },
+  {
+   "at": "2026-11-30T07:59:03Z",
+   "kind": "paper",
+   "title": "New arXiv paper: EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
+   "ref": "http://arxiv.org/abs/2611.35934v1"
+  },
   {
    "at": "2026-11-30T00:02:35Z",
    "kind": "price-signal",
@@ -189,132 +411,6 @@
    "kind": "new-model",
    "title": "New text-to-video model listed on Hugging Face: Mar4i/wan-3-0-video",
    "ref": "https://huggingface.co/Mar4i/wan-3-0-video"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://cellcog.ai/blog/seedance-2-5-pricing/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.highonfilms.com/seedance-3-0-provider-checks/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Veo 3.1: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Veo 3.1 Fast / Veo 3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://mer.vin/2026/09/which-ai-video-models-actually-take-a-first-and-last-frame/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Sora 2 / Pro / Max: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://dev.to/stimlau/sora-vs-runway-openai-killed-sora-now-what-2692"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Wan 3.0 / 3.0 Prime: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.makeinfluencer.ai/guides/best-ai-video-generators-2026"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Hailuo 02 / 2.3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://magichour.ai/blog/hailuo-23-pricing"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "MiniMax H3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://pixo.video/blog/what-is-minimax-h3"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Luma App / Ray 3.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://magichour.ai/blog/kling-vs-pika-vs-luma"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Pika 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://alphasignal.ai/news/pika-rebuilds-into-a-full-creative-studio-routing-across-seven-ai-tools"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Marketing Studio video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://higgsfield.ai/pricing"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Grok Imagine Video 1.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://venice.ai/models/grok-imagine-1-5-lite"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Midjourney V1 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.krea.ai/blog/is-midjourney-free-pricing-video-and-free-alternatives-in-2026"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Kling 4.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "price-signal",
-   "title": "Gemini Omni: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "source-change",
-   "title": "GPT Image 2: source pages changed - queued for human review",
-   "ref": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "source-change",
-   "title": "Runway Aleph 2.0: source pages changed - queued for human review",
-   "ref": "https://www.baseten.co/blog/deploy-runway-video-models-dedicated-inference/"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: timmyboy26/SANA-Video-LiteRT-NPU",
-   "ref": "https://huggingface.co/timmyboy26/SANA-Video-LiteRT-NPU"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: INV-WZQ/ReactiveGWM-Models",
-   "ref": "https://huggingface.co/INV-WZQ/ReactiveGWM-Models"
-  },
-  {
-   "at": "2026-11-29T07:11:13Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Sapiensinteticos/Friends-POV-H3-LoRA",
-   "ref": "https://huggingface.co/Sapiensinteticos/Friends-POV-H3-LoRA"
   }
  ]
 }

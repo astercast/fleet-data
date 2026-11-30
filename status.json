@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-11-30T00:04:40Z",
+ "generated_at": "2026-11-30T08:01:30Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -14,13 +14,13 @@
     ],
     [
      "sources",
-     "warn",
-     "down: arxiv"
+     "ok",
+     "all ok"
     ],
     [
      "site",
      "ok",
-     "46 ms"
+     "112 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -28,9 +28,9 @@
    "sources": [
     {
      "id": "arxiv",
-     "ok": false,
-     "fails": 1,
-     "items": 286
+     "ok": true,
+     "fails": 0,
+     "items": 306
     },
     {
      "id": "github",
@@ -57,7 +57,7 @@
      "items": 44
     }
    ],
-   "state": "warn"
+   "state": "ok"
   },
   {
    "site": "marvel-legends-chronicle",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "10.3 h old, limit 50 h"
+     "18.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -77,11 +77,11 @@
     [
      "site",
      "ok",
-     "436 ms"
+     "176 ms"
     ]
    ],
-   "data_age_h": 10.3,
-   "changed_age_h": 10.3,
+   "data_age_h": 18.3,
+   "changed_age_h": 18.3,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "10.3 h old, limit 50 h"
+     "18.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "36 ms"
+     "104 ms"
     ]
    ],
-   "data_age_h": 10.3,
+   "data_age_h": 18.3,
    "changed_age_h": null,
    "sources": [
     {
@@ -178,7 +178,7 @@
     [
      "site",
      "ok",
-     "214 ms"
+     "167 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 110,
+     "fails": 111,
      "items": 0
     },
     {
@@ -247,7 +247,7 @@
     [
      "site",
      "ok",
-     "34 ms"
+     "50 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 110,
+     "fails": 111,
      "items": 0
     },
     {
@@ -269,7 +269,7 @@
      "id": "lane-charts",
      "ok": true,
      "fails": 0,
-     "items": 10
+     "items": 30
     },
     {
      "id": "lane-gtrends",
@@ -299,7 +299,7 @@
      "id": "lane-netflix",
      "ok": true,
      "fails": 0,
-     "items": 20
+     "items": 0
     },
     {
      "id": "lane-news",
@@ -340,19 +340,19 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 110,
+     "fails": 111,
      "items": 0
     },
     {
      "id": "lane-wiki",
      "ok": true,
      "fails": 0,
-     "items": 0
+     "items": 15
     },
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 110,
+     "fails": 111,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "10.3 h old, limit 50 h"
+     "18.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "129 ms"
+     "122 ms"
     ]
    ],
-   "data_age_h": 10.3,
-   "changed_age_h": 10.3,
+   "data_age_h": 18.3,
+   "changed_age_h": 18.3,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "10.3 h old, limit 50 h"
+     "18.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "105 ms"
+     "87 ms"
     ]
    ],
-   "data_age_h": 10.3,
+   "data_age_h": 18.3,
    "changed_age_h": null,
    "sources": [
     {
@@ -496,11 +496,11 @@
     [
      "site",
      "ok",
-     "178 ms"
+     "103 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "changed_age_h": 7.9,
    "sources": [
     {
      "id": "bat",
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "112 ms"
+     "43 ms"
     ]
    ],
    "state": "ok"
@@ -548,7 +548,7 @@
     [
      "site",
      "ok",
-     "55 ms"
+     "105 ms"
     ],
     [
      "health",
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "changed_age_h": 7.9,
    "sources": [
     {
      "id": "liquipedia",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "38 ms"
+     "100 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 16.8,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "store",
