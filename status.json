@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-11-30T22:28:59Z",
+ "generated_at": "2026-12-01T15:59:29Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -20,7 +20,7 @@
     [
      "site",
      "ok",
-     "143 ms"
+     "197 ms"
     ]
    ],
    "data_age_h": 0.1,
@@ -30,7 +30,7 @@
      "id": "arxiv",
      "ok": true,
      "fails": 0,
-     "items": 306
+     "items": 326
     },
     {
      "id": "github",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "6.3 h old, limit 50 h"
+     "23.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -77,11 +77,11 @@
     [
      "site",
      "ok",
-     "473 ms"
+     "556 ms"
     ]
    ],
-   "data_age_h": 6.3,
-   "changed_age_h": 32.7,
+   "data_age_h": 23.8,
+   "changed_age_h": 50.2,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "6.3 h old, limit 50 h"
+     "23.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "216 ms"
+     "123 ms"
     ]
    ],
-   "data_age_h": 6.3,
+   "data_age_h": 23.8,
    "changed_age_h": null,
    "sources": [
     {
@@ -178,7 +178,7 @@
     [
      "site",
      "ok",
-     "360 ms"
+     "372 ms"
     ]
    ],
    "data_age_h": 0.1,
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 112,
+     "fails": 113,
      "items": 0
     },
     {
@@ -247,7 +247,7 @@
     [
      "site",
      "ok",
-     "114 ms"
+     "154 ms"
     ]
    ],
    "data_age_h": 0.0,
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 112,
+     "fails": 113,
      "items": 0
     },
     {
@@ -269,7 +269,7 @@
      "id": "lane-charts",
      "ok": true,
      "fails": 0,
-     "items": 20
+     "items": 10
     },
     {
      "id": "lane-gtrends",
@@ -340,7 +340,7 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 112,
+     "fails": 113,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 112,
+     "fails": 113,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "6.3 h old, limit 50 h"
+     "23.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "296 ms"
+     "148 ms"
     ]
    ],
-   "data_age_h": 6.3,
-   "changed_age_h": 6.3,
+   "data_age_h": 23.8,
+   "changed_age_h": 23.8,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "6.3 h old, limit 50 h"
+     "23.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "214 ms"
+     "233 ms"
     ]
    ],
-   "data_age_h": 6.3,
+   "data_age_h": 23.8,
    "changed_age_h": null,
    "sources": [
     {
@@ -496,23 +496,23 @@
     [
      "site",
      "ok",
-     "227 ms"
+     "260 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "changed_age_h": 17.5,
    "sources": [
     {
      "id": "bat",
      "ok": true,
      "fails": 0,
-     "items": 52
+     "items": 36
     },
     {
      "id": "nhtsa-vpic",
      "ok": true,
      "fails": 0,
-     "items": 12440
+     "items": 12441
     }
    ],
    "state": "ok"
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "190 ms"
+     "154 ms"
     ]
    ],
    "state": "ok"
@@ -548,7 +548,7 @@
     [
      "site",
      "ok",
-     "307 ms"
+     "254 ms"
     ],
     [
      "health",
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 22.4,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "liquipedia",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "216 ms"
+     "124 ms"
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 14.5,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "store",
