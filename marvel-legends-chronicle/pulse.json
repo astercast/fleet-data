@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-30T16:08:38Z",
+ "generated_at": "2026-12-01T23:07:20Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-11-29T13:44:53Z",
+ "last_data_change_at": "2026-12-01T23:07:20Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-11-30T16:08:36Z",
-   "last_ok_at": "2026-11-30T16:08:36Z",
+   "checked_at": "2026-12-01T23:07:17Z",
+   "last_ok_at": "2026-12-01T23:07:17Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-11-30T16:08:38Z",
-   "last_ok_at": "2026-11-30T16:08:38Z",
+   "checked_at": "2026-12-01T23:07:20Z",
+   "last_ok_at": "2026-12-01T23:07:20Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-11-30T16:08:38Z",
-   "last_ok_at": "2026-11-30T16:08:38Z",
+   "checked_at": "2026-12-01T23:07:20Z",
+   "last_ok_at": "2026-12-01T23:07:20Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,31 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 60,
-   "checked_at": "2026-11-30T16:08:38Z",
-   "last_ok_at": "2026-11-30T16:08:38Z",
+   "checked_at": "2026-12-01T23:07:20Z",
+   "last_ok_at": "2026-12-01T23:07:20Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-01T23:07:20Z",
+   "kind": "story",
+   "title": "MARVEL LEGENDS: X-Factor Enters the Chat - Comic Watch",
+   "ref": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa3FjMk5HNTc3NUJ1SEoyQndFaTJfRmRCRlF2S0lNbUhLNlh2NFZuZ2cwOGd6UFI4YUVJWTVJQTVTVlNOLWlsWXR3UWpyamkyUl9fMFpMS2hhcjJoY1VfVTFGQmRPYS1PNUF0Qld2ajh6RGEzODlacy1iMXdrbDRmclFR?oc=5"
+  },
+  {
+   "at": "2026-12-01T23:07:20Z",
+   "kind": "story",
+   "title": "Review of the Domino action figure from the Marvel Legends Series by Hasbro - YouTube",
+   "ref": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Yy1FUGNDd0RUdjFIRFY5Vzl0VWRSenRzUEtxb3JqNmNRRFowOEtwdHB6YjdscmhiWWQ5SnNOOWlORlI5VGM3S2F5Q3FpUW9vZzRuSFU1dHkzSXZM?oc=5"
+  },
+  {
+   "at": "2026-12-01T23:07:20Z",
+   "kind": "story",
+   "title": "Custom Captain America and US Agent Marvel Legends style figure showcase! - YouTube",
+   "ref": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LM0VVUHM1Q3djQUNnOU80WlV0SmZrOHNhRjVVZEJpdmt1VG1Dc0xTVUdrd1FNUllwNW5LSGlDWFVjYUxzWnpOdERoUmV6d1BzMGZ3WnFaVUt4MXFt?oc=5"
+  },
   {
    "at": "2026-11-29T13:44:53Z",
    "kind": "story",
@@ -394,24 +412,6 @@
    "kind": "story",
    "title": "Marvel Legends Series Secret Wars Doctor Doom and Superior Iron Man & The Maker 2-pack unveiled by Hasbro - Flickering Myth",
    "ref": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOGthUFc0SHpYNzBTT0pqN3dZVlZEYW1zTldUYWE4c1puX0ZEMDJ6eVNJT05yNk85ZGtaZ0FHdmdlLXdGY0ozN0VxQmxUMzNUSFNiSzN4Slp3cXYxSVFocDhuQ3M5eHFqbm5wNFZtdF96eWMtVHJkS0o4a3BPU0tleGRhRy1pUWVwdkdlRDNkOTBsR0VZdlBRUng2ckEwSEQ3S1Ztb1FuQWtmZnpYNm41ZFpUaDVhQU5QbzJHeXZzOExfVUQtQ0ZiMngyV2JvbEEz?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Hasbro Unveils ‘Secret Wars’ God Emperor Doctor Doom, Retro X-Men Wave, and WWII Ghost Rider ’44 - Murphy's Multiverse",
-   "ref": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM081SWNzU0RzOURJbGtES1d2NUVPNzdmY283bGtOSkpuTGRUY0lrSDFHNnk0SEtiTnVFY3FpNGQ0enNoS2sza21ZRndBSEh4dDNCNGI0VnVjajN1V2xTZmF6M3FUdkotRUNjaWt6NFNWVmpveTA3aUpXc2RWNkJaM1BTNGlDZkNpNFpIZ3F5RGdtN1ljd2QwMFlMV1o4aDJ5b0E?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Hasbro Pulse Marvel Fanstream Fall 2026 - Toy Habits",
-   "ref": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLc0dDWkFSRHlnWVpCLWxoal9FcW1oaWk0U2ZrS0JGV0JuT2FPX1BmOGJMWjV2Z0ptOGNiNWs5b3YyandRWkVtZHJKazRpZGpzd2pSWGVZWFlQVmZuTkRoMmZmdHg0QWJ6UldpRGpsSQ?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "WWII Ghost Rider joins Hasbro's Marvel Legends Series with Hellhunters figure & motorcycle set - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWo5T2dkZFVlU3JIMTlOams2ekhBa0U3UENfNnc2eDFScmhZU0diLUJRSDhIMUJEQnNpTk10NzRVYUl0eXZuVVdKYnZaZDZOSW1hRWhNVFVlS05uclpHVkE0V2FWT2RfOU5PMXhXaXhVR0hob00wa0pLcG11WWRjOXJxRWpUdmg2VUkwQ2hhYThrdkRKTWxSR0ZyNnFKbmthSDJlUklxZ1c0UDFnNE5CdFVhOWxTOWIyUzRNdmU3Ukg1LVl5YnVCczRSaWItYWMzNEdKRA?oc=5"
   }
  ]
 }

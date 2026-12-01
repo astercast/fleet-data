@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-11-30T16:09:46Z",
+ "generated_at": "2026-12-01T23:08:28Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-11-30T16:08:39Z",
+ "last_data_change_at": "2026-12-01T23:07:24Z",
  "sources": [
   {
    "id": "commons-photo-scout",
    "label": "Wikimedia Commons photo scout",
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
-   "items": 360,
-   "checked_at": "2026-11-30T16:09:46Z",
-   "last_ok_at": "2026-11-30T16:09:46Z",
+   "items": 383,
+   "checked_at": "2026-12-01T23:08:28Z",
+   "last_ok_at": "2026-12-01T23:08:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-11-30T16:08:43Z",
-   "last_ok_at": "2026-11-30T16:08:43Z",
+   "checked_at": "2026-12-01T23:07:27Z",
+   "last_ok_at": "2026-12-01T23:07:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-11-30T16:08:41Z",
-   "last_ok_at": "2026-11-30T16:08:41Z",
+   "checked_at": "2026-12-01T23:07:25Z",
+   "last_ok_at": "2026-12-01T23:07:25Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-30T16:08:43Z",
-   "last_ok_at": "2026-11-30T16:08:43Z",
+   "checked_at": "2026-12-01T23:07:27Z",
+   "last_ok_at": "2026-12-01T23:07:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-30T16:08:41Z",
-   "last_ok_at": "2026-11-30T16:08:41Z",
+   "checked_at": "2026-12-01T23:07:26Z",
+   "last_ok_at": "2026-12-01T23:07:26Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-11-30T16:08:41Z",
-   "last_ok_at": "2026-11-30T16:08:41Z",
+   "checked_at": "2026-12-01T23:07:26Z",
+   "last_ok_at": "2026-12-01T23:07:26Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,103 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-11-30T16:08:39Z",
-   "last_ok_at": "2026-11-30T16:08:39Z",
+   "checked_at": "2026-12-01T23:07:24Z",
+   "last_ok_at": "2026-12-01T23:07:24Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-01T23:07:24Z",
+   "kind": "post",
+   "title": "44 Hands-On Weather Activities for Kids",
+   "ref": "https://www.weareteachers.com/best-weather-activities/?utm_source=rss&utm_medium=rss&utm_campaign=best-weather-activities"
+  },
+  {
+   "at": "2026-12-01T23:07:25Z",
+   "kind": "post",
+   "title": "21 Winter Fine Motor Activities with Snowmen, Snowballs, Snowflakes & Mittens!",
+   "ref": "https://handsonaswegrow.com/fine-motor-skills-winter-crafts/"
+  },
+  {
+   "at": "2026-12-01T23:07:34Z",
+   "kind": "photo-candidate",
+   "title": "Tribal Nations Map Study",
+   "ref": "https://commons.wikimedia.org/wiki/File:Don_Mose_Navajo_Elder_at_Monument_Valley_2026_by_Ithaka_Darin_Pappas_1.jpg"
+  },
+  {
+   "at": "2026-12-01T23:07:41Z",
+   "kind": "photo-candidate",
+   "title": "Tape Path Balance Walk",
+   "ref": "https://commons.wikimedia.org/wiki/File:Salisbury,_Gillis_Rail_Trail_Connector,_May_17,_2013_(8748443008).jpg"
+  },
+  {
+   "at": "2026-12-01T23:07:44Z",
+   "kind": "photo-candidate",
+   "title": "Sponge Squeeze Station",
+   "ref": "https://commons.wikimedia.org/wiki/File:PSM_V59_D437_The_aquarium.png"
+  },
+  {
+   "at": "2026-12-01T23:07:52Z",
+   "kind": "photo-candidate",
+   "title": "Kindness Post Office",
+   "ref": "https://commons.wikimedia.org/wiki/File:Tom_Kindness_94th_Congress_1975.jpg"
+  },
+  {
+   "at": "2026-12-01T23:07:53Z",
+   "kind": "photo-candidate",
+   "title": "Fold-and-Open Symmetry Hearts",
+   "ref": "https://commons.wikimedia.org/wiki/File:Carndonagh_Church_of_the_Sacred_Heart_Ceiling_2014_09_11.jpg"
+  },
+  {
+   "at": "2026-12-01T23:07:56Z",
+   "kind": "photo-candidate",
+   "title": "Pass-It-Down Delivery Line",
+   "ref": "https://commons.wikimedia.org/wiki/File:60043_Castleton_East_Junction.jpg"
+  },
+  {
+   "at": "2026-12-01T23:07:58Z",
+   "kind": "photo-candidate",
+   "title": "Pillow Islands",
+   "ref": "https://commons.wikimedia.org/wiki/File:Ancient_Pillow_lavas_-_geograph.org.uk_-_1156212.jpg"
+  },
+  {
+   "at": "2026-12-01T23:07:59Z",
+   "kind": "photo-candidate",
+   "title": "Show Me Your Move",
+   "ref": "https://commons.wikimedia.org/wiki/File:Billie_Eilish_and_her_brother_during_a_show_in_Inglewood_(Dec_2024).png"
+  },
+  {
+   "at": "2026-12-01T23:08:07Z",
+   "kind": "photo-candidate",
+   "title": "Soft Ball New Year Drop",
+   "ref": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_10_September_1850_(b06442d3-ced3-4d4f-b738-99491f4e4307).jpg"
+  },
+  {
+   "at": "2026-12-01T23:08:09Z",
+   "kind": "photo-candidate",
+   "title": "Cushion Train All Aboard",
+   "ref": "https://commons.wikimedia.org/wiki/File:US_Navy_050616-N-8146B-004_A_Landing_Craft_Air_Cushion,_(LCAC)_assigned_to_Assault_Craft_Unit_Five_(ACU-5)_transports_a_Leopard_AS1_Main_Battle_Tank.jpg"
+  },
+  {
+   "at": "2026-12-01T23:08:10Z",
+   "kind": "photo-candidate",
+   "title": "Box Boat Row Along",
+   "ref": "https://commons.wikimedia.org/wiki/File:(Recto)_The_English_fleet_off_the_entrance_to_the_Dardanelles;_(verso)_the_French_and_English_fleets_in_Besika_Bay,_October_1853_RMG_PZ0882-002.tiff"
+  },
+  {
+   "at": "2026-12-01T23:08:12Z",
+   "kind": "photo-candidate",
+   "title": "Wide Plank Bridge Crossing",
+   "ref": "https://commons.wikimedia.org/wiki/File:Abutment_at_northeast_corner_-_Atherton_Bridge,_Spanning_Nashua_River_on_Bolton_Road,_Lancaster,_Worcester_County,_MA_HAER_MASS,14-LANC.V,1-22.tif"
+  },
+  {
+   "at": "2026-12-01T23:08:15Z",
+   "kind": "photo-candidate",
+   "title": "Animal Sound Find Your Pair",
+   "ref": "https://commons.wikimedia.org/wiki/File:Post-Medieval,_Animal_(crotal)_Bell_(FindID_965283).jpg"
+  },
   {
    "at": "2026-11-30T16:08:39Z",
    "kind": "post",
@@ -295,66 +385,6 @@
    "kind": "photo-candidate",
    "title": "Appreciation Web",
    "ref": "https://commons.wikimedia.org/wiki/File:2017_Retiree_Appreciation_Day_01.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:16Z",
-   "kind": "photo-candidate",
-   "title": "Human Machine",
-   "ref": "https://commons.wikimedia.org/wiki/File:Human_Machine.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:19Z",
-   "kind": "photo-candidate",
-   "title": "Helping Hands Pledge",
-   "ref": "https://commons.wikimedia.org/wiki/File:2017_Unsung_Hero_Awards_Program_and_thanks_from_Sec_Perdue_(20170504-OSEC-LSC-0094).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:20Z",
-   "kind": "photo-candidate",
-   "title": "Shout-Out Sixty",
-   "ref": "https://commons.wikimedia.org/wiki/File:He_Bossed_The_Court_in_The_Jersey_Journal_Jersey_City,_New_Jersey_on_February_21,_1890.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:23Z",
-   "kind": "photo-candidate",
-   "title": "Word of the Day Vote",
-   "ref": "https://commons.wikimedia.org/wiki/File:2022-Climate-Strike-4-52772_(52021921177).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:24Z",
-   "kind": "photo-candidate",
-   "title": "Window Weather Sketch",
-   "ref": "https://commons.wikimedia.org/wiki/File:Ahrends_bruno_buehnenhalle_schule_am_meer_1929.png"
-  },
-  {
-   "at": "2026-11-29T13:45:27Z",
-   "kind": "photo-candidate",
-   "title": "Puddle Poetry",
-   "ref": "https://commons.wikimedia.org/wiki/File:Reflections_(2743908622).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:29Z",
-   "kind": "photo-candidate",
-   "title": "Chalk Number Dash",
-   "ref": "https://commons.wikimedia.org/wiki/File:HOARD_(FindID_437360).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:32Z",
-   "kind": "photo-candidate",
-   "title": "Leaf Catch",
-   "ref": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_SNOW_AND_LEAF_CATCH,_EAST_ELEVATION_-_Rogers_Locomotive_and_Machine_Works,_Millwright_Shop,_Spruce_and_Market_Streets,_Paterson,_Passaic_County,_NJ_HAER_NJ,16-PAT,20-C-1.tif"
-  },
-  {
-   "at": "2026-11-29T13:45:34Z",
-   "kind": "photo-candidate",
-   "title": "Mini-Me Flag",
-   "ref": "https://commons.wikimedia.org/wiki/File:At_Chicago_2024_009.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:35Z",
-   "kind": "photo-candidate",
-   "title": "Gratitude Chain",
-   "ref": "https://commons.wikimedia.org/wiki/File:CafeGratitude_storefront.jpg"
   }
  ]
 }
