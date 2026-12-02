@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-01T15:55:54Z",
+ "generated_at": "2026-12-02T15:06:35Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-01T15:55:54Z",
+ "last_data_change_at": "2026-12-02T15:06:35Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
-   "items": 326,
-   "checked_at": "2026-12-01T15:55:52Z",
-   "last_ok_at": "2026-12-01T15:55:52Z",
+   "items": 345,
+   "checked_at": "2026-12-02T15:06:32Z",
+   "last_ok_at": "2026-12-02T15:06:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-01T15:55:54Z",
-   "last_ok_at": "2026-12-01T15:55:54Z",
+   "checked_at": "2026-12-02T15:06:35Z",
+   "last_ok_at": "2026-12-02T15:06:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-01T15:55:51Z",
-   "last_ok_at": "2026-12-01T15:55:51Z",
+   "checked_at": "2026-12-02T15:06:31Z",
+   "last_ok_at": "2026-12-02T15:06:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-01T15:55:52Z",
-   "last_ok_at": "2026-12-01T15:55:52Z",
+   "checked_at": "2026-12-02T15:06:32Z",
+   "last_ok_at": "2026-12-02T15:06:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,372 +57,372 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-01T15:55:51Z",
-   "last_ok_at": "2026-12-01T15:55:51Z",
+   "checked_at": "2026-12-02T15:06:31Z",
+   "last_ok_at": "2026-12-02T15:06:31Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://cellcog.ai/blog/seedance-2-5-pricing/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.highonfilms.com/seedance-3-0-provider-checks/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Veo 3.1: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Veo 3.1 Fast / Veo 3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://mer.vin/2026/09/which-ai-video-models-actually-take-a-first-and-last-frame/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Sora 2 / Pro / Max: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://dev.to/stimlau/sora-vs-runway-openai-killed-sora-now-what-2692"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Wan 3.0 / 3.0 Prime: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.makeinfluencer.ai/guides/best-ai-video-generators-2026"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Hailuo 02 / 2.3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://magichour.ai/blog/hailuo-23-pricing"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "MiniMax H3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://pixo.video/blog/what-is-minimax-h3"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Luma App / Ray 3.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://magichour.ai/blog/kling-vs-pika-vs-luma"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Pika 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://alphasignal.ai/news/pika-rebuilds-into-a-full-creative-studio-routing-across-seven-ai-tools"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Marketing Studio video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://higgsfield.ai/pricing"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Grok Imagine Video 1.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://venice.ai/models/grok-imagine-1-5-lite"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Midjourney V1 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.krea.ai/blog/is-midjourney-free-pricing-video-and-free-alternatives-in-2026"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Kling 4.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Gemini Omni: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "LTX-2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://intelligibberish.com/articles/best-local-video-generation-models-by-vram/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Vidu S2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.prnewswire.com/news-releases/shengshu-technology-unveils-vidu-s2-bringing-real-time-interaction-and-editing-to-ai-video-302879976.html"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Mirage Tesseract: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://mirage.app/tesseract"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Runway Gen-4.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.techtimes.com/articles/326994/20260908/runway-ai-hits-200m-arr-enterprise-video-adoption-triples-existing-spend.htm"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Vidu Q4 Preview: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.vidu.com/pricing"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "FLUX 3 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.marktechpost.com/2026/07/26/black-forest-labs-releases-flux-3-a-multimodal-flow-model-for-image-video-audio-and-robot-action-prediction/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "PixVerse V6: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.yottalabs.ai/post/pixverse-v6-vs-c1-differences-api-2026"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Wan 2.7: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://poyo.ai/models/wan-2-7-video"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "source-change",
    "title": "Nano Banana 2 and Pro: source pages changed - queued for human review",
    "ref": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "GPT Image 2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Runway Aleph 2.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.therundown.ai/tools/aleph"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "source-change",
    "title": "Adobe Firefly: source pages changed - queued for human review",
    "ref": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://aitoolblaze.com/blog/elevenlabs-review-2026"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://en.wikipedia.org/wiki/Suno"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.topazlabs.com/astra"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "price-signal",
    "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Neural-Labs/cats-dogs-video",
-   "ref": "https://huggingface.co/Neural-Labs/cats-dogs-video"
+   "title": "New text-to-video model listed on Hugging Face: ZeyuLing/HFTrainer-MiniMax-H3-Base-FL2VA",
+   "ref": "https://huggingface.co/ZeyuLing/HFTrainer-MiniMax-H3-Base-FL2VA"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ZeyuLing/hftrainer_magi2_preview",
-   "ref": "https://huggingface.co/ZeyuLing/hftrainer_magi2_preview"
+   "title": "New text-to-video model listed on Hugging Face: ZMC2019/LongCat-Video-bf16",
+   "ref": "https://huggingface.co/ZMC2019/LongCat-Video-bf16"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: AXERA-TECH/MiniMax-H3-AX8860",
-   "ref": "https://huggingface.co/AXERA-TECH/MiniMax-H3-AX8860"
+   "title": "New text-to-video model listed on Hugging Face: andraskelborn/LTX-2.5-uncensored-v1.1-FP8",
+   "ref": "https://huggingface.co/andraskelborn/LTX-2.5-uncensored-v1.1-FP8"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: elliotmarsh/magi-2",
-   "ref": "https://huggingface.co/elliotmarsh/magi-2"
+   "title": "New text-to-video model listed on Hugging Face: Roland2531/MiniMax-H3-RDNA4-RX9070",
+   "ref": "https://huggingface.co/Roland2531/MiniMax-H3-RDNA4-RX9070"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: SarthakRawool/FastH3-FaceRefine-MLX",
-   "ref": "https://huggingface.co/SarthakRawool/FastH3-FaceRefine-MLX"
+   "title": "New text-to-video model listed on Hugging Face: aptech0081/h3_ref_char_replace_v1",
+   "ref": "https://huggingface.co/aptech0081/h3_ref_char_replace_v1"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
    "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: AmazonAndrew/FastH3-Omni-GGUF",
-   "ref": "https://huggingface.co/AmazonAndrew/FastH3-Omni-GGUF"
+   "title": "New text-to-video model listed on Hugging Face: samsungzone/Wan2.2-TI2V-5B",
+   "ref": "https://huggingface.co/samsungzone/Wan2.2-TI2V-5B"
   },
   {
-   "at": "2026-12-01T15:55:54Z",
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: CoRest: Multi-View Image Restoration with Geometric Guidance",
+   "ref": "http://arxiv.org/abs/2612.02445v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "ref": "http://arxiv.org/abs/2612.02428v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+   "ref": "http://arxiv.org/abs/2612.02403v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
+   "ref": "http://arxiv.org/abs/2612.02329v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: LeanWAM: Lean Imagination for Efficient World Action Model Training",
+   "ref": "http://arxiv.org/abs/2612.02077v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: CliffStop: How many steps do WAMs need?",
+   "ref": "http://arxiv.org/abs/2612.02072v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "ref": "http://arxiv.org/abs/2612.02018v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation",
+   "ref": "http://arxiv.org/abs/2612.01998v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment",
+   "ref": "http://arxiv.org/abs/2612.01879v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
+   "ref": "http://arxiv.org/abs/2612.01798v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation",
+   "ref": "http://arxiv.org/abs/2612.01465v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models",
+   "ref": "http://arxiv.org/abs/2612.01206v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation",
+   "ref": "http://arxiv.org/abs/2612.01190v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: 3D Manipulation Sketches Make Robot Data Generation Controllable",
+   "ref": "http://arxiv.org/abs/2612.01057v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+   "ref": "http://arxiv.org/abs/2612.00969v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene",
+   "ref": "http://arxiv.org/abs/2612.00289v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
+   "kind": "paper",
+   "title": "New arXiv paper: WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency",
+   "ref": "http://arxiv.org/abs/2612.00270v1"
+  },
+  {
+   "at": "2026-12-02T15:06:35Z",
    "kind": "paper",
    "title": "New arXiv paper: Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-   "ref": "http://arxiv.org/abs/2611.41909v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Anchor the Man, Move the Camera",
-   "ref": "http://arxiv.org/abs/2611.41760v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
-   "ref": "http://arxiv.org/abs/2611.41729v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple",
-   "ref": "http://arxiv.org/abs/2611.41728v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Generative Models are Generalist Multi-Task Dense Predictors",
-   "ref": "http://arxiv.org/abs/2611.41576v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Blur2Dynamics: Adapting Video Encoders to Infer Latent-Video Features from a Single Blurred Image",
-   "ref": "http://arxiv.org/abs/2611.41561v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation",
-   "ref": "http://arxiv.org/abs/2611.41540v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation",
-   "ref": "http://arxiv.org/abs/2611.41524v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
-   "ref": "http://arxiv.org/abs/2611.41298v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Fix4D: Repurposing Video Generative Priors for 4D Tracking Refinement",
-   "ref": "http://arxiv.org/abs/2611.41273v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References",
-   "ref": "http://arxiv.org/abs/2611.41197v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Semantic Delta Tokens for Autoregressive Video Generation",
-   "ref": "http://arxiv.org/abs/2611.40891v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: ClayBench: Evaluating Text-to-Clay-to-Video Generation",
-   "ref": "http://arxiv.org/abs/2611.40848v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control",
-   "ref": "http://arxiv.org/abs/2611.40827v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative",
-   "ref": "http://arxiv.org/abs/2611.40807v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: SGG: Semantically Grounded Generation for Referring Video Object Segmentation",
-   "ref": "http://arxiv.org/abs/2611.40670v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
-   "ref": "http://arxiv.org/abs/2611.40662v1"
-  },
-  {
-   "at": "2026-12-01T15:55:54Z",
-   "kind": "paper",
-   "title": "New arXiv paper: ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories",
-   "ref": "http://arxiv.org/abs/2611.40621v1"
+   "ref": "http://arxiv.org/abs/2611.41909v2"
   }
  ]
 }

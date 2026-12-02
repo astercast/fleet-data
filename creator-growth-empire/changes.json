@@ -1,6 +1,44 @@
 {
  "changes": [
   {
+   "id": "cw-are-creator-bffs-a-boon-for-brands-a43033",
+   "platform": "other",
+   "title": "Are creator BFFs a boon for brands?",
+   "summary": "Creator x brand sponsorships are one of the central pillars of our industry. At every event, every conference, on every call, we’re talking about brands and creators, the content they co-make, the performance of that content, and how everyone can benefit. With such an oft-covered topic, it’s rare we get a question about it that […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-02T15:06:35Z",
+   "announced_at": "2026-12-02T02:40:59Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/01/brand-creator-deals-currents-management-southern-mom-vault/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/01/brand-creator-deals-currents-management-southern-mom-vault/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "cw-google-shares-insights-into-2026-black-friday-tr-3517bf",
+   "platform": "other",
+   "title": "Google shares insights into 2026 Black Friday trends",
+   "summary": "<p>The company said search interest for &ldquo;deals&rdquo; hit a five-year high, while searches for &ldquo;return policy for online orders&rdquo; grew more than 5,000% over last year.</p> <p>&nbsp;</p>",
+   "detected_at": "2026-12-02T15:06:35Z",
+   "announced_at": "2026-12-01T23:28:29Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/google-shares-insights-into-2026-black-friday-trends/876093/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/google-shares-insights-into-2026-black-friday-trends/876093/"
+    }
+   ],
+   "category": "policy",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "yt-top-50-most-viewed-youtube-channels-worldwide-we-ebd633",
    "platform": "youtube",
    "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 11/29/2026",
@@ -2160,25 +2198,6 @@
     "c-read-phase5",
     "c-read-phase6"
    ]
-  },
-  {
-   "category": "policy",
-   "confidence": "single-source",
-   "detected_at": "2026-09-03T00:00:00Z",
-   "id": "yt-branded-content-2026",
-   "platform": "youtube",
-   "sources": [
-    {
-     "name": "Gyre, YouTube updates summer 2026",
-     "url": "https://gyre.pro/blog/youtube-updates-key-summer-changes-for-creators"
-    }
-   ],
-   "summary": "From September 3, YouTube auto-adds paid-promotion labels to undisclosed sponsorships, and creators get age and country limits for branded content. Disclose sponsorships up front, the platform now labels them for you if you don't.",
-   "title": "Paid product placements fold into the Branded Content Policy (Sept 2026)",
-   "affects": [
-    "c-read-rules",
-    "c-drill-firstdeal"
-   ]
   }
  ],
  "confidence_legend": {
@@ -2186,8 +2205,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-01T15:55:55Z",
+ "generated_at": "2026-12-02T15:06:35Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "version": "1.7.0"
 }

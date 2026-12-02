@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-01T15:59:23Z",
+ "generated_at": "2026-12-02T15:09:39Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-11-30T22:28:54Z",
+ "last_data_change_at": "2026-12-02T15:09:39Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-01T15:59:22Z",
-   "last_ok_at": "2026-12-01T15:59:22Z",
+   "checked_at": "2026-12-02T15:09:38Z",
+   "last_ok_at": "2026-12-02T15:09:38Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,86 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12441,
-   "checked_at": "2026-12-01T15:59:23Z",
-   "last_ok_at": "2026-12-01T15:59:23Z",
+   "items": 12454,
+   "checked_at": "2026-12-02T15:09:39Z",
+   "last_ok_at": "2026-12-02T15:09:39Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "26k-Mile 2011 Porsche 911 Turbo S Coupe",
+   "ref": "https://bringatrailer.com/listing/2011-porsche-911-turbo-s-coupe-73/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "One-Owner 2003 GMC Yukon SLT 4×4",
+   "ref": "https://bringatrailer.com/listing/2003-gmc-yukon-27/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "1989 Porsche 911 Carrera Targa G50",
+   "ref": "https://bringatrailer.com/listing/1989-porsche-911-carrera-targa-62/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "2010 Audi A4 Avant Premium 2.0T",
+   "ref": "https://bringatrailer.com/listing/2010-audi-a4-33/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "4.2L-Powered 1993 Land Rover Defender 110 NAS 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1993-land-rover-defender-110-nas-76/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "2022 Audi R8 V10 Performance Quattro Spyder",
+   "ref": "https://bringatrailer.com/listing/2022-audi-r8-v10-performance-quattro-spyder/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "1965 Chevrolet Corvette Convertible 327/300 L75 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1965-chevrolet-corvette-convertible-304/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "2004 Jeep Wrangler Sahara 4.0",
+   "ref": "https://bringatrailer.com/listing/2004-jeep-wrangler-301/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "5.7L TPI–Powered 1957 Chevrolet Bel Air Convertible",
+   "ref": "https://bringatrailer.com/listing/1957-chevrolet-bel-air-399/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "2001 Chevrolet Silverado 2500HD LT Extended Cab 8.1L 4×4",
+   "ref": "https://bringatrailer.com/listing/2001-chevrolet-silverado-2500hd-13/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "50k-Mile 2018 Toyota Land Cruiser URJ200",
+   "ref": "https://bringatrailer.com/listing/2018-toyota-land-cruiser-26/"
+  },
+  {
+   "at": "2026-12-02T15:09:39Z",
+   "kind": "sale",
+   "title": "2026 Porsche 911 GT3",
+   "ref": "https://bringatrailer.com/listing/2026-porsche-911-gt3-26/"
+  },
   {
    "at": "2026-11-30T22:28:54Z",
    "kind": "sale",
@@ -318,78 +390,6 @@
    "kind": "sale",
    "title": "49k-Mile 2015 GMC Yukon XL SLE Lexani Limousine Conversion",
    "ref": "https://bringatrailer.com/listing/2015-gmc-yukon-xl-5/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1995 Toyota Land Cruiser LX KZJ70 Turbodiesel 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1995-toyota-kzj70-2/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "2011 Bentley Continental GTC Mulliner",
-   "ref": "https://bringatrailer.com/listing/2011-bentley-continental-gtc-18/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1981 DeLorean DMC-12 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1981-delorean-dmc-12-210/"
-  },
-  {
-   "at": "2026-11-26T03:35:33Z",
-   "kind": "sale",
-   "title": "2015 BMW X5 xDrive35d",
-   "ref": "https://bringatrailer.com/listing/2015-bmw-x5-xdrive35d-23/"
-  },
-  {
-   "at": "2026-11-26T03:35:33Z",
-   "kind": "sale",
-   "title": "1978 Toyota Land Cruiser FJ43 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1978-toyota-land-cruiser-fj43-35/"
-  },
-  {
-   "at": "2026-11-26T03:35:33Z",
-   "kind": "sale",
-   "title": "1988 Jaguar XJ-S V12",
-   "ref": "https://bringatrailer.com/listing/1988-jaguar-xj-s-v12-21/"
-  },
-  {
-   "at": "2026-11-26T03:35:33Z",
-   "kind": "sale",
-   "title": "Marlin Blue 1965 Ford Mustang Fastback 289",
-   "ref": "https://bringatrailer.com/listing/1965-ford-mustang-1016/"
-  },
-  {
-   "at": "2026-11-25T19:13:55Z",
-   "kind": "sale",
-   "title": "2013 Porsche 911 Carrera S Cabriolet",
-   "ref": "https://bringatrailer.com/listing/2013-porsche-911-carrera-s-cabriolet-51/"
-  },
-  {
-   "at": "2026-11-25T19:13:55Z",
-   "kind": "sale",
-   "title": "2018 BMW X5 xDrive35i M Sport",
-   "ref": "https://bringatrailer.com/listing/2018-bmw-x5-xdrive35i-5/"
-  },
-  {
-   "at": "2026-11-25T19:13:55Z",
-   "kind": "sale",
-   "title": "1987 Mazda RX-7 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1987-mazda-rx-7-42/"
-  },
-  {
-   "at": "2026-11-25T19:13:55Z",
-   "kind": "sale",
-   "title": "2018 Dodge Challenger SRT Hellcat Widebody",
-   "ref": "https://bringatrailer.com/listing/2018-dodge-challenger-srt-hellcat-widebody-12/"
-  },
-  {
-   "at": "2026-11-25T19:13:55Z",
-   "kind": "sale",
-   "title": "13k-Mile 2020 Ford Mustang Shelby GT500 Carbon Fiber Track Pack",
-   "ref": "https://bringatrailer.com/listing/2020-ford-mustang-shelby-gt500-136/"
   }
  ]
 }
