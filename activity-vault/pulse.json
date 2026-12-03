@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-01T23:08:28Z",
+ "generated_at": "2026-12-03T04:17:34Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-01T23:07:24Z",
+ "last_data_change_at": "2026-12-03T04:16:35Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-01T23:08:28Z",
-   "last_ok_at": "2026-12-01T23:08:28Z",
+   "checked_at": "2026-12-03T04:17:34Z",
+   "last_ok_at": "2026-12-03T04:17:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-01T23:07:27Z",
-   "last_ok_at": "2026-12-01T23:07:27Z",
+   "checked_at": "2026-12-03T04:16:37Z",
+   "last_ok_at": "2026-12-03T04:16:37Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-01T23:07:25Z",
-   "last_ok_at": "2026-12-01T23:07:25Z",
+   "checked_at": "2026-12-03T04:16:35Z",
+   "last_ok_at": "2026-12-03T04:16:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-01T23:07:27Z",
-   "last_ok_at": "2026-12-01T23:07:27Z",
+   "checked_at": "2026-12-03T04:16:37Z",
+   "last_ok_at": "2026-12-03T04:16:37Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-01T23:07:26Z",
-   "last_ok_at": "2026-12-01T23:07:26Z",
+   "checked_at": "2026-12-03T04:16:36Z",
+   "last_ok_at": "2026-12-03T04:16:36Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-01T23:07:26Z",
-   "last_ok_at": "2026-12-01T23:07:26Z",
+   "checked_at": "2026-12-03T04:16:35Z",
+   "last_ok_at": "2026-12-03T04:16:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,19 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-01T23:07:24Z",
-   "last_ok_at": "2026-12-01T23:07:24Z",
+   "checked_at": "2026-12-03T04:16:35Z",
+   "last_ok_at": "2026-12-03T04:16:35Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-03T04:16:35Z",
+   "kind": "post",
+   "title": "How to Make a Menorah Hanukkah Craft with Shapes",
+   "ref": "https://handsonaswegrow.com/shape-menorah-hanukkah-craft/"
+  },
   {
    "at": "2026-12-01T23:07:24Z",
    "kind": "post",
