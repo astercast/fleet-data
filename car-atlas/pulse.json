@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-02T15:09:39Z",
+ "generated_at": "2026-12-03T17:18:54Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-02T15:09:39Z",
+ "last_data_change_at": "2026-12-03T17:18:54Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-02T15:09:38Z",
-   "last_ok_at": "2026-12-02T15:09:38Z",
+   "checked_at": "2026-12-03T17:18:54Z",
+   "last_ok_at": "2026-12-03T17:18:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,74 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12454,
-   "checked_at": "2026-12-02T15:09:39Z",
-   "last_ok_at": "2026-12-02T15:09:39Z",
+   "items": 12456,
+   "checked_at": "2026-12-03T17:18:54Z",
+   "last_ok_at": "2026-12-03T17:18:54Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "2008 Porsche 911 Turbo Coupe",
+   "ref": "https://bringatrailer.com/listing/2008-porsche-911-turbo-coupe-100/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "1977 Oldsmobile Cutlass Salon Colonnade Hardtop Coupe",
+   "ref": "https://bringatrailer.com/listing/1977-oldsmobile-cutlass-26/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "2018 Audi R8 V10 Plus Coupe",
+   "ref": "https://bringatrailer.com/listing/2018-audi-r8-v10-plus-coupe-10/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "35k-Mile 2011 GMC Sierra 1500 SLE Regular Cab",
+   "ref": "https://bringatrailer.com/listing/2011-gmc-sierra-1500-6/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "2024 BMW X5 M60i M Sport Professional",
+   "ref": "https://bringatrailer.com/listing/2024-bmw-x5-m60i-2/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "21k-Mile 2018 Alfa Romeo Stelvio Quadrifoglio",
+   "ref": "https://bringatrailer.com/listing/2018-alfa-romeo-stelvio-quadrifoglio-22/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "1967 Alfa Romeo Spider Duetto",
+   "ref": "https://bringatrailer.com/listing/1967-alfa-romeo-spider-duetto-1600-8/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "16k-Mile 2007 Jeep Grand Cherokee SRT8",
+   "ref": "https://bringatrailer.com/listing/2007-jeep-grand-cherokee-srt8-11/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "1,700-Mile 2010 Chevrolet Corvette Z06 2LZ",
+   "ref": "https://bringatrailer.com/listing/2010-chevrolet-corvette-z06-13/"
+  },
+  {
+   "at": "2026-12-03T17:18:54Z",
+   "kind": "sale",
+   "title": "1967 Chevrolet Corvette Convertible 427 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1967-chevrolet-corvette-convertible-377/"
+  },
   {
    "at": "2026-12-02T15:09:39Z",
    "kind": "sale",
@@ -330,66 +390,6 @@
    "kind": "sale",
    "title": "1974 Volkswagen Super Beetle",
    "ref": "https://bringatrailer.com/listing/1974-volkswagen-super-beetle-sedan-36/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "Original-Owner 1989 BMW M3",
-   "ref": "https://bringatrailer.com/listing/1989-bmw-m3-120/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1,100-Mile 2024 Jaguar F-Type P575 R75 Coupe",
-   "ref": "https://bringatrailer.com/listing/2024-jaguar-f-type-p575-r75-coupe-3/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "Whipple-Supercharged 2013 Ford Mustang Shelby GT500 Coupe Widebody",
-   "ref": "https://bringatrailer.com/listing/2013-ford-mustang-shelby-gt500-coupe-66-2/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1978 Triumph Spitfire 1500",
-   "ref": "https://bringatrailer.com/listing/1978-triumph-spitfire-33/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1973 Ford Mustang Mach 1 351",
-   "ref": "https://bringatrailer.com/listing/1973-ford-mustang-mach-1-37/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1989 Toyota Land Cruiser FJ62",
-   "ref": "https://bringatrailer.com/listing/1989-toyota-land-cruiser-fj62-325/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "Supercharged 416–Powered 2018 Chevrolet Camaro Coupe 1SS Redline Edition",
-   "ref": "https://bringatrailer.com/listing/2018-chevrolet-camaro-coupe-58/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "One-Owner 1996 Chevrolet Impala SS",
-   "ref": "https://bringatrailer.com/listing/1996-chevrolet-impala-ss-130/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1996 Volkswagen Golf Harlequin GL 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1996-volkswagen-golf-12/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "49k-Mile 2015 GMC Yukon XL SLE Lexani Limousine Conversion",
-   "ref": "https://bringatrailer.com/listing/2015-gmc-yukon-xl-5/"
   }
  ]
 }

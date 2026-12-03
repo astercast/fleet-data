@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-02T15:06:37Z",
+ "generated_at": "2026-12-03T17:15:18Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-02T15:06:36Z",
+ "last_data_change_at": "2026-12-03T17:15:17Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-02T15:06:35Z",
-   "last_ok_at": "2026-12-02T15:06:35Z",
+   "checked_at": "2026-12-03T17:15:16Z",
+   "last_ok_at": "2026-12-03T17:15:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-02T15:06:35Z",
-   "last_ok_at": "2026-12-02T15:06:35Z",
+   "checked_at": "2026-12-03T17:15:17Z",
+   "last_ok_at": "2026-12-03T17:15:17Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-02T15:06:36Z",
-   "last_ok_at": "2026-12-02T15:06:36Z",
+   "checked_at": "2026-12-03T17:15:18Z",
+   "last_ok_at": "2026-12-03T17:15:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-02T15:06:35Z",
-   "last_ok_at": "2026-12-02T15:06:35Z",
+   "checked_at": "2026-12-03T17:15:17Z",
+   "last_ok_at": "2026-12-03T17:15:17Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-02T15:06:36Z",
-   "last_ok_at": "2026-12-02T15:06:36Z",
+   "checked_at": "2026-12-03T17:15:17Z",
+   "last_ok_at": "2026-12-03T17:15:17Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-02T15:06:35Z",
+   "checked_at": "2026-12-03T17:15:16Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 114
+   "fails_in_a_row": 115
   },
   {
    "id": "ypp-help",
@@ -79,13 +79,49 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-02T15:06:37Z",
-   "last_ok_at": "2026-12-02T15:06:37Z",
+   "checked_at": "2026-12-03T17:15:18Z",
+   "last_ok_at": "2026-12-03T17:15:18Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-03T17:15:17Z",
+   "kind": "change",
+   "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+   "ref": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+  },
+  {
+   "at": "2026-12-03T17:15:17Z",
+   "kind": "change",
+   "title": "A YouTube Kids icon is selling out U.S. concert halls",
+   "ref": "https://www.tubefilter.com/2026/12/02/like-nastya-sold-out-concerts/"
+  },
+  {
+   "at": "2026-12-03T17:15:17Z",
+   "kind": "change",
+   "title": "Instagram implements algorithm opt-out for US teens",
+   "ref": "https://www.socialmediatoday.com/news/instagram-implements-algorithm-opt-out-for-us-teens/876234/"
+  },
+  {
+   "at": "2026-12-03T17:15:17Z",
+   "kind": "change",
+   "title": "Facebook expands AI disclosures",
+   "ref": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/"
+  },
+  {
+   "at": "2026-12-03T17:15:18Z",
+   "kind": "source-changed",
+   "title": "TikTok Newsroom page changed",
+   "ref": "https://newsroom.tiktok.com/en-us/"
+  },
+  {
+   "at": "2026-12-03T17:15:18Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
   {
    "at": "2026-12-02T15:06:36Z",
    "kind": "change",
@@ -97,18 +133,6 @@
    "kind": "change",
    "title": "Google shares insights into 2026 Black Friday trends",
    "ref": "https://www.socialmediatoday.com/news/google-shares-insights-into-2026-black-friday-trends/876093/"
-  },
-  {
-   "at": "2026-12-02T15:06:36Z",
-   "kind": "source-changed",
-   "title": "TikTok Newsroom page changed",
-   "ref": "https://newsroom.tiktok.com/en-us/"
-  },
-  {
-   "at": "2026-12-02T15:06:37Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-01T15:55:56Z",
@@ -409,30 +433,6 @@
    "kind": "change",
    "title": "Top 5 Branded Videos of the Week: The adrenaline spectrum",
    "ref": "https://www.tubefilter.com/2026/11/04/top-5-branded-videos-mrbeast-veritasium-civil-rights-lawyer/"
-  },
-  {
-   "at": "2026-11-04T06:05:15Z",
-   "kind": "change",
-   "title": "YouTube enlists educational creators to show the value of its interactive gaming hub",
-   "ref": "https://www.tubefilter.com/2026/11/03/youtube-educational-games-playables-veritasium/"
-  },
-  {
-   "at": "2026-11-04T06:05:15Z",
-   "kind": "change",
-   "title": "LinkedIn shares information on new creator insights options",
-   "ref": "https://www.socialmediatoday.com/news/linkedin-shares-information-on-new-creator-insights-options/873675/"
-  },
-  {
-   "at": "2026-11-03T23:17:00Z",
-   "kind": "change",
-   "title": "X, like YouTube, is offering bonuses to creators who consistently upload new videos",
-   "ref": "https://www.tubefilter.com/2026/11/03/x-video-kickstart-program-creator-bonus-monetization/"
-  },
-  {
-   "at": "2026-11-03T23:17:00Z",
-   "kind": "change",
-   "title": "YouTube is giving some creators a 30-day fix-it period before terminating their channels",
-   "ref": "https://www.tubefilter.com/2026/11/03/youtube-spam-policy-content-violation-grace-period-appeals/"
   }
  ]
 }
