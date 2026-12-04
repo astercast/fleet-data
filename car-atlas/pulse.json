@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-03T17:18:54Z",
+ "generated_at": "2026-12-04T09:42:26Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-03T17:18:54Z",
+ "last_data_change_at": "2026-12-04T09:42:26Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-03T17:18:54Z",
-   "last_ok_at": "2026-12-03T17:18:54Z",
+   "checked_at": "2026-12-04T09:42:25Z",
+   "last_ok_at": "2026-12-04T09:42:25Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,68 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12456,
-   "checked_at": "2026-12-03T17:18:54Z",
-   "last_ok_at": "2026-12-03T17:18:54Z",
+   "items": 12457,
+   "checked_at": "2026-12-04T09:42:26Z",
+   "last_ok_at": "2026-12-04T09:42:26Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "Supercharged 5.0L-Powered, GT350-Style 1965 Ford Mustang Fastback 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1965-ford-mustang-1028/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "2006 Porsche Cayenne S Titanium Edition",
+   "ref": "https://bringatrailer.com/listing/2006-porsche-cayenne-s-64-2/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "2008 Ford Mustang Bullitt",
+   "ref": "https://bringatrailer.com/listing/2008-ford-mustang-bullitt-118-2/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "1991 Toyota Land Cruiser FJ80",
+   "ref": "https://bringatrailer.com/listing/1991-toyota-land-cruiser-fj80-113/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "11k-Mile 1996 Porsche 911 Carrera Coupe",
+   "ref": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-111/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "2004 Chevrolet Silverado 1500 LS Sportside",
+   "ref": "https://bringatrailer.com/listing/2004-chevrolet-silverado-1500-58/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "1973 Pontiac Firebird Trans Am SD-455 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1973-pontiac-firebird-trans-am-21/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "2010 Toyota Camry LE V6",
+   "ref": "https://bringatrailer.com/listing/2010-toyota-camry-5/"
+  },
+  {
+   "at": "2026-12-04T09:42:26Z",
+   "kind": "sale",
+   "title": "2,900-Mile 2017 Dodge Challenger SRT Hellcat",
+   "ref": "https://bringatrailer.com/listing/2017-dodge-challenger-srt-hellcat-24-2/"
+  },
   {
    "at": "2026-12-03T17:18:54Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "1984 Porsche 911 Carrera Targa",
    "ref": "https://bringatrailer.com/listing/1984-porsche-911-carrera-targa-89/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "1,641cc-Powered 1977 Volkswagen Type 2 Double Cab Pickup",
-   "ref": "https://bringatrailer.com/listing/1977-volkswagen-type-2-double-cab-pickup-2/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "1992 Ford Mustang LX 5.0 Convertible 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1992-ford-mustang-81/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "23k-Mile 2014 Audi TT S Line Competition",
-   "ref": "https://bringatrailer.com/listing/2014-audi-tt-4/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1982 Toyota Land Cruiser FJ40 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1982-toyota-land-cruiser-fj40-122/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "47k-Mile 2001 Honda S2000",
-   "ref": "https://bringatrailer.com/listing/2001-honda-s2000-248/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "44k-Mile 2008 Porsche 911 Carrera Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2008-porsche-911-carrera-coupe-29/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "21k-Mile 2006 Honda S2000",
-   "ref": "https://bringatrailer.com/listing/2006-honda-s2000-201/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "32k-Mile 2018 Porsche 911 GT3",
-   "ref": "https://bringatrailer.com/listing/2018-porsche-911-gt3-209/"
-  },
-  {
-   "at": "2026-11-28T03:20:32Z",
-   "kind": "sale",
-   "title": "1974 Volkswagen Super Beetle",
-   "ref": "https://bringatrailer.com/listing/1974-volkswagen-super-beetle-sedan-36/"
   }
  ]
 }
