@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-04T09:39:48Z",
+ "generated_at": "2026-12-04T20:45:19Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-04T09:39:47Z",
+ "last_data_change_at": "2026-12-04T20:45:19Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-04T09:39:46Z",
-   "last_ok_at": "2026-12-04T09:39:46Z",
+   "checked_at": "2026-12-04T20:45:18Z",
+   "last_ok_at": "2026-12-04T20:45:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-04T09:39:47Z",
-   "last_ok_at": "2026-12-04T09:39:47Z",
+   "checked_at": "2026-12-04T20:45:18Z",
+   "last_ok_at": "2026-12-04T20:45:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-04T09:39:48Z",
-   "last_ok_at": "2026-12-04T09:39:48Z",
+   "checked_at": "2026-12-04T20:45:19Z",
+   "last_ok_at": "2026-12-04T20:45:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-04T09:39:46Z",
-   "last_ok_at": "2026-12-04T09:39:46Z",
+   "checked_at": "2026-12-04T20:45:18Z",
+   "last_ok_at": "2026-12-04T20:45:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-04T09:39:47Z",
-   "last_ok_at": "2026-12-04T09:39:47Z",
+   "checked_at": "2026-12-04T20:45:18Z",
+   "last_ok_at": "2026-12-04T20:45:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-04T09:39:46Z",
+   "checked_at": "2026-12-04T20:45:18Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 116
+   "fails_in_a_row": 117
   },
   {
    "id": "ypp-help",
@@ -79,13 +79,25 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-04T09:39:48Z",
-   "last_ok_at": "2026-12-04T09:39:48Z",
+   "checked_at": "2026-12-04T20:45:19Z",
+   "last_ok_at": "2026-12-04T20:45:19Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-04T20:45:19Z",
+   "kind": "source-changed",
+   "title": "TikTok Newsroom page changed",
+   "ref": "https://newsroom.tiktok.com/en-us/"
+  },
+  {
+   "at": "2026-12-04T20:45:19Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
   {
    "at": "2026-12-04T09:39:47Z",
    "kind": "change",
@@ -97,12 +109,6 @@
    "kind": "change",
    "title": "TikTok Shop drove more than $1B in early holiday sales in the US",
    "ref": "https://www.socialmediatoday.com/news/tiktok-shop-drove-more-than-1b-in-early-holiday-sales-in-the-us/876379/"
-  },
-  {
-   "at": "2026-12-04T09:39:48Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-03T17:15:17Z",
@@ -127,12 +133,6 @@
    "kind": "change",
    "title": "Facebook expands AI disclosures",
    "ref": "https://www.socialmediatoday.com/news/facebook-expands-ai-disclosures/876232/"
-  },
-  {
-   "at": "2026-12-03T17:15:18Z",
-   "kind": "source-changed",
-   "title": "TikTok Newsroom page changed",
-   "ref": "https://newsroom.tiktok.com/en-us/"
   },
   {
    "at": "2026-12-02T15:06:36Z",
@@ -433,12 +433,6 @@
    "kind": "change",
    "title": "LinkedIn details new creator insights options",
    "ref": "https://www.socialmediatoday.com/news/linkedin-details-new-creator-insights-options/873675/"
-  },
-  {
-   "at": "2026-11-04T21:18:32Z",
-   "kind": "change",
-   "title": "The code for YouTube’s Android app reveals a testing ground for Instagram-style social features",
-   "ref": "https://www.tubefilter.com/2026/11/04/youtube-android-app-tamba-social-media-platform/"
   }
  ]
 }

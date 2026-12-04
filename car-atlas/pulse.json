@@ -1,6 +1,6 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-04T09:42:26Z",
+ "generated_at": "2026-12-04T20:48:05Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-04T09:42:25Z",
-   "last_ok_at": "2026-12-04T09:42:25Z",
+   "checked_at": "2026-12-04T20:48:05Z",
+   "last_ok_at": "2026-12-04T20:48:05Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,9 +23,9 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12457,
-   "checked_at": "2026-12-04T09:42:26Z",
-   "last_ok_at": "2026-12-04T09:42:26Z",
+   "items": 12465,
+   "checked_at": "2026-12-04T20:48:05Z",
+   "last_ok_at": "2026-12-04T20:48:05Z",
    "error": null,
    "fails_in_a_row": 0
   }
