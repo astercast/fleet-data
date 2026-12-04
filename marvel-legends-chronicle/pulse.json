@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-03T04:16:33Z",
+ "generated_at": "2026-12-04T05:33:20Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-01T23:07:20Z",
+ "last_data_change_at": "2026-12-04T05:33:20Z",
  "sources": [
   {
    "id": "cmdstore",
    "label": "CMDStore catalog",
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
-   "items": 59,
-   "checked_at": "2026-12-03T04:16:29Z",
-   "last_ok_at": "2026-12-03T04:16:29Z",
+   "items": 58,
+   "checked_at": "2026-12-04T05:33:16Z",
+   "last_ok_at": "2026-12-04T05:33:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-03T04:16:33Z",
-   "last_ok_at": "2026-12-03T04:16:33Z",
+   "checked_at": "2026-12-04T05:33:20Z",
+   "last_ok_at": "2026-12-04T05:33:20Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-03T04:16:33Z",
-   "last_ok_at": "2026-12-03T04:16:33Z",
+   "checked_at": "2026-12-04T05:33:20Z",
+   "last_ok_at": "2026-12-04T05:33:20Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,19 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 60,
-   "checked_at": "2026-12-03T04:16:32Z",
-   "last_ok_at": "2026-12-03T04:16:32Z",
+   "checked_at": "2026-12-04T05:33:20Z",
+   "last_ok_at": "2026-12-04T05:33:20Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-04T05:33:20Z",
+   "kind": "story",
+   "title": "Marvel Legends Professor Hulk review (2026) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yUlJsT2liaExBc25BbDlVY0tOckZQVWd5dmdMSk1PZU1VdEsxRm5IWXJYSU94UEdvV1ppc0tnYWd4OHU4cXdoSl9pRnJ4SnBjUGxfTjJ4RDZONThJb1A5dGpJY2VEUW5oSlNQQ29ZN0VxTWNTZXBIVGROQ254dDA?oc=5"
+  },
   {
    "at": "2026-12-01T23:07:20Z",
    "kind": "story",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Hasbro Reveals New Marvel Legends Secret Wars and Ghost Rider Figures - LaughingPlace.com",
    "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnE5OWlQVWVjYVFINHE4RVdaQ18xMTB3dDBKdkVnaXVOdFJwMHl6bExXdEpvREI4czR5anhIZWlmYnkyb1V2SlpZckIxNGo2S29HM0xyclBSanFjSG9ZWTFLY0RYSEJQZ3pBVG5vbF9nWFFPSm9GX0lJVHQ2Rk1nYXQ5MWJySFp1QkFPZGdlV3A0Q281bURONDRpVzd0NmNZcVdWUTdpbFdsSnBoemxpNGF5aw?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Marvel Legends Series Secret Wars Doctor Doom and Superior Iron Man & The Maker 2-pack unveiled by Hasbro - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOGthUFc0SHpYNzBTT0pqN3dZVlZEYW1zTldUYWE4c1puX0ZEMDJ6eVNJT05yNk85ZGtaZ0FHdmdlLXdGY0ozN0VxQmxUMzNUSFNiSzN4Slp3cXYxSVFocDhuQ3M5eHFqbm5wNFZtdF96eWMtVHJkS0o4a3BPU0tleGRhRy1pUWVwdkdlRDNkOTBsR0VZdlBRUng2ckEwSEQ3S1Ztb1FuQWtmZnpYNm41ZFpUaDVhQU5QbzJHeXZzOExfVUQtQ0ZiMngyV2JvbEEz?oc=5"
   }
  ]
 }
