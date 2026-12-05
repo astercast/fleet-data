@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-04T05:34:20Z",
+ "generated_at": "2026-12-05T13:44:27Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-04T05:33:21Z",
+ "last_data_change_at": "2026-12-05T13:43:33Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-04T05:34:20Z",
-   "last_ok_at": "2026-12-04T05:34:20Z",
+   "checked_at": "2026-12-05T13:44:27Z",
+   "last_ok_at": "2026-12-05T13:44:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-04T05:33:24Z",
-   "last_ok_at": "2026-12-04T05:33:24Z",
+   "checked_at": "2026-12-05T13:43:34Z",
+   "last_ok_at": "2026-12-05T13:43:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-04T05:33:22Z",
-   "last_ok_at": "2026-12-04T05:33:22Z",
+   "checked_at": "2026-12-05T13:43:32Z",
+   "last_ok_at": "2026-12-05T13:43:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-04T05:33:24Z",
-   "last_ok_at": "2026-12-04T05:33:24Z",
+   "checked_at": "2026-12-05T13:43:34Z",
+   "last_ok_at": "2026-12-05T13:43:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-04T05:33:23Z",
-   "last_ok_at": "2026-12-04T05:33:23Z",
+   "checked_at": "2026-12-05T13:43:33Z",
+   "last_ok_at": "2026-12-05T13:43:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-04T05:33:22Z",
-   "last_ok_at": "2026-12-04T05:33:22Z",
+   "checked_at": "2026-12-05T13:43:32Z",
+   "last_ok_at": "2026-12-05T13:43:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,31 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-04T05:33:21Z",
-   "last_ok_at": "2026-12-04T05:33:21Z",
+   "checked_at": "2026-12-05T13:43:31Z",
+   "last_ok_at": "2026-12-05T13:43:31Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-05T13:43:33Z",
+   "kind": "post",
+   "title": "Candy Cane Activities for Kids",
+   "ref": "https://littlebinsforlittlehands.com/christmas-candy-stem-challenge-structure/"
+  },
+  {
+   "at": "2026-12-05T13:43:33Z",
+   "kind": "post",
+   "title": "Printable Hanukkah Activities for Kids",
+   "ref": "https://littlebinsforlittlehands.com/hanukkah-activities/"
+  },
+  {
+   "at": "2026-12-05T13:43:34Z",
+   "kind": "post",
+   "title": "Free Festive Printable Hanukkah Activity Book For Kids",
+   "ref": "https://kidsactivitiesblog.com/311031/free-festive-printable-hanukkah-activity-book-for-kids/"
+  },
   {
    "at": "2026-12-04T05:33:21Z",
    "kind": "post",

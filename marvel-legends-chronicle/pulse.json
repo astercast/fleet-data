@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-04T05:33:20Z",
+ "generated_at": "2026-12-05T13:43:29Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-04T05:33:20Z",
+ "last_data_change_at": "2026-12-05T13:43:28Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 58,
-   "checked_at": "2026-12-04T05:33:16Z",
-   "last_ok_at": "2026-12-04T05:33:16Z",
+   "checked_at": "2026-12-05T13:43:25Z",
+   "last_ok_at": "2026-12-05T13:43:25Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-04T05:33:20Z",
-   "last_ok_at": "2026-12-04T05:33:20Z",
+   "checked_at": "2026-12-05T13:43:29Z",
+   "last_ok_at": "2026-12-05T13:43:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-04T05:33:20Z",
-   "last_ok_at": "2026-12-04T05:33:20Z",
+   "checked_at": "2026-12-05T13:43:29Z",
+   "last_ok_at": "2026-12-05T13:43:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,14 +45,50 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 60,
-   "checked_at": "2026-12-04T05:33:20Z",
-   "last_ok_at": "2026-12-04T05:33:20Z",
+   "items": 52,
+   "checked_at": "2026-12-05T13:43:28Z",
+   "last_ok_at": "2026-12-05T13:43:28Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-05T13:43:28Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Vintage Retro Series Smythe Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-smythe-action-figure"
+  },
+  {
+   "at": "2026-12-05T13:43:28Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic #12 Micronauts Acroyear Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-12-micronauts-acroyear-action-figure"
+  },
+  {
+   "at": "2026-12-05T13:43:28Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Avengers Doomsday Doctor Doom Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-avengers-doomsday-doctor-doom-action-figure"
+  },
+  {
+   "at": "2026-12-05T13:43:29Z",
+   "kind": "story",
+   "title": "X-Men '97 and Wolverine Highlight Hasbro's Newest Marvel Legends Line - Comic Book Resources",
+   "ref": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OWHFxTTdEbC1LVmszQ010RFFTYjM0bDFZbFUtUVVCSHlXOGh5Y2loRVhwN0ktRUNHa1FDUnpOcHJNVHVXSHhsZDFmN3huYW1oTWt6OExOaGRVSFBTcW5kMGljNEo3SHNpenhtYURB?oc=5"
+  },
+  {
+   "at": "2026-12-05T13:43:29Z",
+   "kind": "story",
+   "title": "Check out the Hasbro CCXP 2026 reveals – GI Joe, Marvel Legends and more - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByYllwMEhHZGdnYzhwdWlBLVR1eGNzUS1Wck42d1JKUzBJV19BdVdtdHo2Q0h5YXNaU210d2hqbm9sazNlWk15VjRvN3FiRkRPckZZazJJTzZlSmRWOVdLZG5Mdnc4R3BsM3hSbUJITTB4a2taZEJhZTB3czJ6N0U?oc=5"
+  },
+  {
+   "at": "2026-12-05T13:43:29Z",
+   "kind": "story",
+   "title": "Daredevil Confirmed for 2027 Return in Secret Wars Marvel Legends Series - FandomWire",
+   "ref": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUVJqT1d6WVY3dGwtYXlOa18yX1YtcFBzRFo5Ym12ZURraDFNUEVUUWlSdGxXdGRIeEtGcUVtSHdfNEEtZmNBWFZONlFrVjMydXlKUm53XzJYcjdQcW8zaWJxMlVTSjQ3MEEwcFBjcFZZQmdqT0JUV2ZtRUl3N2NTZ1JPN0pYX1k?oc=5"
+  },
   {
    "at": "2026-12-04T05:33:20Z",
    "kind": "story",
@@ -376,42 +412,6 @@
    "kind": "story",
    "title": "Marvel Legends unveils Superior Iron Man, The Maker and Ghost Rider on motorcycle - Foro3D",
    "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUtzaXF3MkN2UkFfZU5BMW1TaHFlY0p0WTM4djFBRUxmZi1Rd3F5UTlVQU9JTTZGWTRiay1XcnhKbWE0c20yUDVROUVmeGFUWWZOX2VTU1dobncxUGJhdHdnMHRJQlN2N3l4RVJrSjkxTDhyUkQ4elM4eVBMMmtZUHJuMVJkc01zN1ROdWNsZ0lGZS0zcmJFMDhHZUJMakFSb3ZLUG5vRE11YjZuY0RvRF93?oc=5"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "story",
-   "title": "Tons of Marvel Legends Figures Are Up To $40 Off With This Deal - ComicBook.com",
-   "ref": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2xwQ0E5aF95OHFWeTMtcE8xa3VneXVOY2lSVTlaYXduZnpGNnBweDVrTW5CTEtzRWQwLVJHSnB1X3JBSEhJZl9vUWtvNDQyUkxLV3dEVFNzWUdjeTNXdGdNQW9vakcwMVhJdmRRR1N1Nktka1N5LTBqREJmVGRQNHN2SkNtYkU?oc=5"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "story",
-   "title": "Marvel Legends Secret Wars Ice Man Figure Pre-0rders Launch Today - ComicBook.com",
-   "ref": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjJpZTd3d2V4TndfZmZHTDdHQmZOSzRwZW5nZ0RUa19rWkdmbVhxc2NxUWZ5OFF4MzRMNTR4LWtTcjJhZFh4ZTVxMEVpQ29OV0pXZzRiSl9ZV29hQUQzTU16MVJURnZvSVVRMFBVWDQ3OW1kUnFzR1lXTGxDMm5IQ1E4dmNER3ZEenFTbzRDYTNGN09LNFpV?oc=5"
-  },
-  {
-   "at": "2026-11-18T13:25:00Z",
-   "kind": "story",
-   "title": "Amazon Black Friday Sales 2026 Toy Sales - Toy Habits",
-   "ref": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PYm9INk5JWnJMSVlfcEZJNkp0dE5aYU9EYWhzQW52WnZlMk0yWndfWGRrNzVuek8tRmNmLVBRQ3AtcFIyY1BPWWtXc3JIc1dicWF3VEJRbVBWMlF5bXgxcGtnQUtPY0ktRUFpYjl1M04?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:54Z",
-   "kind": "catalog",
-   "title": "CMDStore: Marvel Legends X-Men 97' 7 Inch Action Figure Deluxe - Beast (Shelf Wear Packaging)",
-   "ref": "https://cmdstore.com/products/marvel-legends-x-men-97-deluxe-beast-5010996448019dmg"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Secret Wars Doctor Doom highlights Hasbro’s latest Marvel Legends reveals - Comics Beat",
-   "ref": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVhqU1NHQXR2Um40QnpSM3VNNFNmY3V5MlpDQTRtWi1sOUhpenlWWUdydzVSRnBhd3ZVeDlaLWRWSm9QTFhjU1p2d0MxczI0UGhkN0VjQXVGbnIzS09CU09BY1M0TzlKbGU0RlNuTFpDRDNfQWM0ZlFBNGlPaTVrOVJhTzUyQ3V4ZDZUMFFCdXgta3pHdXRDV0NOaEpzaDBC?oc=5"
-  },
-  {
-   "at": "2026-11-17T13:49:57Z",
-   "kind": "story",
-   "title": "Hasbro Reveals New Marvel Legends Secret Wars and Ghost Rider Figures - LaughingPlace.com",
-   "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnE5OWlQVWVjYVFINHE4RVdaQ18xMTB3dDBKdkVnaXVOdFJwMHl6bExXdEpvREI4czR5anhIZWlmYnkyb1V2SlpZckIxNGo2S29HM0xyclBSanFjSG9ZWTFLY0RYSEJQZ3pBVG5vbF9nWFFPSm9GX0lJVHQ2Rk1nYXQ5MWJySFp1QkFPZGdlV3A0Q281bURONDRpVzd0NmNZcVdWUTdpbFdsSnBoemxpNGF5aw?oc=5"
   }
  ]
 }

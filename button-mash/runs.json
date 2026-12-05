@@ -1,10 +1,10 @@
 {
- "at": "2026-12-04T05:34:20Z",
+ "at": "2026-12-05T13:44:27Z",
  "runs": [
   {
    "collector": "scripts/heartbeat/portplay.py",
    "ok": true,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "error": null
   }
  ]
