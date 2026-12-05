@@ -1,7 +1,57 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-05T02:55:05Z",
+ "generated_at": "2026-12-05T11:48:32Z",
  "items": [
+  {
+   "id": "hf-valentinenzeakor/fly-1-preview",
+   "at": "2026-12-05T10:44:20Z",
+   "model": "valentinenzeakor/fly-1-preview",
+   "title": "New text-to-video model listed on Hugging Face: valentinenzeakor/fly-1-preview",
+   "url": "https://huggingface.co/valentinenzeakor/fly-1-preview",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Neural-Labs/Durox-1.0",
+   "at": "2026-12-05T10:43:24Z",
+   "model": "Neural-Labs/Durox-1.0",
+   "title": "New text-to-video model listed on Hugging Face: Neural-Labs/Durox-1.0",
+   "url": "https://huggingface.co/Neural-Labs/Durox-1.0",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-valentinenzeakor/fly2.2-TI2V-5B",
+   "at": "2026-12-05T10:40:25Z",
+   "model": "valentinenzeakor/fly2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: valentinenzeakor/fly2.2-TI2V-5B",
+   "url": "https://huggingface.co/valentinenzeakor/fly2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-valentinenzeakor/fly2.2-T2V-A14B",
+   "at": "2026-12-05T10:37:51Z",
+   "model": "valentinenzeakor/fly2.2-T2V-A14B",
+   "title": "New text-to-video model listed on Hugging Face: valentinenzeakor/fly2.2-T2V-A14B",
+   "url": "https://huggingface.co/valentinenzeakor/fly2.2-T2V-A14B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Kinimod84/PinkCherry-NSFW_MiniMax-H3",
+   "at": "2026-12-05T03:02:37Z",
+   "model": "Kinimod84/PinkCherry-NSFW_MiniMax-H3",
+   "title": "New text-to-video model listed on Hugging Face: Kinimod84/PinkCherry-NSFW_MiniMax-H3",
+   "url": "https://huggingface.co/Kinimod84/PinkCherry-NSFW_MiniMax-H3",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-05",
    "at": "2026-12-05T02:54:59+00:00",
@@ -1448,56 +1498,6 @@
    "model": "",
    "title": "New arXiv paper: Fixed-Point Smoothing for Group-Wise Quantization",
    "url": "http://arxiv.org/abs/2612.05140v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.05088v1",
-   "at": "2026-12-03T06:43:12Z",
-   "model": "",
-   "title": "New arXiv paper: EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos",
-   "url": "http://arxiv.org/abs/2612.05088v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Bugstarzmedia/big-starz-media",
-   "at": "2026-12-03T05:23:50Z",
-   "model": "Bugstarzmedia/big-starz-media",
-   "title": "New text-to-video model listed on Hugging Face: Bugstarzmedia/big-starz-media",
-   "url": "https://huggingface.co/Bugstarzmedia/big-starz-media",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.04959v1",
-   "at": "2026-12-03T04:27:14Z",
-   "model": "",
-   "title": "New arXiv paper: What to Cache for Consistent Autoregressive Video Generation",
-   "url": "http://arxiv.org/abs/2612.04959v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.04851v1",
-   "at": "2026-12-03T02:34:15Z",
-   "model": "",
-   "title": "New arXiv paper: MOTSR: Learning Multi-Order Temporal Dynamics with Spatial Residuals for Generalizable AI-Generated Video Detection",
-   "url": "http://arxiv.org/abs/2612.04851v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.04640v1",
-   "at": "2026-12-02T21:13:34Z",
-   "model": "",
-   "title": "New arXiv paper: The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation",
-   "url": "http://arxiv.org/abs/2612.04640v1",
    "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
