@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-05T11:51:30Z",
+ "generated_at": "2026-12-05T20:25:36Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-05T02:57:28Z",
+ "last_data_change_at": "2026-12-05T20:25:36Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-05T11:51:29Z",
-   "last_ok_at": "2026-12-05T11:51:29Z",
+   "checked_at": "2026-12-05T20:25:36Z",
+   "last_ok_at": "2026-12-05T20:25:36Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,67 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12465,
-   "checked_at": "2026-12-05T11:51:30Z",
-   "last_ok_at": "2026-12-05T11:51:30Z",
+   "checked_at": "2026-12-05T20:25:36Z",
+   "last_ok_at": "2026-12-05T20:25:36Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "1976 Toyota Land Cruiser FJ40",
+   "ref": "https://bringatrailer.com/listing/1976-toyota-land-cruiser-fj40-172/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "37k-Mile 2006 Jeep Wrangler Unlimited Rubicon 4.0",
+   "ref": "https://bringatrailer.com/listing/2006-jeep-wrangler-423/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "2013 BMW X5 xDrive35i",
+   "ref": "https://bringatrailer.com/listing/2013-bmw-x5-77/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "1982 Chevrolet Corvette",
+   "ref": "https://bringatrailer.com/listing/1982-chevrolet-corvette-191-2/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "1968 Plymouth Barracuda Formula S Coupe 340",
+   "ref": "https://bringatrailer.com/listing/1968-plymouth-barracuda-58/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "2009 BMW M3 Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2009-bmw-m3-coupe-71/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "11k-Mile 2002 Pontiac Firebird Trans Am WS6 Coupe",
+   "ref": "https://bringatrailer.com/listing/2002-pontiac-firebird-trans-am-coupe-108/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "6k-Mile 1981 DeLorean DMC-12 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1981-delorean-dmc-12-207/"
+  },
+  {
+   "at": "2026-12-05T20:25:36Z",
+   "kind": "sale",
+   "title": "Modified 1992 Ford Bronco Custom",
+   "ref": "https://bringatrailer.com/listing/1992-ford-bronco-80/"
+  },
   {
    "at": "2026-12-05T02:57:28Z",
    "kind": "sale",
@@ -336,54 +390,6 @@
    "kind": "sale",
    "title": "2015 Land Rover Range Rover Sport SE",
    "ref": "https://bringatrailer.com/listing/2015-land-rover-range-rover-sport-41/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "2012 Land Rover Range Rover HSE",
-   "ref": "https://bringatrailer.com/listing/2012-land-rover-range-rover-231/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "One-Family-Owned, 811-Mile 1996 Chevrolet Impala SS",
-   "ref": "https://bringatrailer.com/listing/1996-chevrolet-impala-ss-131/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "406-Powered 1969 Chevrolet Camaro 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1969-chevrolet-camaro-656/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "3,900-Mile 2000 Porsche 911 Carrera 4 Coupe Millennium Edition 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2000-porsche-911-millennium-edition/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "30-Years-Owned 1993 Chevrolet Corvette ZR-1 40th Anniversary",
-   "ref": "https://bringatrailer.com/listing/1993-chevrolet-corvette-zr-1-49/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "1981 Chevrolet Camaro Z28",
-   "ref": "https://bringatrailer.com/listing/1981-chevrolet-camaro-z28-36/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "37k-Mile 2004 Chevrolet Silverado 1500",
-   "ref": "https://bringatrailer.com/listing/2004-chevrolet-silverado-1500-59/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "1953 Hudson Hornet Club Coupe",
-   "ref": "https://bringatrailer.com/listing/1953-hudson-hornet-11/"
   }
  ]
 }
