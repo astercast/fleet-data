@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-04T20:48:05Z",
+ "generated_at": "2026-12-05T02:57:28Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-04T09:42:26Z",
+ "last_data_change_at": "2026-12-05T02:57:28Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-04T20:48:05Z",
-   "last_ok_at": "2026-12-04T20:48:05Z",
+   "checked_at": "2026-12-05T02:57:27Z",
+   "last_ok_at": "2026-12-05T02:57:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,73 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12465,
-   "checked_at": "2026-12-04T20:48:05Z",
-   "last_ok_at": "2026-12-04T20:48:05Z",
+   "checked_at": "2026-12-05T02:57:28Z",
+   "last_ok_at": "2026-12-05T02:57:28Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "1969 Pontiac Grand Prix Model SJ 428 HO 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1969-pontiac-grand-prix-25/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "25-Years-Owned 1986 Ferrari Testarossa",
+   "ref": "https://bringatrailer.com/listing/1986-ferrari-testarossa-53/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "2003 Porsche 911 Turbo Coupe",
+   "ref": "https://bringatrailer.com/listing/2003-porsche-911-turbo-coupe-137/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "2002 Porsche 911 Carrera 4S Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-4s-coupe-56/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "1997 Toyota Supra Turbo 15th Anniversary 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1997-toyota-supra-98/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "19k-Mile 2018 Alfa Romeo Giulia Quadrifoglio",
+   "ref": "https://bringatrailer.com/listing/2018-alfa-romeo-giulia-quadrifoglio-30/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "LS3-Powered 2002 Porsche 911 Carrera Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-coupe-89/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "2017 Porsche Cayenne GTS",
+   "ref": "https://bringatrailer.com/listing/2017-porsche-cayenne-gts-23/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "2006 Toyota Land Cruiser UZJ100",
+   "ref": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-117/"
+  },
+  {
+   "at": "2026-12-05T02:57:28Z",
+   "kind": "sale",
+   "title": "2025 Porsche 911 GT3 RS Weissach",
+   "ref": "https://bringatrailer.com/listing/2025-porsche-911-gt3-rs-36/"
+  },
   {
    "at": "2026-12-04T09:42:26Z",
    "kind": "sale",
@@ -262,12 +322,6 @@
   {
    "at": "2026-11-30T22:28:54Z",
    "kind": "sale",
-   "title": "2006 Toyota Land Cruiser UZJ100",
-   "ref": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-115/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
    "title": "1969 Jeep CJ-5",
    "ref": "https://bringatrailer.com/listing/1969-jeep-cj-5-11/"
   },
@@ -330,66 +384,6 @@
    "kind": "sale",
    "title": "1953 Hudson Hornet Club Coupe",
    "ref": "https://bringatrailer.com/listing/1953-hudson-hornet-11/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "2025 Chevrolet Corvette Z06 Coupe 2LZ",
-   "ref": "https://bringatrailer.com/listing/2025-chevrolet-corvette-z06-43/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "46k-Mile 2013 Chevrolet Corvette 427 Convertible 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2013-chevrolet-corvette-427-convertible-99/"
-  },
-  {
-   "at": "2026-11-30T00:04:36Z",
-   "kind": "sale",
-   "title": "Modified, 2,300-Mile 2015 Jeep Wrangler Unlimited Rubicon",
-   "ref": "https://bringatrailer.com/listing/2015-jeep-wrangler-154/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "2002 Pontiac Firebird Trans Am WS6 Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2002-pontiac-firebird-trans-am-coupe-106/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "15k-Mile 2015 Chevrolet Corvette Z06 Coupe 2LZ Z07 7-Speed",
-   "ref": "https://bringatrailer.com/listing/2015-chevrolet-corvette-z06-coupe-96/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "454-Powered 1969 Chevrolet Camaro Coupe",
-   "ref": "https://bringatrailer.com/listing/1969-chevrolet-camaro-666/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "1999 GMC Sierra 1500 SLT Z71 4×4",
-   "ref": "https://bringatrailer.com/listing/1999-gmc-sierra-1500-10/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "2004 Chevrolet Corvette Coupe Commemorative Edition",
-   "ref": "https://bringatrailer.com/listing/2004-chevrolet-corvette-coupe-44/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "2008 Toyota Tacoma 5-Speed",
-   "ref": "https://bringatrailer.com/listing/2008-toyota-tacoma-22/"
-  },
-  {
-   "at": "2026-11-28T23:41:55Z",
-   "kind": "sale",
-   "title": "1984 Porsche 911 Carrera Targa",
-   "ref": "https://bringatrailer.com/listing/1984-porsche-911-carrera-targa-89/"
   }
  ]
 }

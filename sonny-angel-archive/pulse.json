@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-04T20:48:06Z",
+ "generated_at": "2026-12-05T02:57:29Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-12-03T17:18:55Z",
+ "last_data_change_at": "2026-12-05T02:57:29Z",
  "sources": [
   {
    "id": "store",
@@ -13,13 +13,43 @@
    "url": "https://sonnyangelusa.com",
    "ok": true,
    "items": 18,
-   "checked_at": "2026-12-04T20:48:06Z",
-   "last_ok_at": "2026-12-04T20:48:06Z",
+   "checked_at": "2026-12-05T02:57:29Z",
+   "last_ok_at": "2026-12-05T02:57:29Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-05T02:57:29Z",
+   "kind": "stock",
+   "title": "HIPPERS Dreaming Series: back in stock at the official store",
+   "ref": "hippers-dreaming"
+  },
+  {
+   "at": "2026-12-05T02:57:29Z",
+   "kind": "stock",
+   "title": "Snack Series: back in stock at the official store",
+   "ref": "snack"
+  },
+  {
+   "at": "2026-12-05T02:57:29Z",
+   "kind": "stock",
+   "title": "Fruit Series: back in stock at the official store",
+   "ref": "fruit"
+  },
+  {
+   "at": "2026-12-05T02:57:29Z",
+   "kind": "stock",
+   "title": "HIPPERS Harvest Series: sold out at the official store",
+   "ref": "hippers-harvest"
+  },
+  {
+   "at": "2026-12-05T02:57:29Z",
+   "kind": "stock",
+   "title": "Flower Series: back in stock at the official store",
+   "ref": "flower"
+  },
   {
    "at": "2026-12-03T17:18:55Z",
    "kind": "stock",
@@ -36,12 +66,6 @@
    "at": "2026-12-02T15:09:40Z",
    "kind": "stock",
    "title": "HIPPERS Dreaming Series: sold out at the official store",
-   "ref": "hippers-dreaming"
-  },
-  {
-   "at": "2026-12-01T15:59:24Z",
-   "kind": "stock",
-   "title": "HIPPERS Dreaming Series: back in stock at the official store",
    "ref": "hippers-dreaming"
   },
   {
@@ -115,12 +139,6 @@
    "kind": "stock",
    "title": "Snack Series: sold out at the official store",
    "ref": "snack"
-  },
-  {
-   "at": "2026-11-19T11:34:10Z",
-   "kind": "stock",
-   "title": "HIPPERS Harvest Series: sold out at the official store",
-   "ref": "hippers-harvest"
   },
   {
    "at": "2026-11-10T01:34:47Z",
