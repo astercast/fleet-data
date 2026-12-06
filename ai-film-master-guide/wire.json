@@ -1,7 +1,67 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-06T02:17:42Z",
+ "generated_at": "2026-12-06T11:46:09Z",
  "items": [
+  {
+   "id": "hf-Efficient-Large-Model/SANA-Video_2.5",
+   "at": "2026-12-06T10:22:23Z",
+   "model": "Efficient-Large-Model/SANA-Video_2.5",
+   "title": "New text-to-video model listed on Hugging Face: Efficient-Large-Model/SANA-Video_2.5",
+   "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-NoiraDEVIL/NoiraDEVIL-H3-Mixed",
+   "at": "2026-12-06T09:11:23Z",
+   "model": "NoiraDEVIL/NoiraDEVIL-H3-Mixed",
+   "title": "New text-to-video model listed on Hugging Face: NoiraDEVIL/NoiraDEVIL-H3-Mixed",
+   "url": "https://huggingface.co/NoiraDEVIL/NoiraDEVIL-H3-Mixed",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-DollasAndSpence/vect0r_style_wan_v2-lora",
+   "at": "2026-12-06T07:16:17Z",
+   "model": "DollasAndSpence/vect0r_style_wan_v2-lora",
+   "title": "New text-to-video model listed on Hugging Face: DollasAndSpence/vect0r_style_wan_v2-lora",
+   "url": "https://huggingface.co/DollasAndSpence/vect0r_style_wan_v2-lora",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-davetha/LTX-2.5-Distilled-Radiance-IQ8R-R25",
+   "at": "2026-12-06T07:11:51Z",
+   "model": "davetha/LTX-2.5-Distilled-Radiance-IQ8R-R25",
+   "title": "New text-to-video model listed on Hugging Face: davetha/LTX-2.5-Distilled-Radiance-IQ8R-R25",
+   "url": "https://huggingface.co/davetha/LTX-2.5-Distilled-Radiance-IQ8R-R25",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-thepru/PinkCherry-NSFW_MiniMax-H3",
+   "at": "2026-12-06T04:59:18Z",
+   "model": "thepru/PinkCherry-NSFW_MiniMax-H3",
+   "title": "New text-to-video model listed on Hugging Face: thepru/PinkCherry-NSFW_MiniMax-H3",
+   "url": "https://huggingface.co/thepru/PinkCherry-NSFW_MiniMax-H3",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Yey467/Wan2.2-TI2V-5B",
+   "at": "2026-12-06T03:21:44Z",
+   "model": "Yey467/Wan2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: Yey467/Wan2.2-TI2V-5B",
+   "url": "https://huggingface.co/Yey467/Wan2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-06",
    "at": "2026-12-06T02:17:37+00:00",
@@ -1438,66 +1498,6 @@
    "model": "FLUX 3 Video",
    "title": "FLUX 3 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.marktechpost.com/2026/07/26/black-forest-labs-releases-flux-3-a-multimodal-flow-model-for-image-video-audio-and-robot-action-prediction/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Vidu Q4 Preview-2026-12-03",
-   "at": "2026-12-03T17:14:13+00:00",
-   "model": "Vidu Q4 Preview",
-   "title": "Vidu Q4 Preview: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.vidu.com/pricing",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Gen-4.5-2026-12-03",
-   "at": "2026-12-03T17:14:04+00:00",
-   "model": "Runway Gen-4.5",
-   "title": "Runway Gen-4.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.techtimes.com/articles/326994/20260908/runway-ai-hits-200m-arr-enterprise-video-adoption-triples-existing-spend.htm",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Mirage Tesseract-2026-12-03",
-   "at": "2026-12-03T17:14:00+00:00",
-   "model": "Mirage Tesseract",
-   "title": "Mirage Tesseract: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://mirage.app/tesseract",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Vidu S2-2026-12-03",
-   "at": "2026-12-03T17:13:49+00:00",
-   "model": "Vidu S2",
-   "title": "Vidu S2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.prnewswire.com/news-releases/shengshu-technology-unveils-vidu-s2-bringing-real-time-interaction-and-editing-to-ai-video-302879976.html",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-LTX-2.5-2026-12-03",
-   "at": "2026-12-03T17:13:39+00:00",
-   "model": "LTX-2.5",
-   "title": "LTX-2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://intelligibberish.com/articles/best-local-video-generation-models-by-vram/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Gemini Omni-2026-12-03",
-   "at": "2026-12-03T17:13:29+00:00",
-   "model": "Gemini Omni",
-   "title": "Gemini Omni: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
