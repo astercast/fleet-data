@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-06T11:48:46Z",
+ "generated_at": "2026-12-06T13:56:48Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -10,7 +10,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 14 h"
+     "2.2 h old, limit 14 h"
     ],
     [
      "sources",
@@ -20,11 +20,11 @@
     [
      "site",
      "ok",
-     "97 ms"
+     "43 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 2.2,
+   "changed_age_h": 2.2,
    "sources": [
     {
      "id": "arxiv",
@@ -67,32 +67,32 @@
     [
      "freshness",
      "ok",
-     "22.1 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
-     "ok",
-     "all ok"
+     "warn",
+     "down: gnews"
     ],
     [
      "site",
      "ok",
-     "262 ms"
+     "137 ms"
     ]
    ],
-   "data_age_h": 22.1,
-   "changed_age_h": 22.1,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "cmdstore",
      "ok": true,
      "fails": 0,
-     "items": 58
+     "items": 52
     },
     {
      "id": "gnews",
-     "ok": true,
-     "fails": 0,
+     "ok": false,
+     "fails": 1,
      "items": 100
     },
     {
@@ -105,10 +105,10 @@
      "id": "toyarena",
      "ok": true,
      "fails": 0,
-     "items": 52
+     "items": 53
     }
    ],
-   "state": "ok"
+   "state": "warn"
   },
   {
    "site": "aster-da-master",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "22.1 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "252 ms"
+     "107 ms"
     ]
    ],
-   "data_age_h": 22.1,
+   "data_age_h": 0.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -168,7 +168,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 14 h"
+     "2.2 h old, limit 14 h"
     ],
     [
      "sources",
@@ -178,11 +178,11 @@
     [
      "site",
      "ok",
-     "409 ms"
+     "159 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 2.2,
+   "changed_age_h": 2.2,
    "sources": [
     {
      "id": "meta-newsroom",
@@ -237,7 +237,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 8 h"
+     "2.1 h old, limit 8 h"
     ],
     [
      "sources",
@@ -247,10 +247,10 @@
     [
      "site",
      "ok",
-     "64 ms"
+     "56 ms"
     ]
    ],
-   "data_age_h": 0.0,
+   "data_age_h": 2.1,
    "changed_age_h": null,
    "sources": [
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "22.1 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "702 ms"
+     "282 ms"
     ]
    ],
-   "data_age_h": 22.1,
-   "changed_age_h": 22.1,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "22.1 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "221 ms"
+     "107 ms"
     ]
    ],
-   "data_age_h": 22.1,
+   "data_age_h": 0.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -486,7 +486,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 14 h"
+     "2.1 h old, limit 14 h"
     ],
     [
      "sources",
@@ -496,11 +496,11 @@
     [
      "site",
      "ok",
-     "448 ms"
+     "67 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 15.4,
+   "data_age_h": 2.1,
+   "changed_age_h": 17.5,
    "sources": [
     {
      "id": "bat",
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "260 ms"
+     "59 ms"
     ]
    ],
    "state": "ok"
@@ -538,7 +538,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 14 h"
+     "2.1 h old, limit 14 h"
     ],
     [
      "sources",
@@ -548,7 +548,7 @@
     [
      "site",
      "ok",
-     "86 ms"
+     "98 ms"
     ],
     [
      "health",
@@ -556,8 +556,8 @@
      "ok"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 9.5,
+   "data_age_h": 2.1,
+   "changed_age_h": 11.6,
    "sources": [
     {
      "id": "liquipedia",
@@ -576,7 +576,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 14 h"
+     "2.1 h old, limit 14 h"
     ],
     [
      "sources",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "215 ms"
+     "99 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 32.9,
+   "data_age_h": 2.1,
+   "changed_age_h": 35.0,
    "sources": [
     {
      "id": "store",

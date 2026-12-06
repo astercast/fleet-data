@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-05T13:43:29Z",
+ "generated_at": "2026-12-06T13:55:43Z",
  "stale_after_h": 26,
- "healthy": true,
- "sources_ok": 4,
+ "healthy": false,
+ "sources_ok": 3,
  "sources_total": 4,
- "last_data_change_at": "2026-12-05T13:43:28Z",
+ "last_data_change_at": "2026-12-06T13:55:10Z",
  "sources": [
   {
    "id": "cmdstore",
    "label": "CMDStore catalog",
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
-   "items": 58,
-   "checked_at": "2026-12-05T13:43:25Z",
-   "last_ok_at": "2026-12-05T13:43:25Z",
+   "items": 52,
+   "checked_at": "2026-12-06T13:55:07Z",
+   "last_ok_at": "2026-12-06T13:55:07Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -22,12 +22,12 @@
    "id": "gnews",
    "label": "Google News: Marvel Legends",
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
+   "ok": false,
    "items": 100,
-   "checked_at": "2026-12-05T13:43:29Z",
+   "checked_at": "2026-12-06T13:55:43Z",
    "last_ok_at": "2026-12-05T13:43:29Z",
-   "error": null,
-   "fails_in_a_row": 0
+   "error": "http 503",
+   "fails_in_a_row": 1
   },
   {
    "id": "preorders",
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-05T13:43:29Z",
-   "last_ok_at": "2026-12-05T13:43:29Z",
+   "checked_at": "2026-12-06T13:55:43Z",
+   "last_ok_at": "2026-12-06T13:55:43Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,14 +45,20 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 52,
-   "checked_at": "2026-12-05T13:43:28Z",
-   "last_ok_at": "2026-12-05T13:43:28Z",
+   "items": 53,
+   "checked_at": "2026-12-06T13:55:10Z",
+   "last_ok_at": "2026-12-06T13:55:10Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-06T13:55:10Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Gamerverse Wolverine Vs. Psylocke Action Figure Set",
+   "ref": "https://toyarena.com/products/marvel-legends-gamerverse-wolverine-vs-psylocke-action-figure-set"
+  },
   {
    "at": "2026-12-05T13:43:28Z",
    "kind": "catalog",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Ghost Rider Enters WWII with New Sgt. Sal Romero Marvel Legends - Bleeding Cool News",
    "ref": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGpodERzbUNoSFZFZGdmRHM2RlN6LWdRSmpvdzd2OVRFUDk1MmprcXdTX1BoazZKNFpKeXNyS1o3S3lGMlNsTjBrcnpHOHZ1dWotNzh2QVd0TGF4WWphSUtycktsdmRMSWNONzcyc19kaFZKUV9vX3FpenB4UVJRQU1idTFVVDIzVzk3cXcyaW43SjVjZnZyTHhmOTBTMThNQWdB?oc=5"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "story",
-   "title": "Marvel Legends unveils Superior Iron Man, The Maker and Ghost Rider on motorcycle - Foro3D",
-   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUtzaXF3MkN2UkFfZU5BMW1TaHFlY0p0WTM4djFBRUxmZi1Rd3F5UTlVQU9JTTZGWTRiay1XcnhKbWE0c20yUDVROUVmeGFUWWZOX2VTU1dobncxUGJhdHdnMHRJQlN2N3l4RVJrSjkxTDhyUkQ4elM4eVBMMmtZUHJuMVJkc01zN1ROdWNsZ0lGZS0zcmJFMDhHZUJMakFSb3ZLUG5vRE11YjZuY0RvRF93?oc=5"
   }
  ]
 }
