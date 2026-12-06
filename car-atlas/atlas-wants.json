@@ -1,12 +1,22 @@
 {
  "format": "atlas-wants/1",
- "generated_at": "2026-12-05T20:25:36Z",
+ "generated_at": "2026-12-06T20:26:42Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
  },
  "note": "The atlas wants: results the intake could not certify — unmatched sales and bid-to (reserve not met) results, counted by make/model as the content plan. Bid prices are bids, not sales, and nothing here enters any price count.",
  "counts": [
+  {
+   "key": "Acura Integra",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "And 8217",
+   "sold": 1,
+   "bidTo": 0
+  },
   {
    "key": "Aston Martin vanquish",
    "sold": 1,
@@ -16,6 +26,11 @@
    "key": "Austin-Healey 3000",
    "sold": 0,
    "bidTo": 1
+  },
+  {
+   "key": "BMW 325i",
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "BMW 650i",
@@ -28,9 +43,34 @@
    "bidTo": 0
   },
   {
+   "key": "Buick Lesabre",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Chevrolet c10",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Chevrolet cst",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Chevrolet suburban",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
    "key": "Citroen 2Cv6",
    "sold": 1,
    "bidTo": 0
+  },
+  {
+   "key": "Ferrari dino",
+   "sold": 0,
+   "bidTo": 1
   },
   {
    "key": "Ferrari workshop",
@@ -63,6 +103,16 @@
    "bidTo": 0
   },
   {
+   "key": "Honda cb750",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Honda ct70",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
    "key": "Hummer H2",
    "sold": 1,
    "bidTo": 0
@@ -71,6 +121,11 @@
    "key": "Jaguar xke",
    "sold": 0,
    "bidTo": 1
+  },
+  {
+   "key": "Jaguar xkr",
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Lamborghini diablo",
@@ -93,14 +148,14 @@
    "bidTo": 0
   },
   {
-   "key": "Mercedes-Benz 300sl",
+   "key": "Mercedes-Benz sl500",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Mercedes-Benz sl500",
-   "sold": 0,
-   "bidTo": 1
+   "key": "Mile 2017",
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Plymouth hemi",
@@ -108,9 +163,24 @@
    "bidTo": 1
   },
   {
+   "key": "Porsche 356b",
+   "sold": 0,
+   "bidTo": 1
+  },
+  {
+   "key": "Porsche 911",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
    "key": "Porsche panamera",
    "sold": 0,
    "bidTo": 1
+  },
+  {
+   "key": "Powered Era",
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Rolls Royce",
@@ -121,9 +191,206 @@
    "key": "Shelby sign",
    "sold": 1,
    "bidTo": 0
+  },
+  {
+   "key": "Toyota t100",
+   "sold": 1,
+   "bidTo": 0
   }
  ],
  "results": [
+  {
+   "title": "Porsche 911 Carrera 3.2 Workshop Manuals",
+   "url": "https://bringatrailer.com/listing/porsche-factory-shop-manuals-1984-1989-carrera-and-turbo-models/",
+   "price": 1800,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Porsche 911"
+  },
+  {
+   "title": "331-Powered ERA 289 FIA Roadster",
+   "url": "https://bringatrailer.com/listing/era-cobra-replica-8/",
+   "price": 68500,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Powered Era"
+  },
+  {
+   "title": "1970 Honda CT70 Trail",
+   "url": "https://bringatrailer.com/listing/1970-honda-ct70-trail-131/",
+   "price": 4600,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Honda ct70"
+  },
+  {
+   "title": "1975 Ferrari Dino 308 GT4",
+   "url": "https://bringatrailer.com/listing/1975-ferrari-308-gt4-53/",
+   "price": 62500,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Ferrari dino"
+  },
+  {
+   "title": "350-Powered 1968 Chevrolet CST/20 Pickup",
+   "url": "https://bringatrailer.com/listing/1968-chevrolet-c20-pickup-14/",
+   "price": 27750,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Chevrolet cst"
+  },
+  {
+   "title": "1961 Porsche 356B 1600S Coupe",
+   "url": "https://bringatrailer.com/listing/1961-porsche-356b-coupe-21/",
+   "price": 68356,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Porsche 356b"
+  },
+  {
+   "title": "18k-Mile 2017 Mercedes-AMG G63 AMG Performance Studio Package",
+   "url": "https://bringatrailer.com/listing/2017-mercedes-benz-g63-26/",
+   "price": 83000,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Mile 2017"
+  },
+  {
+   "title": "1998 Acura Integra Type R",
+   "url": "https://bringatrailer.com/listing/1998-acura-integra-type-r-61/",
+   "price": 65000,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Acura Integra"
+  },
+  {
+   "title": "350-Powered 1965 Chevrolet C10 Pickup",
+   "url": "https://bringatrailer.com/listing/1965-chevrolet-c10-pickup-148/",
+   "price": 25965,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Chevrolet c10"
+  },
+  {
+   "title": "1997 Buick LeSabre Limited",
+   "url": "https://bringatrailer.com/listing/1997-buick-lesabre-3/",
+   "price": 6800,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Buick Lesabre"
+  },
+  {
+   "title": "John&#8217;s Custom Fabrications Cobra Replica 5-Speed",
+   "url": "https://bringatrailer.com/listing/cobra-replica-10-2/",
+   "price": 51500,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "And 8217"
+  },
+  {
+   "title": "1996 Toyota T100 Xtracab 4&#215;4 5-Speed",
+   "url": "https://bringatrailer.com/listing/1996-toyota-t100-23/",
+   "price": 22250,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Toyota t100"
+  },
+  {
+   "title": "1990 BMW 325i Convertible",
+   "url": "https://bringatrailer.com/listing/1990-bmw-325i-e30-26/",
+   "price": 30007,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "BMW 325i"
+  },
+  {
+   "title": "1971 Honda CB750",
+   "url": "https://bringatrailer.com/listing/1971-honda-cb750-78/",
+   "price": 20550,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Honda cb750"
+  },
+  {
+   "title": "2002 Chevrolet Suburban 1500 Z71 4×4",
+   "url": "https://bringatrailer.com/listing/2002-chevrolet-suburban-48/",
+   "price": 16000,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Chevrolet suburban"
+  },
+  {
+   "title": "2002 Jaguar XKR 100",
+   "url": "https://bringatrailer.com/listing/2002-jaguar-xkr-100-2/",
+   "price": 9999,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Jaguar xkr"
+  },
   {
    "title": "2017 Land Rover Range Rover Supercharged",
    "url": "https://bringatrailer.com/listing/2017-land-rover-range-rover-127-2/",
@@ -387,18 +654,6 @@
    "status": "bid-to",
    "matched": false,
    "wantsKey": "Plymouth hemi"
-  },
-  {
-   "title": "2001 Mercedes-Benz 300SL-Style SLK320 6-Speed",
-   "url": "https://bringatrailer.com/listing/2001-mercedes-benz-300sl-style-slk320-6-speed/",
-   "price": 155007,
-   "currency": "USD",
-   "ended": "2026-12-04",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "Mercedes-Benz 300sl"
   }
  ]
 }

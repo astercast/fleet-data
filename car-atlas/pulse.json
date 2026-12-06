@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-06T11:48:40Z",
+ "generated_at": "2026-12-06T20:26:42Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-05T20:25:36Z",
+ "last_data_change_at": "2026-12-06T20:26:42Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-06T11:48:40Z",
-   "last_ok_at": "2026-12-06T11:48:40Z",
+   "items": 53,
+   "checked_at": "2026-12-06T20:26:42Z",
+   "last_ok_at": "2026-12-06T20:26:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,49 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12465,
-   "checked_at": "2026-12-06T11:48:40Z",
-   "last_ok_at": "2026-12-06T11:48:40Z",
+   "checked_at": "2026-12-06T20:26:42Z",
+   "last_ok_at": "2026-12-06T20:26:42Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-06T20:26:42Z",
+   "kind": "sale",
+   "title": "1974 Volkswagen Super Beetle",
+   "ref": "https://bringatrailer.com/listing/1974-volkswagen-super-beetle-sedan-37/"
+  },
+  {
+   "at": "2026-12-06T20:26:42Z",
+   "kind": "sale",
+   "title": "Modified 1995 Nissan Skyline GT-R V-Spec",
+   "ref": "https://bringatrailer.com/listing/1995-nissan-skyline-gt-r-39/"
+  },
+  {
+   "at": "2026-12-06T20:26:42Z",
+   "kind": "sale",
+   "title": "Coyote-Powered 1966 Ford Mustang Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1966-ford-mustang-1104/"
+  },
+  {
+   "at": "2026-12-06T20:26:42Z",
+   "kind": "sale",
+   "title": "2015 Porsche 911 Carrera Coupe",
+   "ref": "https://bringatrailer.com/listing/2015-porsche-911-carrera-coupe-18/"
+  },
+  {
+   "at": "2026-12-06T20:26:42Z",
+   "kind": "sale",
+   "title": "2010 Maserati GranTurismo Convertible",
+   "ref": "https://bringatrailer.com/listing/2010-maserati-granturismo-convertible-9/"
+  },
+  {
+   "at": "2026-12-06T20:26:42Z",
+   "kind": "sale",
+   "title": "30k-Mile 2003 BMW X5 4.6is",
+   "ref": "https://bringatrailer.com/listing/2003-bmw-x5-17/"
+  },
   {
    "at": "2026-12-05T20:25:36Z",
    "kind": "sale",
@@ -354,42 +390,6 @@
    "kind": "sale",
    "title": "49-Years-Family-Owned 1972 Volkswagen Super Beetle Convertible",
    "ref": "https://bringatrailer.com/listing/1972-volkswagen-super-beetle-convertible-10/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "2017 Porsche Cayenne Platinum Edition",
-   "ref": "https://bringatrailer.com/listing/2017-porsche-cayenne-25/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "1999 Porsche 911 Carrera Cabriolet 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1999-porsche-911-carrera-cabriolet-189/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "21k-Mile 2005 Jeep Wrangler Rubicon 4.0",
-   "ref": "https://bringatrailer.com/listing/2005-jeep-wrangler-323/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "1969 Jeep CJ-5",
-   "ref": "https://bringatrailer.com/listing/1969-jeep-cj-5-11/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "Fuel-Injected, 347-Powered 1967 Ford Mustang Fastback 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1967-ford-mustang-547/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "2015 Land Rover Range Rover Sport SE",
-   "ref": "https://bringatrailer.com/listing/2015-land-rover-range-rover-sport-41/"
   }
  ]
 }

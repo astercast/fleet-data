@@ -1,7 +1,57 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-06T11:46:09Z",
+ "generated_at": "2026-12-06T20:24:18Z",
  "items": [
+  {
+   "id": "hf-Kelsey1217/LTX-Video-2B-0.9.8-distilled-NPU-BFP16",
+   "at": "2026-12-06T17:34:37Z",
+   "model": "Kelsey1217/LTX-Video-2B-0.9.8-distilled-NPU-BFP16",
+   "title": "New text-to-video model listed on Hugging Face: Kelsey1217/LTX-Video-2B-0.9.8-distilled-NPU-BFP16",
+   "url": "https://huggingface.co/Kelsey1217/LTX-Video-2B-0.9.8-distilled-NPU-BFP16",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-smithers121231/Wan2.1-T2V-1.3B",
+   "at": "2026-12-06T14:48:39Z",
+   "model": "smithers121231/Wan2.1-T2V-1.3B",
+   "title": "New text-to-video model listed on Hugging Face: smithers121231/Wan2.1-T2V-1.3B",
+   "url": "https://huggingface.co/smithers121231/Wan2.1-T2V-1.3B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Arhaan13/Wan2.2-TI2V-5B",
+   "at": "2026-12-06T14:24:18Z",
+   "model": "Arhaan13/Wan2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: Arhaan13/Wan2.2-TI2V-5B",
+   "url": "https://huggingface.co/Arhaan13/Wan2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-SJTU-DENG-Lab/Draft_Forcing_Raven-H3",
+   "at": "2026-12-06T13:05:12Z",
+   "model": "SJTU-DENG-Lab/Draft_Forcing_Raven-H3",
+   "title": "New text-to-video model listed on Hugging Face: SJTU-DENG-Lab/Draft_Forcing_Raven-H3",
+   "url": "https://huggingface.co/SJTU-DENG-Lab/Draft_Forcing_Raven-H3",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-SJTU-DENG-Lab/Draft_Forcing_Krea-Realtime-14B",
+   "at": "2026-12-06T13:05:12Z",
+   "model": "SJTU-DENG-Lab/Draft_Forcing_Krea-Realtime-14B",
+   "title": "New text-to-video model listed on Hugging Face: SJTU-DENG-Lab/Draft_Forcing_Krea-Realtime-14B",
+   "url": "https://huggingface.co/SJTU-DENG-Lab/Draft_Forcing_Krea-Realtime-14B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-Efficient-Large-Model/SANA-Video_2.5",
    "at": "2026-12-06T10:22:23Z",
@@ -1448,56 +1498,6 @@
    "model": "FLUX.2",
    "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedream 5.0 Pro-2026-12-03",
-   "at": "2026-12-03T17:14:49+00:00",
-   "model": "Seedream 5.0 Pro",
-   "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Nano Banana 2 and Pro-2026-12-03",
-   "at": "2026-12-03T17:14:47+00:00",
-   "model": "Nano Banana 2 and Pro",
-   "title": "Nano Banana 2 and Pro: source pages changed - queued for human review",
-   "url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/",
-   "kind": "source-change",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Wan 2.7-2026-12-03",
-   "at": "2026-12-03T17:14:41+00:00",
-   "model": "Wan 2.7",
-   "title": "Wan 2.7: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://poyo.ai/models/wan-2-7-video",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-PixVerse V6-2026-12-03",
-   "at": "2026-12-03T17:14:35+00:00",
-   "model": "PixVerse V6",
-   "title": "PixVerse V6: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.yottalabs.ai/post/pixverse-v6-vs-c1-differences-api-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-FLUX 3 Video-2026-12-03",
-   "at": "2026-12-03T17:14:22+00:00",
-   "model": "FLUX 3 Video",
-   "title": "FLUX 3 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.marktechpost.com/2026/07/26/black-forest-labs-releases-flux-3-a-multimodal-flow-model-for-image-video-audio-and-robot-action-prediction/",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
