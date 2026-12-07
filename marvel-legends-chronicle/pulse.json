@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-06T13:55:43Z",
+ "generated_at": "2026-12-07T16:12:28Z",
  "stale_after_h": 26,
- "healthy": false,
- "sources_ok": 3,
+ "healthy": true,
+ "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-06T13:55:10Z",
+ "last_data_change_at": "2026-12-07T16:12:28Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-06T13:55:07Z",
-   "last_ok_at": "2026-12-06T13:55:07Z",
+   "checked_at": "2026-12-07T16:12:24Z",
+   "last_ok_at": "2026-12-07T16:12:24Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -22,12 +22,12 @@
    "id": "gnews",
    "label": "Google News: Marvel Legends",
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
+   "ok": true,
    "items": 100,
-   "checked_at": "2026-12-06T13:55:43Z",
-   "last_ok_at": "2026-12-05T13:43:29Z",
-   "error": "http 503",
-   "fails_in_a_row": 1
+   "checked_at": "2026-12-07T16:12:28Z",
+   "last_ok_at": "2026-12-07T16:12:28Z",
+   "error": null,
+   "fails_in_a_row": 0
   },
   {
    "id": "preorders",
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-06T13:55:43Z",
-   "last_ok_at": "2026-12-06T13:55:43Z",
+   "checked_at": "2026-12-07T16:12:28Z",
+   "last_ok_at": "2026-12-07T16:12:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,31 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-06T13:55:10Z",
-   "last_ok_at": "2026-12-06T13:55:10Z",
+   "checked_at": "2026-12-07T16:12:28Z",
+   "last_ok_at": "2026-12-07T16:12:28Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-07T16:12:28Z",
+   "kind": "story",
+   "title": "Dark Phoenix and The Blob Marvel Legends Series figures unveiled by Hasbro - Flickering Myth",
+   "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RybDRVU29Sa0ZWMkR0a3JQRllPT0NUemtjMl9PYjBrME11YVZSNnpUS0JUdGFHRi1PaWxfNHY5M1VOUXBtSkhWUURhbmtjMlVpZFRIRkZZRTdwWG1hYWdkeG9adVRYU3l3RFN4QUJHNXRTNUNWNXdaQ3J5V2tOTXN6OWs5VGlCdUt6c21SQVIzejlINTVfdjN2aDFEWGZ5QnlJekZEeThTa2otUmQ3Q3d0MA?oc=5"
+  },
+  {
+   "at": "2026-12-07T16:12:28Z",
+   "kind": "story",
+   "title": "New Transformers, G.I. Joe, Marvel, and Star Wars among Hasbro CCXP Brazil 2026 reveals - Comics Beat",
+   "ref": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IanVEVjB3czh6RGZPVjJITHZHZ1Vka0RNM0pMM05tRjU4QzVPM21Odzh3WFktUUt0TU9MMVNRZ3g0WUxZMHNnNEVCenIzWVBaWWFWM0xTVWduRGRBVkFveE42NE1oOEk?oc=5"
+  },
+  {
+   "at": "2026-12-07T16:12:28Z",
+   "kind": "story",
+   "title": "Marvel Legends Maximum Series SYMBIOTE SPIDER MAN Deluxe Comic Figure Review - YouTube",
+   "ref": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JTTBWRVRVb0RYR0I5alJKWllwMGVLbTNqeWtQb0NhSVVVbVo3SWUwamMwcW5uQ29XSldvWm8zUHdiUQ?oc=5"
+  },
   {
    "at": "2026-12-06T13:55:10Z",
    "kind": "catalog",
@@ -394,24 +412,6 @@
    "kind": "catalog",
    "title": "ToyArena: Marvel Legends Avengers Doomsday Mister Fantastic and H.E.R.B.I.E Action Figure",
    "ref": "https://toyarena.com/products/marvel-legends-avengers-doomsday-mister-fantastic-and-h-e-r-b-i-e-action-figure"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "story",
-   "title": "Marvel Legends Series Venom (Spider-Man) action figure unveiled by Hasbro - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMUVmRUY2bkhxbUNhbXhQSDlzb1ZnSEtWLU9wa1YzYi1iY2tkbGJadFZCZU9QM05lTmhhZ2E5NS1HMHFCYllhODQtMFRPYmhVdk5pMExpLW1GMXMzMUVYbTdSNExNT0lReUpWTGlfeWJKX0NOYlF1Nm8wVFRUVVRjQW8wU0JmZk5KNzYzeUUwd1h4ei1nbFlrdTA3ZERYbFpHa3VqckxB?oc=5"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "story",
-   "title": "Hasbro Unveils Marvel Legends Superior Iron Man & The Maker 2-Pack - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTVyYkVrSUJEWEpzQXBXcUpFWjBHT1NCSWdkUFk2TnJ4S2xDTGdOLUJhT29pbEZxTkJmOUJmbno3TzYzYlhWcFJfR3Bta21KTzYtYmp4QXFIQXlaTDNWN2hjRFRRVTNUQWZ4N0xQSm9jRFVUSkNKc0xCT2RBbTRNWDlqMGVwVmx0RG1ERm1rV3o2YzdRMmJoZk82V2RZNjk2S1pEdXR3?oc=5"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "story",
-   "title": "Ghost Rider Enters WWII with New Sgt. Sal Romero Marvel Legends - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGpodERzbUNoSFZFZGdmRHM2RlN6LWdRSmpvdzd2OVRFUDk1MmprcXdTX1BoazZKNFpKeXNyS1o3S3lGMlNsTjBrcnpHOHZ1dWotNzh2QVd0TGF4WWphSUtycktsdmRMSWNONzcyc19kaFZKUV9vX3FpenB4UVJRQU1idTFVVDIzVzk3cXcyaW43SjVjZnZyTHhmOTBTMThNQWdB?oc=5"
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-06T13:56:45Z",
+ "generated_at": "2026-12-07T16:13:26Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-06T13:55:46Z",
+ "last_data_change_at": "2026-12-07T16:12:31Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-06T13:56:45Z",
-   "last_ok_at": "2026-12-06T13:56:45Z",
+   "checked_at": "2026-12-07T16:13:26Z",
+   "last_ok_at": "2026-12-07T16:13:26Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-06T13:55:47Z",
-   "last_ok_at": "2026-12-06T13:55:47Z",
+   "checked_at": "2026-12-07T16:12:33Z",
+   "last_ok_at": "2026-12-07T16:12:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-06T13:55:46Z",
-   "last_ok_at": "2026-12-06T13:55:46Z",
+   "checked_at": "2026-12-07T16:12:31Z",
+   "last_ok_at": "2026-12-07T16:12:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-06T13:55:46Z",
-   "last_ok_at": "2026-12-06T13:55:46Z",
+   "checked_at": "2026-12-07T16:12:33Z",
+   "last_ok_at": "2026-12-07T16:12:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-06T13:55:46Z",
-   "last_ok_at": "2026-12-06T13:55:46Z",
+   "checked_at": "2026-12-07T16:12:32Z",
+   "last_ok_at": "2026-12-07T16:12:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-06T13:55:46Z",
-   "last_ok_at": "2026-12-06T13:55:46Z",
+   "checked_at": "2026-12-07T16:12:31Z",
+   "last_ok_at": "2026-12-07T16:12:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,55 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-06T13:55:45Z",
-   "last_ok_at": "2026-12-06T13:55:45Z",
+   "checked_at": "2026-12-07T16:12:30Z",
+   "last_ok_at": "2026-12-07T16:12:30Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-07T16:12:31Z",
+   "kind": "post",
+   "title": "15 Christmastime Activities for Kids",
+   "ref": "https://handsonaswegrow.com/15-christmastime-activities-for-kids/"
+  },
+  {
+   "at": "2026-12-07T16:12:31Z",
+   "kind": "post",
+   "title": "Christmas Would You Rather Questions for Kids- Printable Cards",
+   "ref": "https://teachbesideme.com/christmas-would-you-rather-questions-for-kids/"
+  },
+  {
+   "at": "2026-12-07T16:12:32Z",
+   "kind": "post",
+   "title": "16 STEM Christmas Ornaments for Kids",
+   "ref": "https://littlebinsforlittlehands.com/christmas-science-ornaments-kids-stem/"
+  },
+  {
+   "at": "2026-12-07T16:12:33Z",
+   "kind": "post",
+   "title": "Elf Sized Printable Elf on the Shelf Baking Set Christmas Set",
+   "ref": "https://kidsactivitiesblog.com/114560/elf-shelf-baking-set/"
+  },
+  {
+   "at": "2026-12-07T16:12:33Z",
+   "kind": "post",
+   "title": "25 Simple Cookie Recipes (3 Ingredients or Less)",
+   "ref": "https://kidsactivitiesblog.com/79677/3-ingredients-cookies/"
+  },
+  {
+   "at": "2026-12-07T16:12:33Z",
+   "kind": "post",
+   "title": "20+ Easy Christmas Ornament Crafts for Kids to Make",
+   "ref": "https://kidsactivitiesblog.com/21912/easy-ornament-crafts/"
+  },
+  {
+   "at": "2026-12-07T16:12:33Z",
+   "kind": "post",
+   "title": "Jellyfish Activities For Preschoolers",
+   "ref": "https://kidsactivitiesblog.com/212497/jellyfish-activities-for-preschoolers/"
+  },
   {
    "at": "2026-12-06T13:55:46Z",
    "kind": "post",
@@ -403,36 +445,6 @@
    "kind": "photo-candidate",
    "title": "Tense and Release",
    "ref": "https://commons.wikimedia.org/wiki/File:A_tense_moment_of_dialogue_in_the_Al-Bushiya_play_at_the_2012_Gulf_Theater_Festival.png"
-  },
-  {
-   "at": "2026-11-29T13:45:06Z",
-   "kind": "photo-candidate",
-   "title": "Crumple and Toss",
-   "ref": "https://commons.wikimedia.org/wiki/File:%22This_is_the_cow_with_the_crumpled_horn,%22_that_tossed_the_dog_that_barked_so_long_at_the_maiden_who_came_with_the_merry_song_-_%22%27Tis_Williams%27_%27Brightness%27_I_use_each_morn.%22_-_DPLA_-_3f6b7262ee851304c6b04b5791349189_(page_1).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:08Z",
-   "kind": "photo-candidate",
-   "title": "Hand Squeeze Pass",
-   "ref": "https://commons.wikimedia.org/wiki/File:Fjalls%C3%A1rl%C3%B3n_Glacier_Lagoon.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:09Z",
-   "kind": "photo-candidate",
-   "title": "Gratitude Minute",
-   "ref": "https://commons.wikimedia.org/wiki/File:At_Cape_Town_(MP)_2018_008.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:11Z",
-   "kind": "photo-candidate",
-   "title": "Finger Count Breathing",
-   "ref": "https://commons.wikimedia.org/wiki/File:Chinese_Qigong_practice,_from_early_C20_illustrated_MS_Wellcome_L0039767.jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:14Z",
-   "kind": "photo-candidate",
-   "title": "Appreciation Web",
-   "ref": "https://commons.wikimedia.org/wiki/File:2017_Retiree_Appreciation_Day_01.jpg"
   }
  ]
 }
