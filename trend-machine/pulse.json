@@ -1,6 +1,6 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T02:31:48Z",
+ "generated_at": "2026-12-07T13:10:58Z",
  "stale_after_h": 8,
  "healthy": false,
  "sources_ok": 15,
@@ -13,10 +13,10 @@
    "url": null,
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-07T02:31:48Z",
+   "checked_at": "2026-12-07T13:10:58Z",
    "last_ok_at": null,
    "error": "board below the 150-topic bar",
-   "fails_in_a_row": 124
+   "fails_in_a_row": 125
   },
   {
    "id": "lane-bluesky",
@@ -24,8 +24,8 @@
    "url": null,
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T02:30:01Z",
-   "last_ok_at": "2026-12-07T02:30:01Z",
+   "checked_at": "2026-12-07T13:08:52Z",
+   "last_ok_at": "2026-12-07T13:08:52Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -34,9 +34,9 @@
    "label": "Trend lane: charts",
    "url": null,
    "ok": true,
-   "items": 20,
-   "checked_at": "2026-12-07T02:30:22Z",
-   "last_ok_at": "2026-12-07T02:30:22Z",
+   "items": 30,
+   "checked_at": "2026-12-07T13:08:54Z",
+   "last_ok_at": "2026-12-07T13:08:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": null,
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T02:29:40Z",
-   "last_ok_at": "2026-12-07T02:29:40Z",
+   "checked_at": "2026-12-07T13:08:22Z",
+   "last_ok_at": "2026-12-07T13:08:22Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -56,9 +56,9 @@
    "label": "Trend lane: hn",
    "url": null,
    "ok": true,
-   "items": 49,
-   "checked_at": "2026-12-07T02:30:00Z",
-   "last_ok_at": "2026-12-07T02:30:00Z",
+   "items": 50,
+   "checked_at": "2026-12-07T13:08:47Z",
+   "last_ok_at": "2026-12-07T13:08:47Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": null,
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-07T02:30:01Z",
-   "last_ok_at": "2026-12-07T02:30:01Z",
+   "checked_at": "2026-12-07T13:08:53Z",
+   "last_ok_at": "2026-12-07T13:08:53Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,8 +79,8 @@
    "url": null,
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-07T02:30:00Z",
-   "last_ok_at": "2026-12-07T02:30:00Z",
+   "checked_at": "2026-12-07T13:08:52Z",
+   "last_ok_at": "2026-12-07T13:08:52Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -89,9 +89,9 @@
    "label": "Trend lane: netflix",
    "url": null,
    "ok": true,
-   "items": 20,
-   "checked_at": "2026-12-07T02:30:23Z",
-   "last_ok_at": "2026-12-07T02:30:23Z",
+   "items": 0,
+   "checked_at": "2026-12-07T13:08:55Z",
+   "last_ok_at": "2026-12-07T13:08:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -101,8 +101,8 @@
    "url": null,
    "ok": true,
    "items": 75,
-   "checked_at": "2026-12-07T02:29:42Z",
-   "last_ok_at": "2026-12-07T02:29:42Z",
+   "checked_at": "2026-12-07T13:08:25Z",
+   "last_ok_at": "2026-12-07T13:08:25Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -112,8 +112,8 @@
    "url": null,
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-07T02:29:56Z",
-   "last_ok_at": "2026-12-07T02:29:56Z",
+   "checked_at": "2026-12-07T13:08:40Z",
+   "last_ok_at": "2026-12-07T13:08:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -123,8 +123,8 @@
    "url": null,
    "ok": true,
    "items": 0,
-   "checked_at": "2026-12-07T02:29:56Z",
-   "last_ok_at": "2026-12-07T02:29:56Z",
+   "checked_at": "2026-12-07T13:08:40Z",
+   "last_ok_at": "2026-12-07T13:08:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -134,8 +134,8 @@
    "url": null,
    "ok": true,
    "items": 0,
-   "checked_at": "2026-12-07T02:29:57Z",
-   "last_ok_at": "2026-12-07T02:29:57Z",
+   "checked_at": "2026-12-07T13:08:41Z",
+   "last_ok_at": "2026-12-07T13:08:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -145,8 +145,8 @@
    "url": null,
    "ok": true,
    "items": 25,
-   "checked_at": "2026-12-07T02:30:43Z",
-   "last_ok_at": "2026-12-07T02:30:43Z",
+   "checked_at": "2026-12-07T13:09:16Z",
+   "last_ok_at": "2026-12-07T13:09:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -155,9 +155,9 @@
    "label": "Trend lane: streamers",
    "url": null,
    "ok": true,
-   "items": 32,
-   "checked_at": "2026-12-07T02:30:40Z",
-   "last_ok_at": "2026-12-07T02:30:40Z",
+   "items": 24,
+   "checked_at": "2026-12-07T13:09:11Z",
+   "last_ok_at": "2026-12-07T13:09:11Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -167,19 +167,19 @@
    "url": null,
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-07T02:30:43Z",
+   "checked_at": "2026-12-07T13:09:16Z",
    "last_ok_at": null,
    "error": "no output this run",
-   "fails_in_a_row": 124
+   "fails_in_a_row": 125
   },
   {
    "id": "lane-wiki",
    "label": "Trend lane: wiki",
    "url": null,
    "ok": true,
-   "items": 0,
-   "checked_at": "2026-12-07T02:30:22Z",
-   "last_ok_at": "2026-12-07T02:30:22Z",
+   "items": 15,
+   "checked_at": "2026-12-07T13:08:54Z",
+   "last_ok_at": "2026-12-07T13:08:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -189,10 +189,10 @@
    "url": null,
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-07T02:30:43Z",
+   "checked_at": "2026-12-07T13:09:16Z",
    "last_ok_at": null,
    "error": "no output this run",
-   "fails_in_a_row": 124
+   "fails_in_a_row": 125
   },
   {
    "id": "lane-youtube_rss",
@@ -200,8 +200,8 @@
    "url": null,
    "ok": true,
    "items": 80,
-   "checked_at": "2026-12-07T02:30:34Z",
-   "last_ok_at": "2026-12-07T02:30:34Z",
+   "checked_at": "2026-12-07T13:09:06Z",
+   "last_ok_at": "2026-12-07T13:09:06Z",
    "error": null,
    "fails_in_a_row": 0
   }

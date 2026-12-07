@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T02:29:40Z",
+ "generated_at": "2026-12-07T13:08:20Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-07T02:29:40Z",
+ "last_data_change_at": "2026-12-07T13:08:19Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T02:29:39Z",
-   "last_ok_at": "2026-12-07T02:29:39Z",
+   "checked_at": "2026-12-07T13:08:19Z",
+   "last_ok_at": "2026-12-07T13:08:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T02:29:39Z",
-   "last_ok_at": "2026-12-07T02:29:39Z",
+   "checked_at": "2026-12-07T13:08:19Z",
+   "last_ok_at": "2026-12-07T13:08:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-07T02:29:40Z",
-   "last_ok_at": "2026-12-07T02:29:40Z",
+   "checked_at": "2026-12-07T13:08:20Z",
+   "last_ok_at": "2026-12-07T13:08:20Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-07T02:29:39Z",
-   "last_ok_at": "2026-12-07T02:29:39Z",
+   "checked_at": "2026-12-07T13:08:19Z",
+   "last_ok_at": "2026-12-07T13:08:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-07T02:29:39Z",
-   "last_ok_at": "2026-12-07T02:29:39Z",
+   "checked_at": "2026-12-07T13:08:19Z",
+   "last_ok_at": "2026-12-07T13:08:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-07T02:29:39Z",
+   "checked_at": "2026-12-07T13:08:19Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 124
+   "fails_in_a_row": 125
   },
   {
    "id": "ypp-help",
@@ -79,15 +79,33 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-07T02:29:40Z",
-   "last_ok_at": "2026-12-07T02:29:40Z",
+   "checked_at": "2026-12-07T13:08:20Z",
+   "last_ok_at": "2026-12-07T13:08:20Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
-   "at": "2026-12-07T02:29:40Z",
+   "at": "2026-12-07T13:08:19Z",
+   "kind": "change",
+   "title": "Your 2027 social mantra: Relevance beats reach",
+   "ref": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/"
+  },
+  {
+   "at": "2026-12-07T13:08:19Z",
+   "kind": "change",
+   "title": "LinkedIn teases new posting features",
+   "ref": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/"
+  },
+  {
+   "at": "2026-12-07T13:08:19Z",
+   "kind": "change",
+   "title": "YouTube demonetizes AI-generated music",
+   "ref": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/"
+  },
+  {
+   "at": "2026-12-07T13:08:20Z",
    "kind": "source-changed",
    "title": "YouTube Partner Program help page page changed",
    "ref": "https://support.google.com/youtube/answer/72851"
@@ -421,18 +439,6 @@
    "kind": "change",
    "title": "Snapchat posts modest user increase in Q3",
    "ref": "https://www.socialmediatoday.com/news/snapchat-posts-modest-user-increase-in-q3/873823/"
-  },
-  {
-   "at": "2026-11-05T06:32:02Z",
-   "kind": "change",
-   "title": "Instagram tries to entice long-form creators",
-   "ref": "https://www.socialmediatoday.com/news/instagram-tries-to-entice-long-form-creators/873820/"
-  },
-  {
-   "at": "2026-11-05T06:32:02Z",
-   "kind": "change",
-   "title": "LinkedIn details new creator insights options",
-   "ref": "https://www.socialmediatoday.com/news/linkedin-details-new-creator-insights-options/873675/"
   }
  ]
 }

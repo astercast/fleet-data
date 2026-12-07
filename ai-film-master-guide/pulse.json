@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T02:29:39Z",
+ "generated_at": "2026-12-07T13:08:18Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-07T02:29:39Z",
+ "last_data_change_at": "2026-12-07T13:08:18Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
-   "items": 387,
-   "checked_at": "2026-12-07T02:29:36Z",
-   "last_ok_at": "2026-12-07T02:29:36Z",
+   "items": 394,
+   "checked_at": "2026-12-07T13:08:14Z",
+   "last_ok_at": "2026-12-07T13:08:14Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T02:29:39Z",
-   "last_ok_at": "2026-12-07T02:29:39Z",
+   "checked_at": "2026-12-07T13:08:18Z",
+   "last_ok_at": "2026-12-07T13:08:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-07T02:29:36Z",
-   "last_ok_at": "2026-12-07T02:29:36Z",
+   "checked_at": "2026-12-07T13:08:13Z",
+   "last_ok_at": "2026-12-07T13:08:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-07T02:29:37Z",
-   "last_ok_at": "2026-12-07T02:29:37Z",
+   "checked_at": "2026-12-07T13:08:14Z",
+   "last_ok_at": "2026-12-07T13:08:14Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,127 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-07T02:29:36Z",
-   "last_ok_at": "2026-12-07T02:29:36Z",
+   "checked_at": "2026-12-07T13:08:13Z",
+   "last_ok_at": "2026-12-07T13:08:13Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: MobiusDevelopment/Wan2.2-TI2V-5B-Q4_K_M",
+   "ref": "https://huggingface.co/MobiusDevelopment/Wan2.2-TI2V-5B-Q4_K_M"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: kandinskylab/Kandinsky-6.0-Pro-distill-5s-INT8-ConvRot",
+   "ref": "https://huggingface.co/kandinskylab/Kandinsky-6.0-Pro-distill-5s-INT8-ConvRot"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: kandinskylab/Kandinsky-6.0-Pro-5s-INT8-ConvRot",
+   "ref": "https://huggingface.co/kandinskylab/Kandinsky-6.0-Pro-5s-INT8-ConvRot"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: MobiusDevelopment/MiniMax-H3-Uncensored-Q4_K_M",
+   "ref": "https://huggingface.co/MobiusDevelopment/MiniMax-H3-Uncensored-Q4_K_M"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: BuildmindAI/SANA-Video-2.5-FewStep-NVFP4",
+   "ref": "https://huggingface.co/BuildmindAI/SANA-Video-2.5-FewStep-NVFP4"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Donm-ai/Wan2.2-TI2V-5B",
+   "ref": "https://huggingface.co/Donm-ai/Wan2.2-TI2V-5B"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: natalie5/SANA-Video_2.5",
+   "ref": "https://huggingface.co/natalie5/SANA-Video_2.5"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: barath1816/novareel-i2v-14b-720p",
+   "ref": "https://huggingface.co/barath1816/novareel-i2v-14b-720p"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: barath1816/novareel-df-14b-720p",
+   "ref": "https://huggingface.co/barath1816/novareel-df-14b-720p"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: barath1816/novareel-df-1.3b-540p",
+   "ref": "https://huggingface.co/barath1816/novareel-df-1.3b-540p"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: taurusduan/Minimax-H3-fl2va-ref2va-hybrid-models",
+   "ref": "https://huggingface.co/taurusduan/Minimax-H3-fl2va-ref2va-hybrid-models"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: gonsaBRK/coarse2real",
+   "ref": "https://huggingface.co/gonsaBRK/coarse2real"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Denoising Predictive Coding: End-to-End Generative World Models",
+   "ref": "http://arxiv.org/abs/2612.07941v1"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: CodeV: Taming Video Generation via Agentic Coding",
+   "ref": "http://arxiv.org/abs/2612.07890v1"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Beyond Pixels: Grounding Video World Models with State-Centric Information",
+   "ref": "http://arxiv.org/abs/2612.07837v1"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Code-As-Policy Towards Agentic Generative Intelligence",
+   "ref": "http://arxiv.org/abs/2612.06940v1"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
+   "ref": "http://arxiv.org/abs/2612.06925v1"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: IPE: Inverse Physics Engine for Video",
+   "ref": "http://arxiv.org/abs/2612.06280v2"
+  },
+  {
+   "at": "2026-12-07T13:08:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection",
+   "ref": "http://arxiv.org/abs/2612.05826v2"
+  },
   {
    "at": "2026-12-07T02:29:39Z",
    "kind": "price-signal",
@@ -309,72 +423,6 @@
    "kind": "paper",
    "title": "New arXiv paper: TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation",
    "ref": "http://arxiv.org/abs/2612.06538v1"
-  },
-  {
-   "at": "2026-12-06T20:24:18Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Kelsey1217/LTX-Video-2B-0.9.8-distilled-NPU-BFP16",
-   "ref": "https://huggingface.co/Kelsey1217/LTX-Video-2B-0.9.8-distilled-NPU-BFP16"
-  },
-  {
-   "at": "2026-12-06T20:24:18Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: smithers121231/Wan2.1-T2V-1.3B",
-   "ref": "https://huggingface.co/smithers121231/Wan2.1-T2V-1.3B"
-  },
-  {
-   "at": "2026-12-06T20:24:18Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Arhaan13/Wan2.2-TI2V-5B",
-   "ref": "https://huggingface.co/Arhaan13/Wan2.2-TI2V-5B"
-  },
-  {
-   "at": "2026-12-06T20:24:18Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: SJTU-DENG-Lab/Draft_Forcing_Raven-H3",
-   "ref": "https://huggingface.co/SJTU-DENG-Lab/Draft_Forcing_Raven-H3"
-  },
-  {
-   "at": "2026-12-06T20:24:18Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: SJTU-DENG-Lab/Draft_Forcing_Krea-Realtime-14B",
-   "ref": "https://huggingface.co/SJTU-DENG-Lab/Draft_Forcing_Krea-Realtime-14B"
-  },
-  {
-   "at": "2026-12-06T11:46:09Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Efficient-Large-Model/SANA-Video_2.5",
-   "ref": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5"
-  },
-  {
-   "at": "2026-12-06T11:46:09Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: NoiraDEVIL/NoiraDEVIL-H3-Mixed",
-   "ref": "https://huggingface.co/NoiraDEVIL/NoiraDEVIL-H3-Mixed"
-  },
-  {
-   "at": "2026-12-06T11:46:09Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: DollasAndSpence/vect0r_style_wan_v2-lora",
-   "ref": "https://huggingface.co/DollasAndSpence/vect0r_style_wan_v2-lora"
-  },
-  {
-   "at": "2026-12-06T11:46:09Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: davetha/LTX-2.5-Distilled-Radiance-IQ8R-R25",
-   "ref": "https://huggingface.co/davetha/LTX-2.5-Distilled-Radiance-IQ8R-R25"
-  },
-  {
-   "at": "2026-12-06T11:46:09Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: thepru/PinkCherry-NSFW_MiniMax-H3",
-   "ref": "https://huggingface.co/thepru/PinkCherry-NSFW_MiniMax-H3"
-  },
-  {
-   "at": "2026-12-06T11:46:09Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Yey467/Wan2.2-TI2V-5B",
-   "ref": "https://huggingface.co/Yey467/Wan2.2-TI2V-5B"
   }
  ]
 }

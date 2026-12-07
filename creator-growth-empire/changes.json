@@ -1,6 +1,63 @@
 {
  "changes": [
   {
+   "id": "cw-your-2027-social-mantra-relevance-beats-reach-6d3145",
+   "platform": "other",
+   "title": "Your 2027 social mantra: Relevance beats reach",
+   "summary": "<p>The brands that connect culturally on social know their audience, understand what matters to them and use intelligence to create content that feels relevant.</p>",
+   "detected_at": "2026-12-07T13:08:18Z",
+   "announced_at": "2026-12-07T10:00:00Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/spons/your-2027-social-mantra-relevance-beats-reach/875951/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "cw-linkedin-teases-new-posting-features-d4e90b",
+   "platform": "other",
+   "title": "LinkedIn teases new posting features",
+   "summary": "<p>The latest tools include text formatting, post previews and expanded insights as it works to make itself more appealing to creators.</p>",
+   "detected_at": "2026-12-07T13:08:18Z",
+   "announced_at": "2026-12-06T21:25:12Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/linkedin-teases-new-posting-features/876516/"
+    }
+   ],
+   "category": "policy",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "yt-youtube-demonetizes-ai-generated-music-ef169e",
+   "platform": "youtube",
+   "title": "YouTube demonetizes AI-generated music",
+   "summary": "<p>The platform says it wants to connect fans with &ldquo;high-quality music made by humans,&rdquo; and it has added more likeness detection tools to support its efforts.&nbsp;</p>",
+   "detected_at": "2026-12-07T13:08:18Z",
+   "announced_at": "2026-12-06T21:15:42Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "cw-mrbeast-takes-the-stand-for-burger-lawsuit-d7e519",
    "platform": "other",
    "title": "MrBeast takes the stand for burger lawsuit",
@@ -2319,8 +2376,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-04T09:39:46Z",
+ "generated_at": "2026-12-07T13:08:18Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "version": "1.7.0"
 }
