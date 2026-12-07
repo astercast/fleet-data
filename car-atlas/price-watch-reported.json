@@ -1,28 +1,12 @@
 {
  "format": "price-watch-reported/1",
- "generated_at": "2026-12-06T20:26:42Z",
+ "generated_at": "2026-12-07T02:31:50Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
  },
  "note": "Reported intake from Bring a Trailer completed results, facts only (title, price, date, link). 'certified' here means the row meets the atlas's published-source rule and matched exactly one atlas model; these rows are staged intake and are NOT part of the certified set in price-watch.json, which stays hand-certified. A 'Bid to' result is never a sale and never appears here; bid-to and unmatched results live in atlas-wants.json only.",
  "results": [
-  {
-   "title": "1974 Volkswagen Super Beetle",
-   "url": "https://bringatrailer.com/listing/1974-volkswagen-super-beetle-sedan-37/",
-   "price": 10100,
-   "currency": "USD",
-   "ended": "2026-12-06",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "volkswagen",
-   "model": "beetle",
-   "makeName": "Volkswagen",
-   "modelName": "Beetle",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
   {
    "title": "Modified 1995 Nissan Skyline GT-R V-Spec",
    "url": "https://bringatrailer.com/listing/1995-nissan-skyline-gt-r-39/",
@@ -104,6 +88,22 @@
    "vpicMakeKnown": true
   },
   {
+   "title": "1974 Volkswagen Super Beetle",
+   "url": "https://bringatrailer.com/listing/1974-volkswagen-super-beetle-sedan-37/",
+   "price": 10100,
+   "currency": "USD",
+   "ended": "2026-12-06",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "make": "volkswagen",
+   "model": "beetle",
+   "makeName": "Volkswagen",
+   "modelName": "Beetle",
+   "classification": "certified",
+   "vpicMakeKnown": true
+  },
+  {
    "title": "1976 Toyota Land Cruiser FJ40",
    "url": "https://bringatrailer.com/listing/1976-toyota-land-cruiser-fj40-172/",
    "price": 85500,
@@ -180,70 +180,6 @@
    "model": "barracuda",
    "makeName": "Plymouth",
    "modelName": "Barracuda",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
-  {
-   "title": "2009 BMW M3 Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2009-bmw-m3-coupe-71/",
-   "price": 54500,
-   "currency": "USD",
-   "ended": "2026-12-05",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "bmw",
-   "model": "m3",
-   "makeName": "BMW",
-   "modelName": "M3",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
-  {
-   "title": "11k-Mile 2002 Pontiac Firebird Trans Am WS6 Coupe",
-   "url": "https://bringatrailer.com/listing/2002-pontiac-firebird-trans-am-coupe-108/",
-   "price": 34250,
-   "currency": "USD",
-   "ended": "2026-12-05",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "pontiac",
-   "model": "firebird",
-   "makeName": "Pontiac",
-   "modelName": "Firebird / Trans Am",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
-  {
-   "title": "6k-Mile 1981 DeLorean DMC-12 5-Speed",
-   "url": "https://bringatrailer.com/listing/1981-delorean-dmc-12-207/",
-   "price": 67500,
-   "currency": "USD",
-   "ended": "2026-12-05",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "delorean",
-   "model": "dmc-12",
-   "makeName": "DeLorean",
-   "modelName": "DMC-12",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
-  {
-   "title": "Modified 1992 Ford Bronco Custom",
-   "url": "https://bringatrailer.com/listing/1992-ford-bronco-80/",
-   "price": 7500,
-   "currency": "USD",
-   "ended": "2026-12-05",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "ford",
-   "model": "bronco",
-   "makeName": "Ford",
-   "modelName": "Bronco",
    "classification": "certified",
    "vpicMakeKnown": true
   }
