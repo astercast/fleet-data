@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T16:13:26Z",
+ "generated_at": "2026-12-08T15:54:15Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-07T16:12:31Z",
+ "last_data_change_at": "2026-12-08T15:53:21Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-07T16:13:26Z",
-   "last_ok_at": "2026-12-07T16:13:26Z",
+   "checked_at": "2026-12-08T15:54:15Z",
+   "last_ok_at": "2026-12-08T15:54:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-07T16:12:33Z",
-   "last_ok_at": "2026-12-07T16:12:33Z",
+   "checked_at": "2026-12-08T15:53:22Z",
+   "last_ok_at": "2026-12-08T15:53:22Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-07T16:12:31Z",
-   "last_ok_at": "2026-12-07T16:12:31Z",
+   "checked_at": "2026-12-08T15:53:21Z",
+   "last_ok_at": "2026-12-08T15:53:21Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T16:12:33Z",
-   "last_ok_at": "2026-12-07T16:12:33Z",
+   "checked_at": "2026-12-08T15:53:22Z",
+   "last_ok_at": "2026-12-08T15:53:22Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T16:12:32Z",
-   "last_ok_at": "2026-12-07T16:12:32Z",
+   "checked_at": "2026-12-08T15:53:22Z",
+   "last_ok_at": "2026-12-08T15:53:22Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T16:12:31Z",
-   "last_ok_at": "2026-12-07T16:12:31Z",
+   "checked_at": "2026-12-08T15:53:22Z",
+   "last_ok_at": "2026-12-08T15:53:22Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,31 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-07T16:12:30Z",
-   "last_ok_at": "2026-12-07T16:12:30Z",
+   "checked_at": "2026-12-08T15:53:20Z",
+   "last_ok_at": "2026-12-08T15:53:20Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-08T15:53:21Z",
+   "kind": "post",
+   "title": "Magic Homemade Puffy Paint to Make a Snowman",
+   "ref": "https://handsonaswegrow.com/homemade-puffy-paint-snowman/"
+  },
+  {
+   "at": "2026-12-08T15:53:22Z",
+   "kind": "post",
+   "title": "15 Winter Solstice Activities For Kids",
+   "ref": "https://littlebinsforlittlehands.com/winter-solstice-activities-kids/"
+  },
+  {
+   "at": "2026-12-08T15:53:22Z",
+   "kind": "post",
+   "title": "Winter Weather Science Activities for Kids",
+   "ref": "https://littlebinsforlittlehands.com/winter-weather-science/"
+  },
   {
    "at": "2026-12-07T16:12:31Z",
    "kind": "post",
@@ -427,24 +445,6 @@
    "kind": "photo-candidate",
    "title": "Silent Count to Twenty",
    "ref": "https://commons.wikimedia.org/wiki/File:1811_Birth_of_Napoleon_II_Medal_(46548670864).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:01Z",
-   "kind": "photo-candidate",
-   "title": "Rose, Thorn, Bud",
-   "ref": "https://commons.wikimedia.org/wiki/File:Every_rose_must_have_its_thorn_(NYPL_Hades-447664-1153760).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:02Z",
-   "kind": "photo-candidate",
-   "title": "One-Word Weather Report",
-   "ref": "https://commons.wikimedia.org/wiki/File:DGJ_8388_-_Leaving_the_Island_(4931006506).jpg"
-  },
-  {
-   "at": "2026-11-29T13:45:04Z",
-   "kind": "photo-candidate",
-   "title": "Tense and Release",
-   "ref": "https://commons.wikimedia.org/wiki/File:A_tense_moment_of_dialogue_in_the_Al-Bushiya_play_at_the_2012_Gulf_Theater_Festival.png"
   }
  ]
 }

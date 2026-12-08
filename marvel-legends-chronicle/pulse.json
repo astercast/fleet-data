@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T16:12:28Z",
+ "generated_at": "2026-12-08T15:53:18Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-07T16:12:28Z",
+ "last_data_change_at": "2026-12-08T15:53:18Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-07T16:12:24Z",
-   "last_ok_at": "2026-12-07T16:12:24Z",
+   "checked_at": "2026-12-08T15:53:14Z",
+   "last_ok_at": "2026-12-08T15:53:14Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-07T16:12:28Z",
-   "last_ok_at": "2026-12-07T16:12:28Z",
+   "checked_at": "2026-12-08T15:53:18Z",
+   "last_ok_at": "2026-12-08T15:53:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-07T16:12:28Z",
-   "last_ok_at": "2026-12-07T16:12:28Z",
+   "checked_at": "2026-12-08T15:53:18Z",
+   "last_ok_at": "2026-12-08T15:53:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,49 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-07T16:12:28Z",
-   "last_ok_at": "2026-12-07T16:12:28Z",
+   "checked_at": "2026-12-08T15:53:17Z",
+   "last_ok_at": "2026-12-08T15:53:17Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-08T15:53:18Z",
+   "kind": "story",
+   "title": "Hasbro unveils new X-Men and Spidey Marvel Legends action figures - Comics Beat",
+   "ref": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORU51Z3hrRkNzMlNXdUl3dVhlN29sRGFBY0l4VDViblYtdXFhenpEV2ViQmRhSWJHdzBBZlpIUzc0WlhIaThUbElsdi1CZ2ozclcteHVjT0drdVFrYnh2WnpTaEtvOXpBNmpvN0RyRlVSVWhHOTNLSmpfYUZJLU1lcTFlcUVEYUlocllHX0FhSFdDUVRUOFE?oc=5"
+  },
+  {
+   "at": "2026-12-08T15:53:18Z",
+   "kind": "story",
+   "title": "Check out the December 2026 Marvel Legends reveals - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91cjdMU1BwV1R4SDlhTzY4T1NhbTQ1VFRpREU5RnBBNFJoV0JqakpwbjlkOWxtM1dmTFZDUEtJSWZFa1VGSEpJRl9xaVVwVkFnak0yeEFMTnBJLVhldHFHU2MzZnZnaUdBUUo1YVZ0c3ljRnlJLVNZ?oc=5"
+  },
+  {
+   "at": "2026-12-08T15:53:18Z",
+   "kind": "story",
+   "title": "Hasbro Reveals New Marvel Legends Series Figures Inspired by The Spider-Man Universe - Future of the Force",
+   "ref": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUFwX3J0dFBnY3M3NXZnSG5QellJNlFIVGVfNTFIclJKVjk2SFlLeU5iUjRDT0Zxc1hkVE9NekFheWd3cDRkQWl3ODhuOF80WnQ5cmZqbEZQdVJZVHNzcGs5ajYxWFRqTU5uRkI0N2ZTbHZrcWlMcUZPT0hOMThBZ0E4X0EydmsyR3BBcjlKejNJNUpmbDBTTzEzZVYxWE9HOURKSGprTWZ0Mm0wMkI5d1plNnp2VW1BVHo5VTZXUnc4SDNCZWU2TTU2YULSAcwBQVVfeXFMTS1BcF9ydHRQZ2NzNzV2Z0huUHpZSTZRSFRlXzUxSHJSSlY5NkhZS3lOYlI0Q09GcXNYZFRPTXpBYXlnd3A0ZEFpdzg4bjhfNFp0OXJmamxGUHVSWVRzc3BrOWo2MVhUak1ObkZCNDdmU2x2a3FpTHFGT09ITjE4QWdBOF9BMnZrMkdwQXI5SnozSTVKZmwwU08xM2VWMVhPRzlESkhqa01mdDJtMDJCOXdaZTZ6dlVtQVR6OVU2V1J3OEgzQmVlNk01NmFC?oc=5"
+  },
+  {
+   "at": "2026-12-08T15:53:18Z",
+   "kind": "story",
+   "title": "Final Marvel Legends Fanstream of 2026 Reveals New X-Men and Spider-Man Figures - LaughingPlace.com",
+   "ref": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1Q2bV9DdlFyMlNISDhoMEI2bXdYRmVJMlY3a1laVlhkMHZ1LUowNFAtODdUSjdhc1JCaDlILXN2ZHBUcTZMclRyZXlPRmhwcTFSQUNUNnlPZThNWWhhQU9kUVl5Q09LR3AxbFlwSU1YTkswWlVDbzJRUF9NRGZHMXg0cFZhZmpGSWozNmNhV0YzNlhtbnc?oc=5"
+  },
+  {
+   "at": "2026-12-08T15:53:18Z",
+   "kind": "story",
+   "title": "Hasbro Announces Spring 2027 'Marvel Legends' Releases, Two 'X-Men' Figures - ICv2",
+   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTR1cVdFQThMX3NSZHVyWVc1c0VmZ05ObThjd1RqdUZHY2szSW16cHFGcEkxQ1RwY2pmRENER0U0Q3BwckxFU2ZkS3c2QkRXQXdSdlBBSTBRUktOSVlMQTNYNzhabVREdnllbGpxSFVnUWsyWmVZRlQ5UEF3Rm1tUkJMTEtmcW13WUV3OVNJd3JZR2t6R2xoWUR5clNFR2hlOXJDclFvYTJYWVNKSU5fTl93?oc=5"
+  },
+  {
+   "at": "2026-12-08T15:53:18Z",
+   "kind": "story",
+   "title": "Start the Countdown to Doomsday with this Epic Product Lineup - Disney Parks Blog",
+   "ref": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmppeUhzbzEzZ1hUNzhyWTZVYzl0Q0I0YklGN09rU1dLNFZLd203OG5XaFlRZjBRcy1FTnRUN0JGc28yLUVtZEpVVVc4NGp5S3VDU3I3NkRUUko1Q2FYYmZKdGk1ajJMSE96OGZjRzFONENZTk1mY1hpUDRydDlqWnJYTFc2NW8?oc=5"
+  },
   {
    "at": "2026-12-07T16:12:28Z",
    "kind": "story",
@@ -376,42 +412,6 @@
    "kind": "story",
    "title": "Hasbro Unveils Spider-Man: Web of Venom #1 Marvel Legends Figure - Bleeding Cool News",
    "ref": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOG5xQzY3SnlZa05WeURWaXZGVkl0YUpNbGphZTdlb0NkN1hoN0xlaElkREk1U3JpWVdVb2dtOXdvR29NV1c0WVBRY2RVdU5UVXpWOHczbV85TDRXT0ZYWU9yU1FpdndhcXpKcE9QZEVYVE9OOGItVThfT2xQaVoxekJwSUJib29tcC1JTHE1dkVKUTQxazdkc0NNN2VXWUx6a3ZV?oc=5"
-  },
-  {
-   "at": "2026-11-20T13:34:16Z",
-   "kind": "story",
-   "title": "Bow Before the New Marvel Legends God Emperor Doom - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjVpbFVXQU5DV1RhZlZJb0czenFscVlBMHJtNjg1emI2UXZtd1FZVmNLVmh4UXJCNkxqWjdsajJaTGxhMUwxdkNoaGRCTjFhUUJiNWw3d3JGc29uZG4xMEUybWppSXRVdWd6X0k4MWVRcnU3WDZSV2MxQ2NiV3h4dkljd2wtQXdXX3JKemd2RS1obEk?oc=5"
-  },
-  {
-   "at": "2026-11-20T13:34:16Z",
-   "kind": "story",
-   "title": "Hasbro Marvel Legends Series Black Friday Deals launch on Amazon - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXdkc0NkaTltNC1ac2RuR3kwVTZxMF9FUnRVQ1BPLXNFNkxxR2hqd0JPQU9wN3lubXBLTWxKOXJoRlpxQ1JiMkVIemx6T3BxSGhrSlpyellnbUtzSUpTS2FHd1BvZUdDc1J1c1ZQNXNUdGFaY2VKRkVraHp3S2c4QTZad3hkTzhOUEJYQ0l1T3JKUQ?oc=5"
-  },
-  {
-   "at": "2026-11-20T13:34:16Z",
-   "kind": "story",
-   "title": "Marvel Legends Anniversary Captain America and Wolverine Reissues Launch Today - ComicBook.com",
-   "ref": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbVN2NVlnUGN5Rm9CcFJUMHhsYUFKbEJYM1NMbVg4WVRfbVlwUFlMSVBFNnNSSWgtRzBweHpRbmVrM05nZnFNRGFOSko3NnRVbVpMNmRfTWVqWjhZYWNfLUFFbVNteUE1UDBZX2JEbFgzWGFfNU9MdmU0dlA1OGY2Rktqb0ZUV05ybjlUak1CaTZabVN0M0JNSHFpTHNwN1gySHFsMFBhcVNCUQ?oc=5"
-  },
-  {
-   "at": "2026-11-20T13:34:16Z",
-   "kind": "preorder",
-   "title": "Drop window opens soon: X-Men '97, Bolivar Trask & Marvel's Bastion Nimrod 2-pack",
-   "ref": "radar.html"
-  },
-  {
-   "at": "2026-11-19T13:52:16Z",
-   "kind": "catalog",
-   "title": "CMDStore: Marvel Legends Spider-Man 7 Inch Action Figure Deluxe - Venom Spider-Man (Pre-Order Ships March 2027)",
-   "ref": "https://cmdstore.com/products/marvel-legends-spider-man-deluxe-venom-spider-man-5010996457387"
-  },
-  {
-   "at": "2026-11-19T13:52:19Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Avengers Doomsday Mister Fantastic and H.E.R.B.I.E Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-avengers-doomsday-mister-fantastic-and-h-e-r-b-i-e-action-figure"
   }
  ]
 }
