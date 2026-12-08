@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T13:11:00Z",
+ "generated_at": "2026-12-08T04:20:58Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-06T20:26:42Z",
+ "last_data_change_at": "2026-12-08T04:20:58Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-07T13:10:59Z",
-   "last_ok_at": "2026-12-07T13:10:59Z",
+   "checked_at": "2026-12-08T04:20:58Z",
+   "last_ok_at": "2026-12-08T04:20:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,68 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12465,
-   "checked_at": "2026-12-07T13:11:00Z",
-   "last_ok_at": "2026-12-07T13:11:00Z",
+   "items": 12467,
+   "checked_at": "2026-12-08T04:20:58Z",
+   "last_ok_at": "2026-12-08T04:20:58Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "2001 Chevrolet Corvette Convertible",
+   "ref": "https://bringatrailer.com/listing/2001-chevrolet-corvette-convertible-51/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "1923 Ford Model T Runabout",
+   "ref": "https://bringatrailer.com/listing/1923-ford-model-t-76/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "29k-Mile 2005 Bentley Continental GT",
+   "ref": "https://bringatrailer.com/listing/2005-bentley-continental-gt-122/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "20-Years-Owned 1989 Jeep Wrangler Sahara 4.2",
+   "ref": "https://bringatrailer.com/listing/1989-jeep-wrangler-91/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "Original-Owner, 6k-Mile 2015 Audi R8 Spyder",
+   "ref": "https://bringatrailer.com/listing/2015-audi-r8-spyder-22/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "Original-Owner 2014 Chevrolet Corvette Stingray Premiere Edition Coupe 3LT 7-Speed",
+   "ref": "https://bringatrailer.com/listing/2014-chevrolet-corvette-stingray-coupe-99/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "1968 Oldsmobile Toronado",
+   "ref": "https://bringatrailer.com/listing/1968-oldsmobile-toronado-8/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "2023 Bentley Continental GT Speed",
+   "ref": "https://bringatrailer.com/listing/2023-bentley-continental-gt-speed-6/"
+  },
+  {
+   "at": "2026-12-08T04:20:58Z",
+   "kind": "sale",
+   "title": "2023 Ford Mustang Mach-E Shelby GTH",
+   "ref": "https://bringatrailer.com/listing/2023-ford-mustang-mach-e-5/"
+  },
   {
    "at": "2026-12-06T20:26:42Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "1965 Chevrolet Corvette Convertible 327/300 L75 4-Speed",
    "ref": "https://bringatrailer.com/listing/1965-chevrolet-corvette-convertible-304/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "2004 Jeep Wrangler Sahara 4.0",
-   "ref": "https://bringatrailer.com/listing/2004-jeep-wrangler-301/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "5.7L TPI–Powered 1957 Chevrolet Bel Air Convertible",
-   "ref": "https://bringatrailer.com/listing/1957-chevrolet-bel-air-399/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "2001 Chevrolet Silverado 2500HD LT Extended Cab 8.1L 4×4",
-   "ref": "https://bringatrailer.com/listing/2001-chevrolet-silverado-2500hd-13/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "50k-Mile 2018 Toyota Land Cruiser URJ200",
-   "ref": "https://bringatrailer.com/listing/2018-toyota-land-cruiser-26/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "2026 Porsche 911 GT3",
-   "ref": "https://bringatrailer.com/listing/2026-porsche-911-gt3-26/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "2016 Land Rover Range Rover HSE Td6 Diesel",
-   "ref": "https://bringatrailer.com/listing/2016-land-rover-range-rover-199/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "8k-Mile 2009 Porsche 911 Carrera Coupe",
-   "ref": "https://bringatrailer.com/listing/2009-porsche-911-carrera-coupe-3355/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "2018 Alfa Romeo Giulia Ti Sport",
-   "ref": "https://bringatrailer.com/listing/2018-alfa-romeo-giulia-10/"
-  },
-  {
-   "at": "2026-11-30T22:28:54Z",
-   "kind": "sale",
-   "title": "49-Years-Family-Owned 1972 Volkswagen Super Beetle Convertible",
-   "ref": "https://bringatrailer.com/listing/1972-volkswagen-super-beetle-convertible-10/"
   }
  ]
 }

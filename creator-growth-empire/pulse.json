@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-07T13:08:20Z",
+ "generated_at": "2026-12-08T04:18:32Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-07T13:08:19Z",
+ "last_data_change_at": "2026-12-08T04:18:31Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T13:08:19Z",
-   "last_ok_at": "2026-12-07T13:08:19Z",
+   "checked_at": "2026-12-08T04:18:30Z",
+   "last_ok_at": "2026-12-08T04:18:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-07T13:08:19Z",
-   "last_ok_at": "2026-12-07T13:08:19Z",
+   "checked_at": "2026-12-08T04:18:30Z",
+   "last_ok_at": "2026-12-08T04:18:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-07T13:08:20Z",
-   "last_ok_at": "2026-12-07T13:08:20Z",
+   "checked_at": "2026-12-08T04:18:31Z",
+   "last_ok_at": "2026-12-08T04:18:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-07T13:08:19Z",
-   "last_ok_at": "2026-12-07T13:08:19Z",
+   "checked_at": "2026-12-08T04:18:30Z",
+   "last_ok_at": "2026-12-08T04:18:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-07T13:08:19Z",
-   "last_ok_at": "2026-12-07T13:08:19Z",
+   "checked_at": "2026-12-08T04:18:31Z",
+   "last_ok_at": "2026-12-08T04:18:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-07T13:08:19Z",
+   "checked_at": "2026-12-08T04:18:30Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 125
+   "fails_in_a_row": 126
   },
   {
    "id": "ypp-help",
@@ -79,13 +79,49 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-07T13:08:20Z",
-   "last_ok_at": "2026-12-07T13:08:20Z",
+   "checked_at": "2026-12-08T04:18:32Z",
+   "last_ok_at": "2026-12-08T04:18:32Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-08T04:18:31Z",
+   "kind": "change",
+   "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026",
+   "ref": "https://www.tubefilter.com/2026/12/07/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-06-2026/"
+  },
+  {
+   "at": "2026-12-08T04:18:31Z",
+   "kind": "change",
+   "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/06/2026",
+   "ref": "https://www.tubefilter.com/2026/12/07/top-50-most-viewed-youtube-channels-worldwide-week-of-12-06-2026/"
+  },
+  {
+   "at": "2026-12-08T04:18:31Z",
+   "kind": "change",
+   "title": "YouTube wants people to stop uploading AI music slop—but it won’t ban generated tracks",
+   "ref": "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/"
+  },
+  {
+   "at": "2026-12-08T04:18:31Z",
+   "kind": "change",
+   "title": "Despite resistance from broadcasters and regulators, YouTube dominates Europe’s biggest markets",
+   "ref": "https://www.tubefilter.com/2026/12/07/youtube-vs-broadcast-networks-europe-big-five-markets/"
+  },
+  {
+   "at": "2026-12-08T04:18:31Z",
+   "kind": "source-changed",
+   "title": "TikTok Newsroom page changed",
+   "ref": "https://newsroom.tiktok.com/en-us/"
+  },
+  {
+   "at": "2026-12-08T04:18:32Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
   {
    "at": "2026-12-07T13:08:19Z",
    "kind": "change",
@@ -103,18 +139,6 @@
    "kind": "change",
    "title": "YouTube demonetizes AI-generated music",
    "ref": "https://www.socialmediatoday.com/news/youtube-demonetizes-ai-generated-music/876513/"
-  },
-  {
-   "at": "2026-12-07T13:08:20Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
-  },
-  {
-   "at": "2026-12-04T20:45:19Z",
-   "kind": "source-changed",
-   "title": "TikTok Newsroom page changed",
-   "ref": "https://newsroom.tiktok.com/en-us/"
   },
   {
    "at": "2026-12-04T09:39:47Z",
@@ -409,36 +433,6 @@
    "kind": "change",
    "title": "Meta adds new capabilities to Graph and Marketing API",
    "ref": "https://www.socialmediatoday.com/news/meta-adds-new-capabilities-to-graph-and-marketing-api/873951/"
-  },
-  {
-   "at": "2026-11-05T23:36:37Z",
-   "kind": "change",
-   "title": "TikTok Shop now has a standalone app in four Southeast Asian markets",
-   "ref": "https://www.tubefilter.com/2026/11/05/tiktok-shop-standalone-app-southeast-asia-ecommerce/"
-  },
-  {
-   "at": "2026-11-05T17:23:10Z",
-   "kind": "change",
-   "title": "Netflix might want its new AI search to drum up more “quality” viewership",
-   "ref": "https://www.tubefilter.com/2026/11/05/netflix-ai-discovery-search-algorithm/"
-  },
-  {
-   "at": "2026-11-05T06:32:02Z",
-   "kind": "change",
-   "title": "Are Reddit’s new search ads just an answer engine optimization play?",
-   "ref": "https://www.tubefilter.com/2026/11/04/reddit-search-ads-test-ai-answer-engine-optimization/"
-  },
-  {
-   "at": "2026-11-05T06:32:02Z",
-   "kind": "change",
-   "title": "Midterm election traffic spiked on Twitch, but Hasan Piker can’t hold a candle to Steve Kornacki",
-   "ref": "https://www.tubefilter.com/2026/11/04/2026-midterm-election-hasan-piker-steve-kornacki/"
-  },
-  {
-   "at": "2026-11-05T06:32:02Z",
-   "kind": "change",
-   "title": "Snapchat posts modest user increase in Q3",
-   "ref": "https://www.socialmediatoday.com/news/snapchat-posts-modest-user-increase-in-q3/873823/"
   }
  ]
 }
