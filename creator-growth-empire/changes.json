@@ -1,6 +1,25 @@
 {
  "changes": [
   {
+   "id": "fb-threads-shares-insights-into-content-distributio-c8afa3",
+   "platform": "facebook",
+   "title": "Threads shares insights into content distribution",
+   "summary": "<p>Meta shared an overview of how the app&rsquo;s algorithm functions, based on follows, topics, engagement and community.</p>",
+   "detected_at": "2026-12-08T18:09:59Z",
+   "announced_at": "2026-12-07T18:52:02Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "yt-top-50-most-subscribed-youtube-channels-worldwid-4c096a",
    "platform": "youtube",
    "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026",
@@ -2456,7 +2475,7 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-08T04:18:30Z",
+ "generated_at": "2026-12-08T18:09:59Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
  "updated": "2026-12-08",
  "version": "1.7.0"

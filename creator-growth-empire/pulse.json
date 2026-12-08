@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-08T04:18:32Z",
+ "generated_at": "2026-12-08T18:10:01Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-08T04:18:31Z",
+ "last_data_change_at": "2026-12-08T18:10:00Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-08T04:18:30Z",
-   "last_ok_at": "2026-12-08T04:18:30Z",
+   "checked_at": "2026-12-08T18:09:59Z",
+   "last_ok_at": "2026-12-08T18:09:59Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-08T04:18:30Z",
-   "last_ok_at": "2026-12-08T04:18:30Z",
+   "checked_at": "2026-12-08T18:09:59Z",
+   "last_ok_at": "2026-12-08T18:09:59Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-08T04:18:31Z",
-   "last_ok_at": "2026-12-08T04:18:31Z",
+   "checked_at": "2026-12-08T18:10:00Z",
+   "last_ok_at": "2026-12-08T18:10:00Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-08T04:18:30Z",
-   "last_ok_at": "2026-12-08T04:18:30Z",
+   "checked_at": "2026-12-08T18:09:59Z",
+   "last_ok_at": "2026-12-08T18:09:59Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-08T04:18:31Z",
-   "last_ok_at": "2026-12-08T04:18:31Z",
+   "checked_at": "2026-12-08T18:10:00Z",
+   "last_ok_at": "2026-12-08T18:10:00Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-08T04:18:30Z",
+   "checked_at": "2026-12-08T18:09:59Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 126
+   "fails_in_a_row": 127
   },
   {
    "id": "ypp-help",
@@ -79,13 +79,25 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-08T04:18:32Z",
-   "last_ok_at": "2026-12-08T04:18:32Z",
+   "checked_at": "2026-12-08T18:10:01Z",
+   "last_ok_at": "2026-12-08T18:10:01Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-08T18:10:00Z",
+   "kind": "change",
+   "title": "Threads shares insights into content distribution",
+   "ref": "https://www.socialmediatoday.com/news/threads-shares-insights-into-content-distribution/876628/"
+  },
+  {
+   "at": "2026-12-08T18:10:01Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
   {
    "at": "2026-12-08T04:18:31Z",
    "kind": "change",
@@ -115,12 +127,6 @@
    "kind": "source-changed",
    "title": "TikTok Newsroom page changed",
    "ref": "https://newsroom.tiktok.com/en-us/"
-  },
-  {
-   "at": "2026-12-08T04:18:32Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-07T13:08:19Z",
