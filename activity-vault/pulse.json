@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-08T15:54:15Z",
+ "generated_at": "2026-12-09T18:23:43Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-08T15:53:21Z",
+ "last_data_change_at": "2026-12-09T18:22:46Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-08T15:54:15Z",
-   "last_ok_at": "2026-12-08T15:54:15Z",
+   "checked_at": "2026-12-09T18:23:43Z",
+   "last_ok_at": "2026-12-09T18:23:43Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-08T15:53:22Z",
-   "last_ok_at": "2026-12-08T15:53:22Z",
+   "checked_at": "2026-12-09T18:22:48Z",
+   "last_ok_at": "2026-12-09T18:22:48Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-08T15:53:21Z",
-   "last_ok_at": "2026-12-08T15:53:21Z",
+   "checked_at": "2026-12-09T18:22:46Z",
+   "last_ok_at": "2026-12-09T18:22:46Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-08T15:53:22Z",
-   "last_ok_at": "2026-12-08T15:53:22Z",
+   "checked_at": "2026-12-09T18:22:47Z",
+   "last_ok_at": "2026-12-09T18:22:47Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-08T15:53:22Z",
-   "last_ok_at": "2026-12-08T15:53:22Z",
+   "checked_at": "2026-12-09T18:22:47Z",
+   "last_ok_at": "2026-12-09T18:22:47Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-08T15:53:22Z",
-   "last_ok_at": "2026-12-08T15:53:22Z",
+   "checked_at": "2026-12-09T18:22:47Z",
+   "last_ok_at": "2026-12-09T18:22:47Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,37 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-08T15:53:20Z",
-   "last_ok_at": "2026-12-08T15:53:20Z",
+   "checked_at": "2026-12-09T18:22:46Z",
+   "last_ok_at": "2026-12-09T18:22:46Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-09T18:22:46Z",
+   "kind": "post",
+   "title": "Earth Art Designs for Kids to Make",
+   "ref": "https://handsonaswegrow.com/kids-earth-art/"
+  },
+  {
+   "at": "2026-12-09T18:22:47Z",
+   "kind": "post",
+   "title": "Christmas Story Challenge: A Christmas Bible Activity for Tweens & Teens",
+   "ref": "https://teachbesideme.com/christmas-story-challenge/"
+  },
+  {
+   "at": "2026-12-09T18:22:47Z",
+   "kind": "post",
+   "title": "Free Christmas Worksheets and Printables for Kids",
+   "ref": "https://littlebinsforlittlehands.com/printable-christmas-stem-activities/"
+  },
+  {
+   "at": "2026-12-09T18:22:47Z",
+   "kind": "post",
+   "title": "Free Printable Christmas Scavenger Hunt for Kids",
+   "ref": "https://littlebinsforlittlehands.com/christmas-scavenger-hunt/"
+  },
   {
    "at": "2026-12-08T15:53:21Z",
    "kind": "post",
@@ -421,30 +445,6 @@
    "kind": "photo-candidate",
    "title": "Floating Ink Ghost",
    "ref": "https://commons.wikimedia.org/wiki/File:Mis_van_de_Heilige_Gregorius_met_verschijning_van_Christus,_RP-P-BI-2738.jpg"
-  },
-  {
-   "at": "2026-11-29T13:44:55Z",
-   "kind": "post",
-   "title": "Free Printable Gingerbread Man I Spy Game",
-   "ref": "https://littlebinsforlittlehands.com/printable-gingerbread-man-game-christmas-activity/"
-  },
-  {
-   "at": "2026-11-29T13:44:55Z",
-   "kind": "post",
-   "title": "Fizzing Gingerbread Man Science Experiment",
-   "ref": "https://littlebinsforlittlehands.com/gingerbread-man-chemistry-experiment-science/"
-  },
-  {
-   "at": "2026-11-29T13:44:58Z",
-   "kind": "photo-candidate",
-   "title": "Silent Beat March",
-   "ref": "https://commons.wikimedia.org/wiki/File:Sehitlik_(9).jpg"
-  },
-  {
-   "at": "2026-11-29T13:44:59Z",
-   "kind": "photo-candidate",
-   "title": "Silent Count to Twenty",
-   "ref": "https://commons.wikimedia.org/wiki/File:1811_Birth_of_Napoleon_II_Medal_(46548670864).jpg"
   }
  ]
 }

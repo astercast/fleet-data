@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-08T15:53:18Z",
+ "generated_at": "2026-12-09T18:22:44Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-08T15:53:18Z",
+ "last_data_change_at": "2026-12-09T18:22:44Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-08T15:53:14Z",
-   "last_ok_at": "2026-12-08T15:53:14Z",
+   "checked_at": "2026-12-09T18:22:40Z",
+   "last_ok_at": "2026-12-09T18:22:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-08T15:53:18Z",
-   "last_ok_at": "2026-12-08T15:53:18Z",
+   "checked_at": "2026-12-09T18:22:44Z",
+   "last_ok_at": "2026-12-09T18:22:44Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-08T15:53:18Z",
-   "last_ok_at": "2026-12-08T15:53:18Z",
+   "checked_at": "2026-12-09T18:22:44Z",
+   "last_ok_at": "2026-12-09T18:22:44Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,37 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-08T15:53:17Z",
-   "last_ok_at": "2026-12-08T15:53:17Z",
+   "checked_at": "2026-12-09T18:22:43Z",
+   "last_ok_at": "2026-12-09T18:22:43Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-09T18:22:44Z",
+   "kind": "story",
+   "title": "Spider-Man Goes Cosmic with New Technarachnid Suit in Marvel Legends - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmNnNkxOVzh4bVA3RDc5M3FBY21hVDNWcWRQTTd1SHZzRTZtYXN6cE9DNmdhM2RYTUF5NEdxLUd3aFpmQ01vbjd0RWpDc3NFUnZ6TzVfU0UxNlI5NFR0Ym10MFE3NDdUUmo1VWFLQU51R0JIeU1fMHJiNGFXTXRxQ2lnajJuU3hyTmZnZGEyT25ic3BROVUyRi1pd19DSGxzTGh0OGZPMFY4dFE?oc=5"
+  },
+  {
+   "at": "2026-12-09T18:22:44Z",
+   "kind": "story",
+   "title": "Hasbro Marvel Legends X-Men '97 Sabretooth Action Figure Unleashes the Mutant Brute at His Biggest Yet - 玩具人 TOY PEOPLE",
+   "ref": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoZUp3UEZMdUpHWm1Kb0FQdkFQTWFudnlWdXBNTHlNYzNuTjVkNlo3MV8yN1FLcFRFWUthMTNoWjdSY0dDV21GQ3N3TVJMX0E2?oc=5"
+  },
+  {
+   "at": "2026-12-09T18:22:44Z",
+   "kind": "story",
+   "title": "Venom Rises from Ultimate Spider-Man with New Marvel Legends Figure - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY3NwTlBtMV9heWx4ZkNzbUZpUWtvVGl1T2hZSENJSy1NemVKMlR1aTM3c043X2tyOTBEYlYyLS1xUy1VQXh1UE1iY1hWSEhPcGZ3QU5BOVlTVjlxX09WOG9rRWlCbU9xWjMyYUdERDR6Y0FkTXp5em5ReTZINzVXa2lURlhvclFhN05UQUlYbV9mcDU2ZXZxdFNCWi1nUHE3LXg3ZEFUTFdqZw?oc=5"
+  },
+  {
+   "at": "2026-12-09T18:22:44Z",
+   "kind": "story",
+   "title": "Hasbro Marvel Legends X-Force Wolverine Premium Roleplay Mask Debuts in Tactical Gray and Red - 玩具人 TOY PEOPLE",
+   "ref": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94MmR1X29sR2tYWWVCR0VSaWJaSlNZMkE1bm1VbEhlU3RLdFp5OXpvTkQwTGJHMDFSQ2NVTkIydDlEWmN0b3k3OFdwY0NBVWx6?oc=5"
+  },
   {
    "at": "2026-12-08T15:53:18Z",
    "kind": "story",
@@ -388,30 +412,6 @@
    "kind": "catalog",
    "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Havok (Season 2) Action Figure",
    "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-havok-season-2-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Jean Grey Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-jean-grey-action-figure-1"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Cyclops (Season 2 X-Corps) Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-cyclops-season-2-x-corps-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Death Gambit Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-death-gambit-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "story",
-   "title": "Hasbro Unveils Spider-Man: Web of Venom #1 Marvel Legends Figure - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOG5xQzY3SnlZa05WeURWaXZGVkl0YUpNbGphZTdlb0NkN1hoN0xlaElkREk1U3JpWVdVb2dtOXdvR29NV1c0WVBRY2RVdU5UVXpWOHczbV85TDRXT0ZYWU9yU1FpdndhcXpKcE9QZEVYVE9OOGItVThfT2xQaVoxekJwSUJib29tcC1JTHE1dkVKUTQxazdkc0NNN2VXWUx6a3ZV?oc=5"
   }
  ]
 }

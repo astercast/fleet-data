@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-09T03:46:30Z",
+ "generated_at": "2026-12-09T18:23:53Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -9,8 +9,8 @@
    "checks": [
     [
      "freshness",
-     "ok",
-     "0.1 h old, limit 14 h"
+     "fail",
+     "14.7 h old, limit 14 h"
     ],
     [
      "sources",
@@ -20,11 +20,11 @@
     [
      "site",
      "ok",
-     "179 ms"
+     "213 ms"
     ]
    ],
-   "data_age_h": 0.1,
-   "changed_age_h": 0.1,
+   "data_age_h": 14.7,
+   "changed_age_h": 14.7,
    "sources": [
     {
      "id": "arxiv",
@@ -57,7 +57,7 @@
      "items": 44
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "marvel-legends-chronicle",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "11.9 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -77,11 +77,11 @@
     [
      "site",
      "ok",
-     "550 ms"
+     "788 ms"
     ]
    ],
-   "data_age_h": 11.9,
-   "changed_age_h": 11.9,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "11.9 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "300 ms"
+     "237 ms"
     ]
    ],
-   "data_age_h": 11.9,
+   "data_age_h": 0.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -167,8 +167,8 @@
    "checks": [
     [
      "freshness",
-     "ok",
-     "0.1 h old, limit 14 h"
+     "fail",
+     "14.7 h old, limit 14 h"
     ],
     [
      "sources",
@@ -178,11 +178,11 @@
     [
      "site",
      "ok",
-     "345 ms"
+     "490 ms"
     ]
    ],
-   "data_age_h": 0.1,
-   "changed_age_h": 0.1,
+   "data_age_h": 14.7,
+   "changed_age_h": 14.7,
    "sources": [
     {
      "id": "meta-newsroom",
@@ -227,7 +227,7 @@
      "items": 1
     }
    ],
-   "state": "warn"
+   "state": "fail"
   },
   {
    "site": "trend-machine",
@@ -236,8 +236,8 @@
    "checks": [
     [
      "freshness",
-     "ok",
-     "0.0 h old, limit 8 h"
+     "fail",
+     "14.6 h old, limit 8 h"
     ],
     [
      "sources",
@@ -247,10 +247,10 @@
     [
      "site",
      "ok",
-     "114 ms"
+     "76 ms"
     ]
    ],
-   "data_age_h": 0.0,
+   "data_age_h": 14.6,
    "changed_age_h": null,
    "sources": [
     {
@@ -362,7 +362,7 @@
      "items": 80
     }
    ],
-   "state": "warn"
+   "state": "fail"
   },
   {
    "site": "activity-vault",
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "11.9 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "329 ms"
+     "670 ms"
     ]
    ],
-   "data_age_h": 11.9,
-   "changed_age_h": 11.9,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "11.9 h old, limit 50 h"
+     "0.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "276 ms"
+     "252 ms"
     ]
    ],
-   "data_age_h": 11.9,
+   "data_age_h": 0.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -485,8 +485,8 @@
    "checks": [
     [
      "freshness",
-     "ok",
-     "0.0 h old, limit 14 h"
+     "fail",
+     "14.6 h old, limit 14 h"
     ],
     [
      "sources",
@@ -496,11 +496,11 @@
     [
      "site",
      "ok",
-     "175 ms"
+     "256 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 14.6,
+   "changed_age_h": 14.6,
    "sources": [
     {
      "id": "bat",
@@ -515,7 +515,7 @@
      "items": 12469
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "the-9th-website",
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "305 ms"
+     "349 ms"
     ]
    ],
    "state": "ok"
@@ -537,8 +537,8 @@
    "checks": [
     [
      "freshness",
-     "ok",
-     "0.0 h old, limit 14 h"
+     "fail",
+     "14.6 h old, limit 14 h"
     ],
     [
      "sources",
@@ -548,7 +548,7 @@
     [
      "site",
      "ok",
-     "251 ms"
+     "240 ms"
     ],
     [
      "health",
@@ -556,8 +556,8 @@
      "ok"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 14.6,
+   "changed_age_h": 14.6,
    "sources": [
     {
      "id": "liquipedia",
@@ -575,8 +575,8 @@
    "checks": [
     [
      "freshness",
-     "ok",
-     "0.0 h old, limit 14 h"
+     "fail",
+     "14.6 h old, limit 14 h"
     ],
     [
      "sources",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "233 ms"
+     "355 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 14.6,
+   "changed_age_h": 14.6,
    "sources": [
     {
      "id": "store",
@@ -604,7 +604,7 @@
      "items": 18
     }
    ],
-   "state": "ok"
+   "state": "fail"
   }
  ]
 }
