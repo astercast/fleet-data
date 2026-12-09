@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-08T18:12:40Z",
+ "generated_at": "2026-12-09T03:46:01Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-08T04:20:58Z",
+ "last_data_change_at": "2026-12-09T03:46:01Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-08T18:12:39Z",
-   "last_ok_at": "2026-12-08T18:12:39Z",
+   "checked_at": "2026-12-09T03:46:00Z",
+   "last_ok_at": "2026-12-09T03:46:00Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,43 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12469,
-   "checked_at": "2026-12-08T18:12:40Z",
-   "last_ok_at": "2026-12-08T18:12:40Z",
+   "checked_at": "2026-12-09T03:46:01Z",
+   "last_ok_at": "2026-12-09T03:46:01Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-09T03:46:01Z",
+   "kind": "sale",
+   "title": "19k-Mile 2006 Jeep Grand Cherokee Laredo 4×4",
+   "ref": "https://bringatrailer.com/listing/2006-jeep-grand-cherokee-19/"
+  },
+  {
+   "at": "2026-12-09T03:46:01Z",
+   "kind": "sale",
+   "title": "2007 Audi A4 2.0T Avant Quattro",
+   "ref": "https://bringatrailer.com/listing/2007-audi-a4-32/"
+  },
+  {
+   "at": "2026-12-09T03:46:01Z",
+   "kind": "sale",
+   "title": "Coyote-Powered 1964.5 Ford Mustang Convertible",
+   "ref": "https://bringatrailer.com/listing/1965-ford-mustang-969/"
+  },
+  {
+   "at": "2026-12-09T03:46:01Z",
+   "kind": "sale",
+   "title": "2015 Lamborghini Aventador LP700-4 Roadster",
+   "ref": "https://bringatrailer.com/listing/2015-lamborghini-aventador-lp700-4-roadster-5/"
+  },
+  {
+   "at": "2026-12-09T03:46:01Z",
+   "kind": "sale",
+   "title": "1967 Chevrolet Camaro RS 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1967-chevrolet-camaro-555/"
+  },
   {
    "at": "2026-12-08T04:20:58Z",
    "kind": "sale",
@@ -360,36 +390,6 @@
    "kind": "sale",
    "title": "One-Owner 2003 GMC Yukon SLT 4×4",
    "ref": "https://bringatrailer.com/listing/2003-gmc-yukon-27/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "1989 Porsche 911 Carrera Targa G50",
-   "ref": "https://bringatrailer.com/listing/1989-porsche-911-carrera-targa-62/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "2010 Audi A4 Avant Premium 2.0T",
-   "ref": "https://bringatrailer.com/listing/2010-audi-a4-33/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "4.2L-Powered 1993 Land Rover Defender 110 NAS 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1993-land-rover-defender-110-nas-76/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "2022 Audi R8 V10 Performance Quattro Spyder",
-   "ref": "https://bringatrailer.com/listing/2022-audi-r8-v10-performance-quattro-spyder/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "1965 Chevrolet Corvette Convertible 327/300 L75 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1965-chevrolet-corvette-convertible-304/"
   }
  ]
 }
