@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-09T03:46:01Z",
+ "generated_at": "2026-12-09T20:42:29Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-09T03:46:01Z",
+ "last_data_change_at": "2026-12-09T20:42:29Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-09T03:46:00Z",
-   "last_ok_at": "2026-12-09T03:46:00Z",
+   "items": 72,
+   "checked_at": "2026-12-09T20:42:28Z",
+   "last_ok_at": "2026-12-09T20:42:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,98 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12469,
-   "checked_at": "2026-12-09T03:46:01Z",
-   "last_ok_at": "2026-12-09T03:46:01Z",
+   "items": 12473,
+   "checked_at": "2026-12-09T20:42:29Z",
+   "last_ok_at": "2026-12-09T20:42:29Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "One-Owner 2003 Jeep Wrangler Sport 4.0",
+   "ref": "https://bringatrailer.com/listing/2003-jeep-wrangler-179/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "14k-Mile 1991 Chevrolet Corvette ZR-1",
+   "ref": "https://bringatrailer.com/listing/1991-chevrolet-corvette-zr-1-76/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "34k-Mile 2008 Ford Mustang Shelby GT500 Convertible",
+   "ref": "https://bringatrailer.com/listing/2008-ford-mustang-shelby-gt500-convertible-30/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "1975 Pontiac Firebird Trans Am 455 HO 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1975-pontiac-firebird-trans-am-19/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "2002 BMW M3 Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2002-bmw-m3-coupe-146/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "2013 Porsche Cayenne Diesel",
+   "ref": "https://bringatrailer.com/listing/2013-porsche-cayenne-diesel-167/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "Supercharged 2015 Chevrolet Camaro Coupe 1SS 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2015-chevrolet-camaro-coupe-23/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "1997 Toyota Tacoma LX XtraCab V6 4×4",
+   "ref": "https://bringatrailer.com/listing/1997-toyota-tacoma-55/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "1969 Ford Mustang Mach 1 428 Cobra Jet Ram-Air 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1969-ford-mustang-mach-1-206/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "2002 Dodge Viper GTS",
+   "ref": "https://bringatrailer.com/listing/2002-dodge-viper-gts-60/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "33k-Mile 2013 Land Rover Range Rover Sport Supercharged",
+   "ref": "https://bringatrailer.com/listing/2013-land-rover-range-rover-sport-supercharged-2-2/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "2006 BMW M3 Convertible",
+   "ref": "https://bringatrailer.com/listing/2006-bmw-m3-convertible-151/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "1968 Ford Mustang Coupe California Special J-Code 302",
+   "ref": "https://bringatrailer.com/listing/1968-ford-mustang-417/"
+  },
+  {
+   "at": "2026-12-09T20:42:29Z",
+   "kind": "sale",
+   "title": "2004 Porsche Cayenne Turbo",
+   "ref": "https://bringatrailer.com/listing/2004-porsche-cayenne-turbo-67/"
+  },
   {
    "at": "2026-12-09T03:46:01Z",
    "kind": "sale",
@@ -306,90 +390,6 @@
    "kind": "sale",
    "title": "1973 Pontiac Firebird Trans Am SD-455 4-Speed",
    "ref": "https://bringatrailer.com/listing/1973-pontiac-firebird-trans-am-21/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "2010 Toyota Camry LE V6",
-   "ref": "https://bringatrailer.com/listing/2010-toyota-camry-5/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "2,900-Mile 2017 Dodge Challenger SRT Hellcat",
-   "ref": "https://bringatrailer.com/listing/2017-dodge-challenger-srt-hellcat-24-2/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "2008 Porsche 911 Turbo Coupe",
-   "ref": "https://bringatrailer.com/listing/2008-porsche-911-turbo-coupe-100/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "1977 Oldsmobile Cutlass Salon Colonnade Hardtop Coupe",
-   "ref": "https://bringatrailer.com/listing/1977-oldsmobile-cutlass-26/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "2018 Audi R8 V10 Plus Coupe",
-   "ref": "https://bringatrailer.com/listing/2018-audi-r8-v10-plus-coupe-10/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "35k-Mile 2011 GMC Sierra 1500 SLE Regular Cab",
-   "ref": "https://bringatrailer.com/listing/2011-gmc-sierra-1500-6/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "2024 BMW X5 M60i M Sport Professional",
-   "ref": "https://bringatrailer.com/listing/2024-bmw-x5-m60i-2/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "21k-Mile 2018 Alfa Romeo Stelvio Quadrifoglio",
-   "ref": "https://bringatrailer.com/listing/2018-alfa-romeo-stelvio-quadrifoglio-22/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "1967 Alfa Romeo Spider Duetto",
-   "ref": "https://bringatrailer.com/listing/1967-alfa-romeo-spider-duetto-1600-8/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "16k-Mile 2007 Jeep Grand Cherokee SRT8",
-   "ref": "https://bringatrailer.com/listing/2007-jeep-grand-cherokee-srt8-11/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "1,700-Mile 2010 Chevrolet Corvette Z06 2LZ",
-   "ref": "https://bringatrailer.com/listing/2010-chevrolet-corvette-z06-13/"
-  },
-  {
-   "at": "2026-12-03T17:18:54Z",
-   "kind": "sale",
-   "title": "1967 Chevrolet Corvette Convertible 427 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1967-chevrolet-corvette-convertible-377/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "26k-Mile 2011 Porsche 911 Turbo S Coupe",
-   "ref": "https://bringatrailer.com/listing/2011-porsche-911-turbo-s-coupe-73/"
-  },
-  {
-   "at": "2026-12-02T15:09:39Z",
-   "kind": "sale",
-   "title": "One-Owner 2003 GMC Yukon SLT 4×4",
-   "ref": "https://bringatrailer.com/listing/2003-gmc-yukon-27/"
   }
  ]
 }

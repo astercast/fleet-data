@@ -1,6 +1,25 @@
 {
  "changes": [
   {
+   "id": "yt-as-vevo-shuts-down-labels-are-working-with-youtu-289bd9",
+   "platform": "youtube",
+   "title": "As Vevo shuts down, labels are working with YouTube to secure music video distribution",
+   "summary": "After 17 years, it’s time to say goodbye to Vevo. The platform that acted as an official distributor for artist music videos on platforms like YouTube is ceasing operations, with plans to transition control of its video library. It’s the end of an era for music videos on the internet Since its launch in 2009, Vevo has […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-09T20:39:52Z",
+   "announced_at": "2026-12-09T19:02:42Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/09/vevo-shut-down-music-video-channels-youtube/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/09/vevo-shut-down-music-video-channels-youtube/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "cw-kai-cenat-s-groundbreaking-amazon-deal-covers-ad-80278c",
    "platform": "other",
    "title": "Kai Cenat’s “groundbreaking” Amazon deal covers ad sales, originals, and pop culture tentpoles",
@@ -2494,7 +2513,7 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-09T03:43:21Z",
+ "generated_at": "2026-12-09T20:39:52Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
  "updated": "2026-12-09",
  "version": "1.7.0"
