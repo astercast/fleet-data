@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-09T20:42:29Z",
+ "generated_at": "2026-12-10T09:30:13Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-12-09T03:46:24Z",
+ "last_data_change_at": "2026-12-10T09:30:13Z",
  "sources": [
   {
    "id": "liquipedia",
@@ -13,13 +13,19 @@
    "url": "https://liquipedia.net/marvelrivals/",
    "ok": true,
    "items": 6,
-   "checked_at": "2026-12-09T20:42:29Z",
-   "last_ok_at": "2026-12-09T20:42:29Z",
+   "checked_at": "2026-12-10T09:30:13Z",
+   "last_ok_at": "2026-12-10T09:30:13Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "state",
+   "title": "Season status changed for 2026-12-10",
+   "ref": null
+  },
   {
    "at": "2026-12-09T03:46:24Z",
    "kind": "state",

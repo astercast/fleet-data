@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-09T20:39:55Z",
+ "generated_at": "2026-12-10T09:27:43Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-09T20:39:53Z",
+ "last_data_change_at": "2026-12-10T09:27:42Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-09T20:39:53Z",
-   "last_ok_at": "2026-12-09T20:39:53Z",
+   "checked_at": "2026-12-10T09:27:41Z",
+   "last_ok_at": "2026-12-10T09:27:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-09T20:39:53Z",
-   "last_ok_at": "2026-12-09T20:39:53Z",
+   "checked_at": "2026-12-10T09:27:41Z",
+   "last_ok_at": "2026-12-10T09:27:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-09T20:39:54Z",
-   "last_ok_at": "2026-12-09T20:39:54Z",
+   "checked_at": "2026-12-10T09:27:43Z",
+   "last_ok_at": "2026-12-10T09:27:43Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-09T20:39:53Z",
-   "last_ok_at": "2026-12-09T20:39:53Z",
+   "checked_at": "2026-12-10T09:27:41Z",
+   "last_ok_at": "2026-12-10T09:27:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-09T20:39:53Z",
-   "last_ok_at": "2026-12-09T20:39:53Z",
+   "checked_at": "2026-12-10T09:27:42Z",
+   "last_ok_at": "2026-12-10T09:27:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-09T20:39:53Z",
+   "checked_at": "2026-12-10T09:27:41Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 129
+   "fails_in_a_row": 130
   },
   {
    "id": "ypp-help",
@@ -79,24 +79,36 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-09T20:39:55Z",
-   "last_ok_at": "2026-12-09T20:39:55Z",
+   "checked_at": "2026-12-10T09:27:43Z",
+   "last_ok_at": "2026-12-10T09:27:43Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
+   "at": "2026-12-10T09:27:42Z",
+   "kind": "change",
+   "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+   "ref": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/"
+  },
+  {
+   "at": "2026-12-10T09:27:42Z",
+   "kind": "change",
+   "title": "TikTok fined for breaches of Australia’s under-16 social media ban",
+   "ref": "https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/"
+  },
+  {
+   "at": "2026-12-10T09:27:43Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
+  {
    "at": "2026-12-09T20:39:53Z",
    "kind": "change",
    "title": "As Vevo shuts down, labels are working with YouTube to secure music video distribution",
    "ref": "https://www.tubefilter.com/2026/12/09/vevo-shut-down-music-video-channels-youtube/"
-  },
-  {
-   "at": "2026-12-09T20:39:55Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-09T03:43:23Z",
@@ -427,18 +439,6 @@
    "kind": "change",
    "title": "Design the Muse App, Just for You",
    "ref": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/"
-  },
-  {
-   "at": "2026-11-06T23:03:59Z",
-   "kind": "change",
-   "title": "UTA, FaZe vets launch ISO as a “new partner for talent”",
-   "ref": "https://www.tubefilter.com/2026/11/06/iso-new-talent-management-agency-faze-uta-execs/"
-  },
-  {
-   "at": "2026-11-06T23:03:59Z",
-   "kind": "change",
-   "title": "The E.U. wants a new For You Page so that its citizens don’t get stuck in TikTok rabbit holes",
-   "ref": "https://www.tubefilter.com/2026/11/06/european-union-eu-digital-services-act-tiktok-for-you-page-fyp/"
   }
  ]
 }

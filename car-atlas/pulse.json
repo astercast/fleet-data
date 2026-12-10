@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-09T20:42:29Z",
+ "generated_at": "2026-12-10T09:30:13Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-09T20:42:29Z",
+ "last_data_change_at": "2026-12-10T09:30:13Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 72,
-   "checked_at": "2026-12-09T20:42:28Z",
-   "last_ok_at": "2026-12-09T20:42:28Z",
+   "items": 36,
+   "checked_at": "2026-12-10T09:30:12Z",
+   "last_ok_at": "2026-12-10T09:30:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,67 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12473,
-   "checked_at": "2026-12-09T20:42:29Z",
-   "last_ok_at": "2026-12-09T20:42:29Z",
+   "checked_at": "2026-12-10T09:30:13Z",
+   "last_ok_at": "2026-12-10T09:30:13Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "2007 Maserati Quattroporte Sport GT",
+   "ref": "https://bringatrailer.com/listing/2007-maserati-quattroporte-sport-gt-12/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "128-Mile 2024 Chevrolet Corvette E-Ray Convertible 3LZ ZER",
+   "ref": "https://bringatrailer.com/listing/2024-chevrolet-corvette-e-ray-29/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "2013 Land Rover Range Rover Supercharged",
+   "ref": "https://bringatrailer.com/listing/2013-land-rover-range-rover-24/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "2010 Land Rover Range Rover HSE",
+   "ref": "https://bringatrailer.com/listing/2010-land-rover-range-rover-113/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "1993 Porsche 911 RS America",
+   "ref": "https://bringatrailer.com/listing/1993-porsche-911-rs-america-79/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "1978 Volkswagen Super Beetle Convertible",
+   "ref": "https://bringatrailer.com/listing/1978-volkswagen-super-beetle-convertible-63/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "1993 Porsche 911 Carrera 4 30th Anniversary Jubilee Edition",
+   "ref": "https://bringatrailer.com/listing/1993-porsche-911-carrera-4-coupe-17/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "2007 Porsche 911 Carrera 4S Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2007-porsche-911-carrera-4s-coupe-44/"
+  },
+  {
+   "at": "2026-12-10T09:30:13Z",
+   "kind": "sale",
+   "title": "1979 Volkswagen Super Beetle Convertible for The Automobile Gallery",
+   "ref": "https://bringatrailer.com/listing/1979-volkswagen-super-beetle-convertible-138/"
+  },
   {
    "at": "2026-12-09T20:42:29Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "2017 Porsche Cayenne GTS",
    "ref": "https://bringatrailer.com/listing/2017-porsche-cayenne-gts-23/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "2006 Toyota Land Cruiser UZJ100",
-   "ref": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-117/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "2025 Porsche 911 GT3 RS Weissach",
-   "ref": "https://bringatrailer.com/listing/2025-porsche-911-gt3-rs-36/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "Supercharged 5.0L-Powered, GT350-Style 1965 Ford Mustang Fastback 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1965-ford-mustang-1028/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "2006 Porsche Cayenne S Titanium Edition",
-   "ref": "https://bringatrailer.com/listing/2006-porsche-cayenne-s-64-2/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "2008 Ford Mustang Bullitt",
-   "ref": "https://bringatrailer.com/listing/2008-ford-mustang-bullitt-118-2/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "1991 Toyota Land Cruiser FJ80",
-   "ref": "https://bringatrailer.com/listing/1991-toyota-land-cruiser-fj80-113/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "11k-Mile 1996 Porsche 911 Carrera Coupe",
-   "ref": "https://bringatrailer.com/listing/1996-porsche-911-carrera-coupe-111/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "2004 Chevrolet Silverado 1500 LS Sportside",
-   "ref": "https://bringatrailer.com/listing/2004-chevrolet-silverado-1500-58/"
-  },
-  {
-   "at": "2026-12-04T09:42:26Z",
-   "kind": "sale",
-   "title": "1973 Pontiac Firebird Trans Am SD-455 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1973-pontiac-firebird-trans-am-21/"
   }
  ]
 }
