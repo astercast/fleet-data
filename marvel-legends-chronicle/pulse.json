@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-09T18:22:44Z",
+ "generated_at": "2026-12-10T20:09:34Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-09T18:22:44Z",
+ "last_data_change_at": "2026-12-10T20:09:34Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-09T18:22:40Z",
-   "last_ok_at": "2026-12-09T18:22:40Z",
+   "checked_at": "2026-12-10T20:09:29Z",
+   "last_ok_at": "2026-12-10T20:09:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-09T18:22:44Z",
-   "last_ok_at": "2026-12-09T18:22:44Z",
+   "checked_at": "2026-12-10T20:09:34Z",
+   "last_ok_at": "2026-12-10T20:09:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-09T18:22:44Z",
-   "last_ok_at": "2026-12-09T18:22:44Z",
+   "checked_at": "2026-12-10T20:09:34Z",
+   "last_ok_at": "2026-12-10T20:09:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,73 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-09T18:22:43Z",
-   "last_ok_at": "2026-12-09T18:22:43Z",
+   "checked_at": "2026-12-10T20:09:33Z",
+   "last_ok_at": "2026-12-10T20:09:33Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Silver Sable Joins the Marvel Legends Series with Retro Cardback - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeEJjb2ZTZmJzVFo0cHF6eWhHcWxIWURaWXNKVDN2cVgxUHhTZUJMWE83UEY5V1ctbFhwMl9WNUU2bWFtaXpQc0JMUVpnWEhrNkpKWXR3eHo5STVfdTJldUlJUkhiQWJfa1NFX2pLVzRkSkgtbVVjT19la09tWjlYUHpKWjB0R0lWcFJaLUJHTEVvU054cUxxdlNMd2FTOTJvOVVKX2tR?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Hasbro Drops Marvel Legends Series Figures - License Global",
+   "ref": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY0RWMndzcDlFMUYwUTRZeTk0YWZvWjRZQkNXbDVGbk5GYl8zbVRaZHlIRHpmbnZneEw5ODRaX1hVYTdMemxtSXF3NFVOVFAxR0FZQWRSc29BS3pJdTJCZGxmRGJoUGgxMzFzWW8welhYV2lVTWpmZ2pfSDkwUWQ5YnpIci1lQk1TQ0F1b29IcTBNRHBYelVhWlplNkdOMHRjOVRoZ2lobExSSTZ4UVpRcWNCMl9wamg2eDQxMGxB?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Hasbro Pulse Offers 35% Off Select Marvel Legends Figures - LaughingPlace.com",
+   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYW1JOXAzc0g2Rl9fYWZWUjRRQU8yZFNoaWFnSEl5czNaVlFyLTVRQS1PNG1Mako3S0dOTUpEUlJvVkJwX19mc0cwaF9kYm5wamFXNHJYN1dPeW9Dcks4YTM0S2o1dlc5a0JsS2NiSEdwOE9VUmEzX3V4b0J0UWZaVnZwNG9rcFl2N1loaXhtd0p1b0M0bVFrRXV3?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Hasbro Brings Feral Fury to Marvel Legends with X-Men '97 Sabretooth - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejJxZmVTNXhOMVEwdnFnVzFxSFh4MkFkR2tUbTZiWmFUc1BFMm5qSGFJMUtJY1EzQnF1ODdUNzh2ZGpFbWcwb29iRlBkSW1CT19IWlgybzNiZXE3aGpwME1SYlk1ZHdpdWNkWThjNVMtUWl4T2xJenMxbVVMLU80QVBfNmpSdThfdnhuajMzTFBVMW55VEVCUVFkbzN1cElvM3J1WTZpWURXdw?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Hasbro Reveals New Marvel Legends Series Figures Inspired by The Spider-Man Universe - Future of the Force",
+   "ref": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWFc1cGlicVZGQy1TRTVUYTh3Y2VRNlRuYmx4dWl0U1ltd0JQTDdwdUh6TDBHYzFiMldiVS0yTUotOGlLTnZSaWlTUDlRWHpZaXdXSzFDNXAtOG5QdWxvdXVjWl9FdURKNFFfaHpfSGlpQWVIci1PZ2FQMmhiZ3FwZURrY3dlcXhJZ0xlN0NOc2kyWlVWY1JyU25EcWZ0Y0EwdC1TNGFpYklIY3BmWGNFb21DVjBPMWRHWmlBSThIUk5NekJpSEU00gHMAUFVX3lxTE0tQXBfcnR0UGdjczc1dmdIblB6WUk2UUhUZV81MUhyUkpWOTZIWUt5TmJSNENPRnFzWGRUT016QWF5Z3dwNGRBaXc4OG44XzRadDlyZmpsRlB1UllUc3NwazlqNjFYVGpNTm5GQjQ3ZlNsdmtxaUxxRk9PSE4xOEFnQThfQTJ2azJHcEFyOUp6M0k1SmZsMFNPMTNlVjFYT0c5REpIamtNZnQybTAyQjl3WmU2enZVbUFUejlVNldSdzhIM0JlZTZNNTZhQg?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Marvel Legends Hellhunters Ghost Rider and X Factor Cyclops with Jean Grey Preorders - Toy Habits",
+   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmFBT09ud1EtdkkzVzJ4WEQycEQ2YnE2ZVl3cDEyTFhGaExyQUpINHU1WDR0S19HeDlqTzk3Y1Jlc2prNlA3bXh3eThKTW93R2ljOEFDaEFLNzJqNGRsNFlEQ3R6WTVCTHVhRWpZWldTMWVCTmhYVUdDbkpfRDZpZFdEY0NJdHBKZWZXR1puNTFwU0I2TnJ2UG13WWZOcHh6aUptajVpYmdqcU0?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Spider-Man and Black Cat Team Up for New Marvel Legends Two-Pack - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVJ3R3hyaTBGLXdmbm1ZRmpMWWY0VEFQWTN1Y1phc2ZZLUxORk1TRWU3cTA2cFNKYUdnNTNXU3FJVUwyeGE1M3owUmdNNWVFMnFob1pQWHNqa2F5MkhlRmQtY3lsZm5oLVo2QXJRaTJpYU04Y1dwNkIxa0E0MVlHSGFwUG9FUWRFZXpQc3EzVFpDVWRTQnU5T0NSQ3dMYy1rWU91cE9vTzlBbGxvaGVZ?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Marvel Legends Brings the Buzz with Spider-Man's Villain: Swarm - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGhjOGRVUEFyMHlPYTZ3Vml0ZEVqSWZsZnFTTlNtSW4tbTZBbEJVdTZBX0tiNzNmd2tnTno3aDlTUlptbmE3Z0Y3MEdyNzlUWjFFTDlTZGJxX0VsdVEweUZyaGtnYVF2b2tzZ0ZXWklyWTE4Sl9KWHJVdklpTDc0UjhKX1N4LWVJbkRuWjdmY0ZVSkNVVDhMck9tWHZ1WUJGWFE?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Wakanda Meets Brooklyn with New Spider-Man Marvel Legends Figure - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzUzV29ObGNTTGkzaVNfMUJQNmJMTllPaVZJWUx3NWtBYjFKUnJ5UE9JUnc3cEFmVUU0enc0YnE4VWFCT3RaTVZVZmJvUEdPME9TQ1RIUUtXQTJGN0Nua0lfTE1sel9oOUY3S29UNFJlaWZIQ2dQNDZhUkRucjEzT2dOTll4UUlSeDk5YzZpUDZYbHR2bXNyeHlfNnVPc1J4Vm5mdVZ3?oc=5"
+  },
+  {
+   "at": "2026-12-10T20:09:34Z",
+   "kind": "story",
+   "title": "Hasbro Unveils New Transformers, Marvel, and Star Wars Toys at CCXP Brazil - The Movie Blog",
+   "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0Q2YVFSTUduOTF1Q3NfMW5udS1Ca08yOTRjWGFmckRzMDZuVTFhT25fZTV6RnNMVDBqQ2RER3d1OXFzREJsZVpVeGp2SWVVdmR4SGxfa3JfZkIzVHhZbjNMMlNDSVNOZVFiVVhDdWhsLURXTlhLanR1c2tQYkh4LUZXcWVZc3pQdkVVd1JjWm85VWhIMDRpZzVfeC16MkpHQ1dzYnFpZjBBaDJMVTh3?oc=5"
+  },
   {
    "at": "2026-12-09T18:22:44Z",
    "kind": "story",
@@ -88,12 +148,6 @@
    "kind": "story",
    "title": "Check out the December 2026 Marvel Legends reveals - Lyles Movie Files",
    "ref": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91cjdMU1BwV1R4SDlhTzY4T1NhbTQ1VFRpREU5RnBBNFJoV0JqakpwbjlkOWxtM1dmTFZDUEtJSWZFa1VGSEpJRl9xaVVwVkFnak0yeEFMTnBJLVhldHFHU2MzZnZnaUdBUUo1YVZ0c3ljRnlJLVNZ?oc=5"
-  },
-  {
-   "at": "2026-12-08T15:53:18Z",
-   "kind": "story",
-   "title": "Hasbro Reveals New Marvel Legends Series Figures Inspired by The Spider-Man Universe - Future of the Force",
-   "ref": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUFwX3J0dFBnY3M3NXZnSG5QellJNlFIVGVfNTFIclJKVjk2SFlLeU5iUjRDT0Zxc1hkVE9NekFheWd3cDRkQWl3ODhuOF80WnQ5cmZqbEZQdVJZVHNzcGs5ajYxWFRqTU5uRkI0N2ZTbHZrcWlMcUZPT0hOMThBZ0E4X0EydmsyR3BBcjlKejNJNUpmbDBTTzEzZVYxWE9HOURKSGprTWZ0Mm0wMkI5d1plNnp2VW1BVHo5VTZXUnc4SDNCZWU2TTU2YULSAcwBQVVfeXFMTS1BcF9ydHRQZ2NzNzV2Z0huUHpZSTZRSFRlXzUxSHJSSlY5NkhZS3lOYlI0Q09GcXNYZFRPTXpBYXlnd3A0ZEFpdzg4bjhfNFp0OXJmamxGUHVSWVRzc3BrOWo2MVhUak1ObkZCNDdmU2x2a3FpTHFGT09ITjE4QWdBOF9BMnZrMkdwQXI5SnozSTVKZmwwU08xM2VWMVhPRzlESkhqa01mdDJtMDJCOXdaZTZ6dlVtQVR6OVU2V1J3OEgzQmVlNk01NmFC?oc=5"
   },
   {
    "at": "2026-12-08T15:53:18Z",
@@ -352,66 +406,6 @@
    "kind": "story",
    "title": "Marvel Legends X-Men 97 Sentinel review (2025) - Lyles Movie Files",
    "ref": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2Y0RSMHI2U3I2dGZsaDZleDBfcVJlTU9JbjB4d2VZUWFzWnNBckVLLUdCT1h3NTNWVU1PWWd0OE5kdXo4eWdNeHhoaXAwUmYzSEl0LUhqcGI0UkJGSU50ams5WmdIUWg4Ukh4WWtTTDNUS29wUXlRNGNaa3g?oc=5"
-  },
-  {
-   "at": "2026-11-23T15:19:41Z",
-   "kind": "story",
-   "title": "Marvel Legends Cypher review (2026) - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FcmZrbTR4WGFSd0dDS0xocnRIay1tUmFuenVBaHRNVnBXdlJhVjFmVzBnU0VFaXNVSTNNdC1yT2VpTlc0SkpDVEpCNEpzam93NUh4VlJaQm9NN3ozR0hNUUtwclBKMEVhaXI5cTZSZ0plbVdFYkxWQ3ZpbFV5Zw?oc=5"
-  },
-  {
-   "at": "2026-11-23T15:19:41Z",
-   "kind": "story",
-   "title": "The X-Men Became Marvel Legends by Borrowing a Winning Formula From DC, Just Not the One You Think - ComicBook.com",
-   "ref": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2dCTXp2Z2dtdmwyM0lKYm11ZnM1eEl2QXdqQXdRMTQ3VnlrRW5YTXE3UjNQWWFnd1BBallGMHFWX0ctd19wblhLUnJNN0tQTExXTW4zcGxKOUE3SGx6eGN2ZTZHVzhhcUNmMW96bkpaY2thMC10b2E1RDk5SWJKcmlzLURXRmcyN3J3M213azk0X0JlR1F2QXlzclVYV3RHN1pvWXZnYVFobmtBaGdOYkdKOHRqLVJzYktGUGpyVFotek00WTduWHZNVlRtc0g0?oc=5"
-  },
-  {
-   "at": "2026-11-23T15:19:41Z",
-   "kind": "story",
-   "title": "Marvel Legends ‘I Love You 3000’ Iron Man Figure Is a…Unique Valentine’s Day Gift - ComicBook.com",
-   "ref": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNjRWZkFTSXJ3T0ZLZEl2MldPdmxqeUltaUthNGI0SUhDLVNBVF8wN1NFZzdmTkxxc1dJT0hBZ0ZqcEw1R182dW1NZVJycUxMaUVHTFh3UkotaWg0Z0R1T0g4RmR3ckltWFdPdFlOdFJ5aE4ydXgtdWhOdGE3WXhzQWtrUXdsNWpVWE1HLUlZcGQ?oc=5"
-  },
-  {
-   "at": "2026-11-23T15:19:41Z",
-   "kind": "story",
-   "title": "Hasbro Reveals Marvel Legends Ghost Rider (Sgt. Sal Romero) & Motorcycle Set - SSBCrack",
-   "ref": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU3prczRFZ1dsN0xxYU5Vd3AyWDNKY0w0NmtVOXNqaWlXLVdpcWFBYnY5MTdBZGtHQzdVVTR6MHRabmJUcUZFY3ZvVFNOMzU3aWdxU1QzR2NON1lmbE1RYUtHSk5DUEt3NGlWcHpnbktGenl4dUVDalFzVVZVRm9iZGY1Y1VhX0Y5S1VFYXk0ZmFiRVVPWHFCZkpudS0wY28?oc=5"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Daredevil Born Again Daredevil & Jessica Jones 2 Pack Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-daredevil-born-again-daredevil-jessica-jones-2-pack-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series Mary Jane Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-mary-jane-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series Aunt May Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-aunt-may-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Vindicator Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-vindicator-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Polaris Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-polaris-action-figure"
-  },
-  {
-   "at": "2026-11-21T12:59:03Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series '97 X-Men Havok (Season 2) Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-97-x-men-havok-season-2-action-figure"
   }
  ]
 }
