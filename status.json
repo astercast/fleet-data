@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-11T21:24:14Z",
+ "generated_at": "2026-12-11T23:21:25Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -9,8 +9,8 @@
    "checks": [
     [
      "freshness",
-     "fail",
-     "15.6 h old, limit 14 h"
+     "ok",
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -20,11 +20,11 @@
     [
      "site",
      "ok",
-     "57 ms"
+     "97 ms"
     ]
    ],
-   "data_age_h": 15.6,
-   "changed_age_h": 15.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "arxiv",
@@ -57,7 +57,7 @@
      "items": 44
     }
    ],
-   "state": "fail"
+   "state": "ok"
   },
   {
    "site": "marvel-legends-chronicle",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "2.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -77,11 +77,11 @@
     [
      "site",
      "ok",
-     "643 ms"
+     "327 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 2.0,
+   "changed_age_h": 2.0,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "2.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -133,10 +133,10 @@
     [
      "site",
      "ok",
-     "171 ms"
+     "116 ms"
     ]
    ],
-   "data_age_h": 0.0,
+   "data_age_h": 2.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -167,8 +167,8 @@
    "checks": [
     [
      "freshness",
-     "fail",
-     "15.6 h old, limit 14 h"
+     "ok",
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -178,11 +178,11 @@
     [
      "site",
      "ok",
-     "368 ms"
+     "267 ms"
     ]
    ],
-   "data_age_h": 15.6,
-   "changed_age_h": 15.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "meta-newsroom",
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 131,
+     "fails": 132,
      "items": 0
     },
     {
@@ -227,7 +227,7 @@
      "items": 1
     }
    ],
-   "state": "fail"
+   "state": "warn"
   },
   {
    "site": "trend-machine",
@@ -236,8 +236,8 @@
    "checks": [
     [
      "freshness",
-     "fail",
-     "15.6 h old, limit 8 h"
+     "ok",
+     "0.0 h old, limit 8 h"
     ],
     [
      "sources",
@@ -247,16 +247,16 @@
     [
      "site",
      "ok",
-     "173 ms"
+     "50 ms"
     ]
    ],
-   "data_age_h": 15.6,
+   "data_age_h": 0.0,
    "changed_age_h": null,
    "sources": [
     {
      "id": "board",
      "ok": false,
-     "fails": 131,
+     "fails": 132,
      "items": 0
     },
     {
@@ -281,7 +281,7 @@
      "id": "lane-hn",
      "ok": true,
      "fails": 0,
-     "items": 49
+     "items": 50
     },
     {
      "id": "lane-lemmy",
@@ -340,7 +340,7 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 131,
+     "fails": 132,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 131,
+     "fails": 132,
      "items": 0
     },
     {
@@ -362,7 +362,7 @@
      "items": 80
     }
    ],
-   "state": "fail"
+   "state": "warn"
   },
   {
    "site": "activity-vault",
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "2.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -382,11 +382,11 @@
     [
      "site",
      "ok",
-     "651 ms"
+     "271 ms"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 2.0,
+   "changed_age_h": 2.0,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "2.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -451,10 +451,10 @@
     [
      "site",
      "ok",
-     "175 ms"
+     "118 ms"
     ]
    ],
-   "data_age_h": 0.0,
+   "data_age_h": 2.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -485,8 +485,8 @@
    "checks": [
     [
      "freshness",
-     "fail",
-     "15.6 h old, limit 14 h"
+     "ok",
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -496,11 +496,11 @@
     [
      "site",
      "ok",
-     "219 ms"
+     "153 ms"
     ]
    ],
-   "data_age_h": 15.6,
-   "changed_age_h": 15.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "bat",
@@ -512,10 +512,10 @@
      "id": "nhtsa-vpic",
      "ok": true,
      "fails": 0,
-     "items": 12475
+     "items": 12477
     }
    ],
-   "state": "fail"
+   "state": "ok"
   },
   {
    "site": "the-9th-website",
@@ -525,7 +525,7 @@
     [
      "site",
      "ok",
-     "393 ms"
+     "158 ms"
     ]
    ],
    "state": "ok"
@@ -537,18 +537,18 @@
    "checks": [
     [
      "freshness",
-     "fail",
-     "15.6 h old, limit 14 h"
+     "ok",
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
-     "fail",
-     "down: liquipedia"
+     "ok",
+     "all ok"
     ],
     [
      "site",
      "ok",
-     "167 ms"
+     "128 ms"
     ],
     [
      "health",
@@ -556,17 +556,17 @@
      "ok"
     ]
    ],
-   "data_age_h": 15.6,
-   "changed_age_h": 15.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 17.5,
    "sources": [
     {
      "id": "liquipedia",
-     "ok": false,
-     "fails": 1,
+     "ok": true,
+     "fails": 0,
      "items": 6
     }
    ],
-   "state": "fail"
+   "state": "ok"
   },
   {
    "site": "sonny-angel-archive",
@@ -575,8 +575,8 @@
    "checks": [
     [
      "freshness",
-     "fail",
-     "15.6 h old, limit 14 h"
+     "ok",
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -591,11 +591,11 @@
     [
      "site",
      "ok",
-     "322 ms"
+     "162 ms"
     ]
    ],
-   "data_age_h": 15.6,
-   "changed_age_h": 15.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "store",
@@ -604,7 +604,7 @@
      "items": 18
     }
    ],
-   "state": "fail"
+   "state": "ok"
   }
  ]
 }

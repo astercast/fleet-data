@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-11T05:50:48Z",
+ "generated_at": "2026-12-11T23:21:21Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-11T05:50:48Z",
+ "last_data_change_at": "2026-12-11T23:21:21Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 41,
-   "checked_at": "2026-12-11T05:50:47Z",
-   "last_ok_at": "2026-12-11T05:50:47Z",
+   "checked_at": "2026-12-11T23:21:20Z",
+   "last_ok_at": "2026-12-11T23:21:20Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,80 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12475,
-   "checked_at": "2026-12-11T05:50:48Z",
-   "last_ok_at": "2026-12-11T05:50:48Z",
+   "items": 12477,
+   "checked_at": "2026-12-11T23:21:21Z",
+   "last_ok_at": "2026-12-11T23:21:21Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "40k-Mile 2014 Porsche 911 Carrera 4S Coupe",
+   "ref": "https://bringatrailer.com/listing/2014-porsche-911-carrera-4s-coupe-31/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "44k-Mile 2007 Porsche 911 Turbo Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2007-porsche-911-turbo-coupe-228-2/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "2003 Porsche 911 Carrera 4 Cabriolet 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2003-porsche-911-carrera-4-cabriolet-43/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "1996 Ford Bronco XL",
+   "ref": "https://bringatrailer.com/listing/1996-ford-bronco-293/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "Modified, JDM 1993 Toyota Supra RZ 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1993-toyota-supra-199/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "1995 BMW M3 Coupe 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1995-bmw-m3-393/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "10k-Mile 2020 Audi R8 V10 Spyder",
+   "ref": "https://bringatrailer.com/listing/2020-audi-r8-v10-spyder-2/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "1987 Jeep Grand Wagoneer",
+   "ref": "https://bringatrailer.com/listing/1987-jeep-grand-wagoneer-152/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "2011 Audi A4 2.0T Premium Plus 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2011-audi-a4-30/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "22k-Mile 2015 Volkswagen Passat 1.8T SE",
+   "ref": "https://bringatrailer.com/listing/2015-volkswagen-passat-5/"
+  },
+  {
+   "at": "2026-12-11T23:21:21Z",
+   "kind": "sale",
+   "title": "Subaru-Powered 1973 Volkswagen Type 2 Westfalia Campmobile",
+   "ref": "https://bringatrailer.com/listing/1973-volkswagen-camper-t2-bay-window-4/"
+  },
   {
    "at": "2026-12-11T05:50:48Z",
    "kind": "sale",
@@ -324,72 +390,6 @@
    "kind": "sale",
    "title": "2015 Porsche 911 Carrera Coupe",
    "ref": "https://bringatrailer.com/listing/2015-porsche-911-carrera-coupe-18/"
-  },
-  {
-   "at": "2026-12-06T20:26:42Z",
-   "kind": "sale",
-   "title": "2010 Maserati GranTurismo Convertible",
-   "ref": "https://bringatrailer.com/listing/2010-maserati-granturismo-convertible-9/"
-  },
-  {
-   "at": "2026-12-06T20:26:42Z",
-   "kind": "sale",
-   "title": "30k-Mile 2003 BMW X5 4.6is",
-   "ref": "https://bringatrailer.com/listing/2003-bmw-x5-17/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "1976 Toyota Land Cruiser FJ40",
-   "ref": "https://bringatrailer.com/listing/1976-toyota-land-cruiser-fj40-172/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "37k-Mile 2006 Jeep Wrangler Unlimited Rubicon 4.0",
-   "ref": "https://bringatrailer.com/listing/2006-jeep-wrangler-423/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "2013 BMW X5 xDrive35i",
-   "ref": "https://bringatrailer.com/listing/2013-bmw-x5-77/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "1982 Chevrolet Corvette",
-   "ref": "https://bringatrailer.com/listing/1982-chevrolet-corvette-191-2/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "1968 Plymouth Barracuda Formula S Coupe 340",
-   "ref": "https://bringatrailer.com/listing/1968-plymouth-barracuda-58/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "2009 BMW M3 Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2009-bmw-m3-coupe-71/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "11k-Mile 2002 Pontiac Firebird Trans Am WS6 Coupe",
-   "ref": "https://bringatrailer.com/listing/2002-pontiac-firebird-trans-am-coupe-108/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "6k-Mile 1981 DeLorean DMC-12 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1981-delorean-dmc-12-207/"
-  },
-  {
-   "at": "2026-12-05T20:25:36Z",
-   "kind": "sale",
-   "title": "Modified 1992 Ford Bronco Custom",
-   "ref": "https://bringatrailer.com/listing/1992-ford-bronco-80/"
   }
  ]
 }

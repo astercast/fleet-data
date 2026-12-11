@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-11T05:48:38Z",
+ "generated_at": "2026-12-11T23:19:04Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-11T05:48:37Z",
+ "last_data_change_at": "2026-12-11T23:19:04Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-11T05:48:36Z",
-   "last_ok_at": "2026-12-11T05:48:36Z",
+   "checked_at": "2026-12-11T23:19:03Z",
+   "last_ok_at": "2026-12-11T23:19:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-11T05:48:37Z",
-   "last_ok_at": "2026-12-11T05:48:37Z",
+   "checked_at": "2026-12-11T23:19:03Z",
+   "last_ok_at": "2026-12-11T23:19:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-11T05:48:38Z",
-   "last_ok_at": "2026-12-11T05:48:38Z",
+   "checked_at": "2026-12-11T23:19:04Z",
+   "last_ok_at": "2026-12-11T23:19:04Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-11T05:48:37Z",
-   "last_ok_at": "2026-12-11T05:48:37Z",
+   "checked_at": "2026-12-11T23:19:03Z",
+   "last_ok_at": "2026-12-11T23:19:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-11T05:48:37Z",
-   "last_ok_at": "2026-12-11T05:48:37Z",
+   "checked_at": "2026-12-11T23:19:04Z",
+   "last_ok_at": "2026-12-11T23:19:04Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-11T05:48:36Z",
+   "checked_at": "2026-12-11T23:19:03Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 131
+   "fails_in_a_row": 132
   },
   {
    "id": "ypp-help",
@@ -79,13 +79,31 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-11T05:48:38Z",
-   "last_ok_at": "2026-12-11T05:48:38Z",
+   "checked_at": "2026-12-11T23:19:04Z",
+   "last_ok_at": "2026-12-11T23:19:04Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-11T23:19:04Z",
+   "kind": "change",
+   "title": "It was another banner Black Friday on TikTok Shop. So why do some sellers lose money?",
+   "ref": "https://www.tubefilter.com/2026/12/11/tiktok-shop-black-friday-cyber-monday-sales-2026/"
+  },
+  {
+   "at": "2026-12-11T23:19:04Z",
+   "kind": "change",
+   "title": "YouTube Shopping is going global. Here’s how creators can use localized affiliate marketing to capitalize on its growth.",
+   "ref": "https://www.tubefilter.com/2026/12/11/youtube-shopping-linguana-content-localization-affiliate-marketing/"
+  },
+  {
+   "at": "2026-12-11T23:19:04Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
   {
    "at": "2026-12-11T05:48:37Z",
    "kind": "change",
@@ -109,12 +127,6 @@
    "kind": "source-changed",
    "title": "TikTok Newsroom page changed",
    "ref": "https://newsroom.tiktok.com/en-us/"
-  },
-  {
-   "at": "2026-12-11T05:48:38Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-10T09:27:42Z",
@@ -427,12 +439,6 @@
    "kind": "change",
    "title": "TikTok Shop Plus is a subscription tier that unlocks shopping perks for $9.99 per month",
    "ref": "https://www.tubefilter.com/2026/11/10/tiktok-shop-plus-ecommerce-paid-subscription-tier/"
-  },
-  {
-   "at": "2026-11-11T01:17:21Z",
-   "kind": "change",
-   "title": "The Hot 100 flows through social media, so Billboard is bringing YouTube data back into its charts",
-   "ref": "https://www.tubefilter.com/2026/11/10/billboard-youtube-returns-to-hot-100-chart/"
   }
  ]
 }
