@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-10T09:30:13Z",
+ "generated_at": "2026-12-11T05:50:48Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-10T09:30:13Z",
+ "last_data_change_at": "2026-12-11T05:50:48Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-10T09:30:12Z",
-   "last_ok_at": "2026-12-10T09:30:12Z",
+   "items": 41,
+   "checked_at": "2026-12-11T05:50:47Z",
+   "last_ok_at": "2026-12-11T05:50:47Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,62 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12473,
-   "checked_at": "2026-12-10T09:30:13Z",
-   "last_ok_at": "2026-12-10T09:30:13Z",
+   "items": 12475,
+   "checked_at": "2026-12-11T05:50:48Z",
+   "last_ok_at": "2026-12-11T05:50:48Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "1994 Toyota Camry LE Coupe",
+   "ref": "https://bringatrailer.com/listing/1994-toyota-camry-12/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "29k-Mile 1992 Mazda MX-5 Miata 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1992-mazda-mx-5-miata-166/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "2017 Porsche Cayenne Platinum Edition",
+   "ref": "https://bringatrailer.com/listing/2017-porsche-cayenne-21/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "69-Mile 2023 Nissan Z Performance 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2023-nissan-z-30/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "1997 BMW M3 Sedan 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1997-bmw-m3-344/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "1972 Toyota Land Cruiser FJ40",
+   "ref": "https://bringatrailer.com/listing/1972-toyota-land-cruiser-fj40-172/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "LS1-Powered 1985 Pontiac Firebird Trans Am KITT Tribute",
+   "ref": "https://bringatrailer.com/listing/1985-pontiac-firebird-trans-am-16/"
+  },
+  {
+   "at": "2026-12-11T05:50:48Z",
+   "kind": "sale",
+   "title": "2021 Land Rover Range Rover Autobiography Fifty P525",
+   "ref": "https://bringatrailer.com/listing/2021-land-rover-range-rover-p525-autobiography-fifty-edition/"
+  },
   {
    "at": "2026-12-10T09:30:13Z",
    "kind": "sale",
@@ -342,54 +390,6 @@
    "kind": "sale",
    "title": "Modified 1992 Ford Bronco Custom",
    "ref": "https://bringatrailer.com/listing/1992-ford-bronco-80/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "1969 Pontiac Grand Prix Model SJ 428 HO 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1969-pontiac-grand-prix-25/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "25-Years-Owned 1986 Ferrari Testarossa",
-   "ref": "https://bringatrailer.com/listing/1986-ferrari-testarossa-53/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "2003 Porsche 911 Turbo Coupe",
-   "ref": "https://bringatrailer.com/listing/2003-porsche-911-turbo-coupe-137/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "2002 Porsche 911 Carrera 4S Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-4s-coupe-56/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "1997 Toyota Supra Turbo 15th Anniversary 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1997-toyota-supra-98/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "19k-Mile 2018 Alfa Romeo Giulia Quadrifoglio",
-   "ref": "https://bringatrailer.com/listing/2018-alfa-romeo-giulia-quadrifoglio-30/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "LS3-Powered 2002 Porsche 911 Carrera Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-coupe-89/"
-  },
-  {
-   "at": "2026-12-05T02:57:28Z",
-   "kind": "sale",
-   "title": "2017 Porsche Cayenne GTS",
-   "ref": "https://bringatrailer.com/listing/2017-porsche-cayenne-gts-23/"
   }
  ]
 }

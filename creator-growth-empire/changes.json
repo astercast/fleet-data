@@ -1,6 +1,63 @@
 {
  "changes": [
   {
+   "id": "ki-as-stake-com-withdraws-u-s-operations-what-s-nex-5aa39e",
+   "platform": "kick",
+   "title": "As Stake.com withdraws U.S. operations, what’s next for Kick?",
+   "summary": "Earlier this week, the streamers who made a bet on Stake.com received some unwelcome news. The Australia-based gambling site announced that its \"social casino\" will stop accepting new registrations in the U.S. on December 11. The writing is on the wall: Stake.com's best-known product seems to be winding down its Stateside operations. The social casino's downfall has been a long time coming. Stake.com's business model attempts to circumvent U.S. laws by delivering slots payouts through an on-plat",
+   "detected_at": "2026-12-11T05:48:36Z",
+   "announced_at": "2026-12-10T22:09:26Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/10/stake-com-gambling-site-us-shut-down-kick/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/10/stake-com-gambling-site-us-shut-down-kick/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "yt-skydance-wants-to-compete-with-youtube-and-it-ju-bdd92d",
+   "platform": "youtube",
+   "title": "Skydance wants to compete with YouTube, and it just surged ahead in Nielsen’s TV rankings",
+   "summary": "In October, the Skydance Corporation completed its acquisition of Warner Bros Discovery, creating a media empire that includes brands like Paramount, HBO Max, CBS, and Viacom. Two months later, a fresh raft of viewership data has demonstrated the rising influence of that conglomerate. When Nielsen publishes the next edition of The Gauge on December 15, the monthly report will feature a new leader for the first time in years. According to Bloomberg, Skydance is set to claim a 14.4% share of TV vi",
+   "detected_at": "2026-12-11T05:48:36Z",
+   "announced_at": "2026-12-10T20:07:12Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/10/skydance-ynon-kreiz-nielsen-the-gauge-tv-report/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/10/skydance-ynon-kreiz-nielsen-the-gauge-tv-report/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "yt-top-5-branded-videos-of-the-week-google-galore-444ee6",
+   "platform": "youtube",
+   "title": "Top 5 Branded Videos of the Week: Google galore",
+   "summary": "Welcome to our rundown of the most-watched branded YouTube videos of the week. We’re publishing this snippet of a larger Gospel Stats Weekly Brand Report in order to analyze sponsorship trends in the creator economy. Any video launched in tandem with an official brand partner is eligible for t he ranking. And–as the name up […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-11T05:48:36Z",
+   "announced_at": "2026-12-09T17:00:16Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/09/mrbeast/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/09/mrbeast/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "fb-introducing-reeltalk-jimmy-rees-asks-what-shapes-b02685",
    "platform": "facebook",
    "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
@@ -2551,8 +2608,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-10T09:27:41Z",
+ "generated_at": "2026-12-11T05:48:36Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "version": "1.7.0"
 }

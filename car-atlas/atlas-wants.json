@@ -1,6 +1,6 @@
 {
  "format": "atlas-wants/1",
- "generated_at": "2026-12-10T09:30:13Z",
+ "generated_at": "2026-12-11T05:50:48Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
@@ -8,59 +8,69 @@
  "note": "The atlas wants: results the intake could not certify — unmatched sales and bid-to (reserve not met) results, counted by make/model as the content plan. Bid prices are bids, not sales, and nothing here enters any price count.",
  "counts": [
   {
-   "key": "Porsche 911",
+   "key": "Aston Martin v12",
    "sold": 1,
-   "bidTo": 1
+   "bidTo": 0
   },
   {
-   "key": "Aston Martin rapide",
+   "key": "Bsa A10",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Chevrolet 210",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Chevrolet camaro",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Audi allroad",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "BMW 330ci",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "BMW race",
+   "key": "Chevrolet corvette",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Chevrolet k1500",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Ferrari california",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Ford fairlane",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Ford mustang",
+   "key": "Cigarette Racing",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Jaguar v12",
+   "key": "Dodge ram",
    "sold": 1,
    "bidTo": 0
   },
   {
-   "key": "Jaguar xj",
+   "key": "Ferrari f1",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Ford convertible",
    "sold": 0,
    "bidTo": 1
+  },
+  {
+   "key": "Ford ranger",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Injected Blueprint",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Jaguar xjs",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Jeep cherokee",
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Jeep gladiator",
@@ -68,19 +78,44 @@
    "bidTo": 1
   },
   {
-   "key": "Land Rover defender",
+   "key": "Jeep grand",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Lincoln Continental",
+   "key": "Land Rover range",
+   "sold": 0,
+   "bidTo": 1
+  },
+  {
+   "key": "Mercedes-Benz 300sl",
+   "sold": 0,
+   "bidTo": 1
+  },
+  {
+   "key": "Mercedes-Benz e350",
    "sold": 1,
    "bidTo": 0
   },
   {
-   "key": "Mercedes-Benz 560sl",
-   "sold": 0,
-   "bidTo": 1
+   "key": "Mercedes-Benz e63",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Mercedes-Benz g550",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Mercedes-Benz s420",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Mercedes-Benz sl500",
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Mercedes-Benz sl550",
@@ -88,99 +123,87 @@
    "bidTo": 1
   },
   {
-   "key": "Mile 2006",
+   "key": "Mile 2014",
    "sold": 1,
    "bidTo": 0
   },
   {
-   "key": "Moto Guzzi",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Pontiac firebird",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Porsche boxster",
+   "key": "Packard caribbean",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Porsche cayenne",
+   "key": "Porsche 718",
+   "sold": 1,
+   "bidTo": 0
+  },
+  {
+   "key": "Porsche 911",
    "sold": 0,
    "bidTo": 1
   },
   {
-   "key": "Porsche panamera",
+   "key": "Porsche 997",
    "sold": 1,
    "bidTo": 0
   },
   {
-   "key": "Rolls Royce",
+   "key": "Porsche cayman",
+   "sold": 0,
+   "bidTo": 1
+  },
+  {
+   "key": "Shelby mustang",
+   "sold": 0,
+   "bidTo": 1
+  },
+  {
+   "key": "Volkswagen jetta",
    "sold": 1,
    "bidTo": 0
   },
   {
-   "key": "Shelby cobra",
+   "key": "Volkswagen touareg",
    "sold": 1,
    "bidTo": 0
   },
   {
-   "key": "Toyota previa",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Toyota rav4",
+   "key": "Volvo 244",
    "sold": 1,
    "bidTo": 0
   }
  ],
  "results": [
   {
-   "title": "37k-Mile 2008 Porsche Boxster 5-Speed",
-   "url": "https://bringatrailer.com/listing/2008-porsche-boxster-70/",
-   "price": 3000,
+   "title": "2015 Porsche 911 Turbo S Cabriolet",
+   "url": "https://bringatrailer.com/listing/2015-porsche-911-turbo-s-cabriolet-37/",
+   "price": 108000,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "Porsche boxster"
-  },
-  {
-   "title": "1997 Toyota Previa DX S/C",
-   "url": "https://bringatrailer.com/listing/1997-toyota-previa-2/",
-   "price": 8721,
-   "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Toyota previa"
-  },
-  {
-   "title": "2017 Porsche Panamera Turbo",
-   "url": "https://bringatrailer.com/listing/2017-porsche-panamera-turbo-25/",
-   "price": 50000,
-   "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Porsche panamera"
+   "status": "bid-to",
+   "matched": true,
+   "wantsKey": "Porsche 911"
   },
   {
-   "title": "10k-Mile, Supercharged 2020 Jeep Gladiator Rubicon",
-   "url": "https://bringatrailer.com/listing/2020-jeep-gladiator-187/",
-   "price": 29000,
+   "title": "49k-Mile 2011 Volkswagen Touareg Sport TDI",
+   "url": "https://bringatrailer.com/listing/2011-volkswagen-touareg-8-2/",
+   "price": 25000,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Volkswagen touareg"
+  },
+  {
+   "title": "33k-Mile 2023 Jeep Gladiator Rubicon Diesel FarOut Edition",
+   "url": "https://bringatrailer.com/listing/2023-jeep-gladiator-35/",
+   "price": 34000,
+   "currency": "USD",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
@@ -188,263 +211,287 @@
    "wantsKey": "Jeep gladiator"
   },
   {
-   "title": "29k-Mile 1991 Jaguar XJ-S Classic Collection V12 Coupe",
-   "url": "https://bringatrailer.com/listing/1991-jaguar-xjs-coupe-13/",
-   "price": 13000,
+   "title": "1997 Mercedes-Benz S420",
+   "url": "https://bringatrailer.com/listing/1997-mercedes-benz-s420-10/",
+   "price": 10500,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Mercedes-Benz s420"
+  },
+  {
+   "title": "60-Years-Family-Owned 1962 Chevrolet Corvette 327/340 4-Speed",
+   "url": "https://bringatrailer.com/listing/1962-chevrolet-corvette-423/",
+   "price": 80262,
+   "currency": "USD",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
    "matched": true,
-   "wantsKey": "Jaguar xj"
+   "wantsKey": "Chevrolet corvette"
   },
   {
-   "title": "13k-Mile 2006 Chrysler PT Cruiser Touring Edition Turbo Convertible",
-   "url": "https://bringatrailer.com/listing/2006-chrysler-pt-cruiser-23/",
-   "price": 9100,
+   "title": "1991 Cigarette Racing Team &#8220;Carbon 70&#8221; 35&#8242; Café Racer",
+   "url": "https://bringatrailer.com/listing/1991-cigarette-racing-team-carbon-70-35-cafe-racer/",
+   "price": 41000,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": true,
+   "ended": "2026-12-10",
+   "noreserve": false,
    "house": "Bring a Trailer",
-   "status": "sold",
+   "status": "bid-to",
    "matched": false,
-   "wantsKey": "Mile 2006"
+   "wantsKey": "Cigarette Racing"
   },
   {
-   "title": "Jaguar V12–Powered 1926 McLaughlin-Buick Hot Rod",
-   "url": "https://bringatrailer.com/listing/1926-buick-40/",
-   "price": 13000,
+   "title": "Signal Yellow 2025 Porsche 718 Spyder RS Weissach",
+   "url": "https://bringatrailer.com/listing/2025-porsche-718-spyder-rs-18/",
+   "price": 225000,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Jaguar v12"
+   "wantsKey": "Porsche 718"
   },
   {
-   "title": "1989 Rolls-Royce Silver Spirit Limousine",
-   "url": "https://bringatrailer.com/listing/1989-rolls-royce-silver-spirit-limousine200/",
-   "price": 33511,
+   "title": "Fuel-Injected, Falconer L6-Powered &#8217;33 Ford Convertible 6-Speed",
+   "url": "https://bringatrailer.com/listing/falconer-l6-1933-american-speed-speed33/",
+   "price": 92500,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Ford convertible"
+  },
+  {
+   "title": "1999 Jeep Cherokee Sport 4×4",
+   "url": "https://bringatrailer.com/listing/1999-jeep-cherokee-164/",
+   "price": 13313,
+   "currency": "USD",
+   "ended": "2026-12-10",
    "noreserve": true,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Rolls Royce"
+   "wantsKey": "Jeep cherokee"
   },
   {
-   "title": "3.0T-Powered 2014 Audi Allroad Quattro Premium Plus 6-Speed",
-   "url": "https://bringatrailer.com/listing/2014-audi-allroad-quattro-11/",
-   "price": 48000,
+   "title": "1996 Ford Ranger XLT 5-Speed",
+   "url": "https://bringatrailer.com/listing/1996-ford-ranger-14/",
+   "price": 3400,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": true,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Audi allroad"
+   "wantsKey": "Ford ranger"
   },
   {
-   "title": "Six 18&#215;10.5″ and Six 18&#215;12.5″ BBS RE Wheels for Porsche 911 GT2 RS",
-   "url": "https://bringatrailer.com/listing/six-20x9-5%e2%80%b3-and-six-21x12-5%e2%80%b3-bbs-wheels-for-porsche-911-gt2-rs/",
-   "price": 4400,
+   "title": "1963 BSA A10 Rocket Gold Star",
+   "url": "https://bringatrailer.com/listing/1963-bsa-rocket-gold-star-5/",
+   "price": 10500,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Porsche 911"
-  },
-  {
-   "title": "16k-Mile 2013 Ferrari California 30",
-   "url": "https://bringatrailer.com/listing/2013-ferrari-california-43/",
-   "price": 91500,
-   "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Ferrari california"
+   "wantsKey": "Bsa A10"
   },
   {
-   "title": "Arkonik 1991 Land Rover Defender 110 200Tdi 5-Speed",
-   "url": "https://bringatrailer.com/listing/1991-land-rover-defender-110-173/",
-   "price": 42749,
+   "title": "20-Years-Owned 2003 Volkswagen Jetta GLI VR6 Sedan 6-Speed",
+   "url": "https://bringatrailer.com/listing/2003-volkswagen-jetta-9/",
+   "price": 3550,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Volkswagen jetta"
+  },
+  {
+   "title": "2011 Aston Martin V12 Vantage Carbon Black Edition 6-Speed",
+   "url": "https://bringatrailer.com/listing/2011-aston-martin-v12-vantage-23/",
+   "price": 143007,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Aston Martin v12"
+  },
+  {
+   "title": "2013 Mercedes-Benz E63 AMG Wagon",
+   "url": "https://bringatrailer.com/listing/2013-mercedes-benz-e63-amg-wagon-7/",
+   "price": 15750,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Mercedes-Benz e63"
+  },
+  {
+   "title": "2012 Land Rover Range Rover Overfinch",
+   "url": "https://bringatrailer.com/listing/2012-land-rover-range-rover-193/",
+   "price": 20000,
+   "currency": "USD",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
    "matched": true,
-   "wantsKey": "Land Rover defender"
+   "wantsKey": "Land Rover range"
   },
   {
-   "title": "482-Powered Shelby Cobra CSX6000 5-Speed",
-   "url": "https://bringatrailer.com/listing/shelby-cobra-csx6000-10/",
-   "price": 164000,
+   "title": "One-Owner, 11k-Mile 2018 Jeep Grand Cherokee Trackhawk",
+   "url": "https://bringatrailer.com/listing/2018-jeep-grand-cherokee-trackhawk-49/",
+   "price": 70000,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Shelby cobra"
-  },
-  {
-   "title": "24-Years-Owned 1969 Pontiac Firebird 400 Coupe 5-Speed",
-   "url": "https://bringatrailer.com/listing/1969-pontiac-firebird-140/",
-   "price": 33500,
-   "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Pontiac firebird"
-  },
-  {
-   "title": "2006 BMW 330Ci ZHP Coupe 6-Speed",
-   "url": "https://bringatrailer.com/listing/2006-bmw-330ci-zhp-coupe-23/",
-   "price": 18000,
-   "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "BMW 330ci"
-  },
-  {
-   "title": "BMW 2002 Race Car",
-   "url": "https://bringatrailer.com/listing/1970-bmw-2002ti-5/",
-   "price": 40000,
-   "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
-   "matched": false,
-   "wantsKey": "BMW race"
+   "matched": true,
+   "wantsKey": "Jeep grand"
   },
   {
-   "title": "1994 Chevrolet K1500 Silverado 4×4",
-   "url": "https://bringatrailer.com/listing/1994-chevrolet-k1500-pickup-58/",
+   "title": "47k-Mile 2014 Mini Cooper S Roadster 6-Speed",
+   "url": "https://bringatrailer.com/listing/2014-mini-cooper-s-roadster-4/",
    "price": 10750,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Chevrolet k1500"
-  },
-  {
-   "title": "39k-Mile 1989 Mercedes-Benz 560SL",
-   "url": "https://bringatrailer.com/listing/1989-mercedes-benz-560sl-622/",
-   "price": 42250,
-   "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "Mercedes-Benz 560sl"
-  },
-  {
-   "title": "1976 Moto Guzzi 850 T3",
-   "url": "https://bringatrailer.com/listing/1976-moto-guzzi-850-t3-2/",
-   "price": 6364,
-   "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": true,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Moto Guzzi"
+   "wantsKey": "Mile 2014"
   },
   {
-   "title": "2019 Porsche Cayenne",
-   "url": "https://bringatrailer.com/listing/2019-porsche-cayenne-30/",
-   "price": 16750,
+   "title": "40k-Mile 2006 Porsche Cayman S 6-Speed",
+   "url": "https://bringatrailer.com/listing/2006-porsche-cayman-s-303-2/",
+   "price": 37500,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Porsche cayman"
+  },
+  {
+   "title": "2015 Mercedes-Benz G550",
+   "url": "https://bringatrailer.com/listing/2015-mercedes-benz-g550-41/",
+   "price": 78000,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Mercedes-Benz g550"
+  },
+  {
+   "title": "1953 Packard Caribbean Custom Convertible from the Clive Cussler Museum",
+   "url": "https://bringatrailer.com/listing/1953-packard-caribbean-4/",
+   "price": 47000,
+   "currency": "USD",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
    "matched": true,
-   "wantsKey": "Porsche cayenne"
+   "wantsKey": "Packard caribbean"
   },
   {
-   "title": "45k-Mile, Supercharged 2005 Ford Mustang Saleen S281 Coupe 5-Speed",
-   "url": "https://bringatrailer.com/listing/2005-saleen-mustang-s281-5/",
-   "price": 16000,
+   "title": "462ci-Equipped 1955 Chevrolet 210 2-Door Sedan Project",
+   "url": "https://bringatrailer.com/listing/1955-chevrolet-210-115/",
+   "price": 23000,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": true,
-   "wantsKey": "Ford mustang"
-  },
-  {
-   "title": "1948 Lincoln Continental Club Coupe Project",
-   "url": "https://bringatrailer.com/listing/1948-lincoln-continental-club-coupe-6/",
-   "price": 1500,
-   "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": true,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Lincoln Continental"
+   "wantsKey": "Chevrolet 210"
   },
   {
-   "title": "2002 Toyota RAV4 EV Project",
-   "url": "https://bringatrailer.com/listing/2002-toyota-rav4-ev/",
-   "price": 1830,
+   "title": "19×8″ and 19×11″ Turbo II Wheels for Porsche 997",
+   "url": "https://bringatrailer.com/listing/wheels-783/",
+   "price": 3200,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": true,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Toyota rav4"
+   "wantsKey": "Porsche 997"
   },
   {
-   "title": "2022 Porsche 911 Turbo S Cabriolet",
-   "url": "https://bringatrailer.com/listing/2022-porsche-911-turbo-s-cabriolet-29/",
-   "price": 222922,
+   "title": "Fuel-Injected, BluePrint 408-Powered 1974 Datsun 260Z 6-Speed",
+   "url": "https://bringatrailer.com/listing/1974-datsun-260z-138/",
+   "price": 50555,
    "currency": "USD",
-   "ended": "2026-12-09",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": true,
-   "wantsKey": "Porsche 911"
-  },
-  {
-   "title": "1958 Ford Fairlane 500 Skyliner",
-   "url": "https://bringatrailer.com/listing/1958-ford-fairlane-500-skyliner-8/",
-   "price": 41250,
-   "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "sold",
    "matched": false,
-   "wantsKey": "Ford fairlane"
+   "wantsKey": "Injected Blueprint"
+  },
+  {
+   "title": "2006 Mercedes-Benz E350 Wagon",
+   "url": "https://bringatrailer.com/listing/2006-mercedes-benz-e350-wagon-20/",
+   "price": 2100,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Mercedes-Benz e350"
+  },
+  {
+   "title": "One-Owner, 12k-Mile 2004 Dodge Ram SRT-10 6-Speed",
+   "url": "https://bringatrailer.com/listing/2004-dodge-ram-srt-10-135/",
+   "price": 46250,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Dodge ram"
+  },
+  {
+   "title": "Ferrari F1 Wall Art by Jean-Pierre Cote",
+   "url": "https://bringatrailer.com/listing/wall-art-68/",
+   "price": 5300,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Ferrari f1"
   },
   {
    "title": "2009 Mercedes-Benz SL550",
-   "url": "https://bringatrailer.com/listing/2009-mercedes-benz-sl550-138/",
-   "price": 24550,
+   "url": "https://bringatrailer.com/listing/2009-mercedes-benz-sl550-135/",
+   "price": 17800,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
@@ -452,16 +499,76 @@
    "wantsKey": "Mercedes-Benz sl550"
   },
   {
-   "title": "28k-Mile 2011 Aston Martin Rapide",
-   "url": "https://bringatrailer.com/listing/2011-aston-martin-rapide-36/",
-   "price": 20500,
+   "title": "1993 Jaguar XJS Coupe 2+2",
+   "url": "https://bringatrailer.com/listing/1993-jaguar-xjs-coupe-6/",
+   "price": 14250,
    "currency": "USD",
-   "ended": "2026-12-09",
+   "ended": "2026-12-10",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Jaguar xjs"
+  },
+  {
+   "title": "1992 Mercedes-Benz 300SL 5-Speed",
+   "url": "https://bringatrailer.com/listing/1992-mercedes-benz-300sl-29/",
+   "price": 13750,
+   "currency": "USD",
+   "ended": "2026-12-10",
    "noreserve": false,
    "house": "Bring a Trailer",
    "status": "bid-to",
    "matched": false,
-   "wantsKey": "Aston Martin rapide"
+   "wantsKey": "Mercedes-Benz 300sl"
+  },
+  {
+   "title": "350-Powered 1981 Chevrolet Camaro Z28 4-Speed",
+   "url": "https://bringatrailer.com/listing/1981-chevrolet-camaro-z28-37/",
+   "price": 17000,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": true,
+   "wantsKey": "Chevrolet camaro"
+  },
+  {
+   "title": "1981 Volvo 244 DL",
+   "url": "https://bringatrailer.com/listing/1981-volvo-244/",
+   "price": 10250,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Volvo 244"
+  },
+  {
+   "title": "2000 Mercedes-Benz SL500 Designo Slate Blue Edition",
+   "url": "https://bringatrailer.com/listing/2000-mercedes-benz-sl500-187/",
+   "price": 24750,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "matched": false,
+   "wantsKey": "Mercedes-Benz sl500"
+  },
+  {
+   "title": "1968 Shelby Mustang GT350 Convertible",
+   "url": "https://bringatrailer.com/listing/1968-shelby-mustang-gt350-convertible-18/",
+   "price": 112000,
+   "currency": "USD",
+   "ended": "2026-12-10",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Shelby mustang"
   }
  ]
 }
