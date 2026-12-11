@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-10T20:09:34Z",
+ "generated_at": "2026-12-11T21:23:09Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-10T20:09:34Z",
+ "last_data_change_at": "2026-12-11T21:23:09Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-10T20:09:29Z",
-   "last_ok_at": "2026-12-10T20:09:29Z",
+   "checked_at": "2026-12-11T21:23:06Z",
+   "last_ok_at": "2026-12-11T21:23:06Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-10T20:09:34Z",
-   "last_ok_at": "2026-12-10T20:09:34Z",
+   "checked_at": "2026-12-11T21:23:09Z",
+   "last_ok_at": "2026-12-11T21:23:09Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-10T20:09:34Z",
-   "last_ok_at": "2026-12-10T20:09:34Z",
+   "checked_at": "2026-12-11T21:23:09Z",
+   "last_ok_at": "2026-12-11T21:23:09Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,14 +45,86 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 53,
-   "checked_at": "2026-12-10T20:09:33Z",
-   "last_ok_at": "2026-12-10T20:09:33Z",
+   "items": 57,
+   "checked_at": "2026-12-11T21:23:09Z",
+   "last_ok_at": "2026-12-11T21:23:09Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic Inspired Acroyear Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-inspired-acroyear-action-figure"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic Inspired Elsa Bloodstone Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-inspired-elsa-bloodstone-action-figure"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic Inspired Captain America Earth-X Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-inspired-captain-america-earth-x-action-figure"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic Inspired Elektra Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-inspired-elektra-action-figure-1"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic Inspired Hawkeye Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-inspired-hawkeye-action-figure"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Cyclops Becomes the Phoenix with New Secret Wars Marvel Legends - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmJwYzZkVjc2cmhBazN6dUxmRExSYlBWbFcyVmV0bFJKUW9pMkV0d0ZfY200YzVZMlFjYmNxUWlVOGNrM1E5QU95elJoQnBINktnY2hneFp5YVJ2ckZXQmN5QlRReWhwYzUwcEJmNTFHYmZXb3hyLWZRZGxjbW9KTjJsU1NESktRWjAzYlJYUmZ1UlNjTS04cTRqdUhMQlA5ZnFmMw?oc=5"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Hasbro Assembles Comic Book Icons for Marvel Legends Line - The Pop Insider",
+   "ref": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yb2lZSzhJeVE2eHNBSzE1MDB4QTJmVkNvbUJDbWRMRnlETm5rS0VtUGJHdTRBOW1LdzdnTVRMb3VaeEJVRTdqNjdtRHVZb3FCV2k2SFRLQWdhbmZZdFRqbVJYdw?oc=5"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Hasbro Unleashes Spider-Man Villain Carrion with New Marvel Legends - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERDWXFIYm00anZyWUl5VEo1OGdmbFduVmdnd082MnlQNUUzeXNpbmFlUXo2NC1qM0lWZHhNRTBCdTNmLW9hNE8tQ3hjb3MtVXJ2c1hLWXVwZTZHMF9kQzlkN1BtdlA1a29NNGVpTWxxX3hNZ3hKMmE1TThFeDViNWZlcDBYUlJrY0doc3lHWVZ0OHVhaGJvMTdpLTV3bmhvUXRWMUtubDFvUQ?oc=5"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Sponsor News: BBTS News — Marvel Legends, Transformers, MOTU, TMNT, G.I. Joe, Tamashii Nations & More! - Action Figure Insider",
+   "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVjA2UE5OWndvbHdLUVJfN2FiQmRmS0ZEbFcyRU9FR1haRXRPb1JjcE5mSlJaeG4wekZBTm55UmNZYXdJWDZjZ1ZkZUxFREdCdlVUdjI0eC1ubFhQVVByQ005b0pkSW43YVVwUjh0OWNaNjdBdTUxQnAwZDlIa2R3Q3VpWUNzMmgyeUluRDhiRFIweW5NUkh5dHEwSy1Hb0dEWExVWE0tbFo0ZVhPYjVFbHltT0gxTzFLcm9XVFdDLWY5Z3h4cnc?oc=5"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Hasbro reveals new Marvel Legends Series figures inspired by Spider-Man universe - Licensing.biz",
+   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmpBVGFjWVlBSWxDbTdCQ3JPREJLTDZtd3QzMmVnNVE4VkdiVTltWDBTQllsMDNUbVRVVkoyM2ljampUZ2l6RXdfdlFIY19TeTFKdnZqWTcwR3pqT29wZkY1Z1FmcEN3dkM3clVGVlNpNmUyMVNPZV8ycWctYWR2VkM2elBEZVRMbkN3YmZnb0Q0WllyM0ZpbHg5Rng4aHZpREVrYnlR?oc=5"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Comic-Based Collectible Figures: Hasbro’s Marvel Legends Adds Six New Figures In A Spring… - Trend Hunter",
+   "ref": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHX2UwM0xXMFZEUlQyd2l1UVhkTDdRT3dCMzhCaXRDa1JIeFp3SFdXVGpmNHB3bnEtMkZHdGJ2M3R2OW1PdHN5M2oyUUYwUXFWVDA2WVk4NHRpdGl6TXFtVWVJcnBHY2p3QmJDLWhocjJJQ2dm?oc=5"
+  },
+  {
+   "at": "2026-12-11T21:23:09Z",
+   "kind": "story",
+   "title": "Silver Sable Joins the Marvel Legends Series with Retro Cardback - Howl.Link",
+   "ref": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5VMkFRajFQemhPWGNxaWg0U3hXVEtQOEFIem5VbzhIMC1qRGh1SUEwU3NTTFlwb0NpdGEw?oc=5"
+  },
   {
    "at": "2026-12-10T20:09:34Z",
    "kind": "story",
@@ -334,78 +406,6 @@
    "kind": "story",
    "title": "Marvel Officially Unmasks Doctor Doom Ahead of Robert Downey Jr.’s Return in ‘Avengers: Doomsday’ - Collider",
    "ref": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EZDJhTHJVdFg1d1JwRXNRcEVLODh4dEZSSllpOTA3RWd0Y0V1VFgzR2dWdUx5REUycGh2MVhvUGdNaDViNjBhakF1b25tc2JPMnh3a21yam9KU0VMajRRSThwQ3Zobk1mM1Z3Sl9B?oc=5"
-  },
-  {
-   "at": "2026-11-25T14:54:09Z",
-   "kind": "story",
-   "title": "New Marvel Legends Figures Revealed For Avengers: Doomsday & X-Men '97 - IMDb",
-   "ref": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TSUktNlYxWHk4cmpMV05aWnhOVThIZU9uSTdfU2sxS3B5MjNWQVNXSnFEMXdxSWlMbjZ3WUxJU2xsWHlCLVVSeGNhV2g0dw?oc=5"
-  },
-  {
-   "at": "2026-11-25T14:54:09Z",
-   "kind": "story",
-   "title": "McFarlane Toys DC Multiverse and DC Super Powers Black Friday Deals launch on Amazon - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVTdDLVRNZnRhamJieXVKVDRHdXQyYzZ4dGU1OE5jbDMwS0xERXJ3RDBUUmtWd1poXzdmbWxZNExPeU42eHlHcUFzRThEQ3U4cnJHTVg3enB4Z3gtZGhBclkwT0Q3VEF2ZkNhWnVmdDdxYkNScElkMDlKWXVHM1pMRjBQWjZfbjk2eGplY2VIWlJuZjVmQ0ZSZHEwejFDWXVCUnBQMGJFcTVrb3FYb0c5Qg?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "'Avengers: Doomsday' brings Marvel legends together for an epic holiday showdown - Chicago Star Media",
-   "ref": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVHpnQ2RxM09VRVAwaDhPM0JsTTRiT1lkMFhYSlNXcnlOYVJ6YWF6NHF4MHIwdXNPRGlqZTBSNk9kdWxSQ21sOUIwQmU1eldXeVJaNV9Ta3p1UTREVHJZMlFkLVpVMHhSRmJIdVRfaWRjU3RZdXFqbnk4dnNUcWx2R1FxN0FMczZKM3lOYUVGbmFXZFlDajZHRmV6S3kyM05Xak4weWZUOTlKZGpvMU5xUy1IUFBMWFE2RHN4eVRDbTNDcmpoWFVHMHNNeVIzSm1vaDdOSmZpcUYxcHdjNkhwUzMzRTFueWs2dDZPZVl2R2xRS1BWbktRLThvQkJHMGtHOHJYbVFjT19PZWVYMEctaQ?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Marvel Legends Doctor Doom, WWII Ghost Rider: when preorders open - IMDb",
-   "ref": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sOEVvY2x3Um82aDAyMGxZdHBVMVlncXh4ZGIyTGt1clhNNFRBTkJCVmpDUkZMVGVoS2ZjOG1VekE4SHBkTjl1cEtYRHJWMGhnTkV0RW1oUmVCLWJOLW53d3NoMml3WjA?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Falcon \"Secret Wars\" Marvel Legends Review - Comic Watch",
-   "ref": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmo4MWViUFBPY0M1cVk1MVNWX3NUUWtvX25fQm9hY0dFUk1DSHdmblBqeWRUYVNrQkpFdXoxTF8tLUYyMW53VjdMeGc3VlB5UWpuNFc2VEEzYm9CcXJUNGVRQjZWekZxcUZSNm01UE5BZW1tRDhxbTJQSGFtR2RJbFQ3Yw?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Hasbro Unveils New Marvel Legends Daredevil: Born Again Action Figure Set - Action Figure Insider",
-   "ref": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0lyNE4wMzFEVVFpa0ZON0dGN3Ixa2U5Z01BSHhsaG91RkN2Zkhldmx4S2FWRUxMVXZmcFhZNlBxUXJoVllCdVJpOENTSE0zanBVT043dFNXczlhTE1SbVRCeWhKWXVHOWZCenZIMExDWkVPcWJIRG80akM4aEt2QWtJd1RUN05LS1l2bzdrS0dDNXpBVnlCN3ZSc25uNEVzMXdjcllBZkM2dFdGZ3c?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Marvel Legends Avengers: Doomsday Mr. Fantastic 2-Pack Coming Soon - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdndEODc5ejAzUmszVUR6OWNEbkc1VElxTl9QVU5TZ2ctZl9mV2VZcGlkZnM4ZEMwNUN5SFE1NGJKM1dOci0zblZYaE5MLUhtM1pHbXJ3ZmxrVWJVREFSdGlkc1lyc29nSjQxZDFMSnctUDV3VDFPOWFzQ21BakZaNHRLSjZ1UWRFYThveFZTMkpyR2gzbkYwd3gzSlZmMTB1Njhma2tB?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "X-Force Marvel Legends Domino, Rictor & Cannonball Multipack & Spiderman Retro Cel Shade Preorders - Toy Habits",
-   "ref": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZmRLOHdxZzliTHZNMThxTGh2V21Td0ZlNWU0MWUwdDJTM3BaMzkwX2J3RDN2LVJPVWpSQnBpR0xPR05YdXdxUlBXX0ZON1hTcTczUDZlQ3pBaDl1ZXhmUlBYcW9aMklxYTNrU2RMUkNjWmVGZjBQXzEySGlCdnlod0pTaGVDemdBdG5Nd0xodmlCVEZOMUM1RXZRZ1ZiUlBLYVNGa0Z0M2pWTFQ5MHl1U21FLUZ1a09YZTRyaTVxdw?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Marvel Legends Snap Gamerverse Shanna, Rogue and Sauron review (2025) - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyNlRzUUhaUU9iQnp4QXV0WS14dlVBdHhFT1BhdjBaanl2TXZnZ2Q4WFRaZlA0enRsVlEzVkR2RFpGUHdjdXE1X0FoMmExMS1fS091QVVZOHJlNmxZWlNoVFpmTUVEVGdBRzB3elFtV0VjaHN5ZUItemtCS2Y?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Marvel Legends Gamerverse Iron Man & Marvel’s Spiral Action Figure Two-Pack Preorder - Toy Habits",
-   "ref": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVV4bVN3Q3RmQkMtMzhDdXN2MGNuS19ZV1lJWWNiYnA2VC1IXzVDVVAyZkVESHhyNUpMNVFiMWdqTkdIUU9LVmFGODAzbmhWRXhYV2NPVzZvaXhVdF84d3RFOXBsdG5tc3NXVmxnTTgtQUpWYVVtWTdadE1lRFViOGg1TDF2OUdOVTd3cDZUWV80bjZZQkRqeUREcm4tMTZ0bXdYbVpxcw?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Marvel Legends Series Wolverine: An Unnecessary Improvement - Comic Watch",
-   "ref": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb0JTRFVUa3loMlRTUzd0REdfNlRrZ291OG5md1ZmZFNPbExsZHk5VVNjVm0wUEx5YkROSERvSlhVbkpUVjhYeTQ2a0x6eEU5UlZ5cGlCNXVEa0F3RHBuckROcjlkcXVmTWhpWTRSdDM2NmFLY19raWppczNQa0I5VkFEUVBwZ0FqOXEteHk0eHNvR0stMHVCdGsxaw?oc=5"
-  },
-  {
-   "at": "2026-11-24T15:14:37Z",
-   "kind": "story",
-   "title": "Marvel Legends X-Men 97 Sentinel review (2025) - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2Y0RSMHI2U3I2dGZsaDZleDBfcVJlTU9JbjB4d2VZUWFzWnNBckVLLUdCT1h3NTNWVU1PWWd0OE5kdXo4eWdNeHhoaXAwUmYzSEl0LUhqcGI0UkJGSU50ams5WmdIUWg4Ukh4WWtTTDNUS29wUXlRNGNaa3g?oc=5"
   }
  ]
 }
