@@ -1,6 +1,6 @@
 {
  "format": "atlas-wants/1",
- "generated_at": "2026-12-11T23:21:21Z",
+ "generated_at": "2026-12-12T14:46:11Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
@@ -18,11 +18,6 @@
    "bidTo": 0
   },
   {
-   "key": "Audi s6",
-   "sold": 0,
-   "bidTo": 1
-  },
-  {
    "key": "Audi s8",
    "sold": 0,
    "bidTo": 1
@@ -31,11 +26,6 @@
    "key": "BMW 325e",
    "sold": 0,
    "bidTo": 1
-  },
-  {
-   "key": "BMW 650i",
-   "sold": 1,
-   "bidTo": 0
   },
   {
    "key": "BMW m2",
@@ -49,11 +39,6 @@
   },
   {
    "key": "Branded Wayne",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
-   "key": "Cadillac ct6",
    "sold": 1,
    "bidTo": 0
   },
@@ -128,11 +113,6 @@
    "bidTo": 0
   },
   {
-   "key": "Mercedes-Benz 300se",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
    "key": "Mercedes-Benz 560sl",
    "sold": 1,
    "bidTo": 0
@@ -148,17 +128,48 @@
    "bidTo": 0
   },
   {
-   "key": "Shelby mustang",
-   "sold": 1,
-   "bidTo": 0
-  },
-  {
    "key": "Volvo 242",
    "sold": 1,
    "bidTo": 0
   }
  ],
  "results": [
+  {
+   "title": "Supercharged 355-Powered 1959 Chevrolet Apache 3100 Pickup",
+   "url": "https://bringatrailer.com/listing/1959-chevrolet-apache-3100-pickup-51/",
+   "price": 27500,
+   "currency": "USD",
+   "ended": "2026-12-11",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Chevrolet apache"
+  },
+  {
+   "title": "1936 Ford Deluxe Three-Window Coupe",
+   "url": "https://bringatrailer.com/listing/1936-ford-deluxe-3-window-coupe-11/",
+   "price": 33636,
+   "currency": "USD",
+   "ended": "2026-12-11",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "Ford deluxe"
+  },
+  {
+   "title": "4,100-Mile 2019 Airstream Interstate 24GT",
+   "url": "https://bringatrailer.com/listing/2019-airstream-sprinter-rv-conversion-5/",
+   "price": 91500,
+   "currency": "USD",
+   "ended": "2026-12-11",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "bid-to",
+   "matched": false,
+   "wantsKey": "100 Mile"
+  },
   {
    "title": "M52-Powered 1984 BMW 325e Coupe 5-Speed",
    "url": "https://bringatrailer.com/listing/1984-bmw-325e-32/",
@@ -422,102 +433,6 @@
    "status": "bid-to",
    "matched": false,
    "wantsKey": "Land Rover 109"
-  },
-  {
-   "title": "1969 Shelby Mustang GT500 Convertible",
-   "url": "https://bringatrailer.com/listing/1969-shelby-mustang-gt500-33/",
-   "price": 145000,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Shelby mustang"
-  },
-  {
-   "title": "Original-Owner, 13k-Mile 2019 Cadillac CT6-V",
-   "url": "https://bringatrailer.com/listing/2019-cadillac-ct6-v-7/",
-   "price": 67000,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Cadillac ct6"
-  },
-  {
-   "title": "14k-Mile 1990 Mercedes-Benz 300SE",
-   "url": "https://bringatrailer.com/listing/1990-mercedes-benz-300se-36/",
-   "price": 30250,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "Mercedes-Benz 300se"
-  },
-  {
-   "title": "2021 Audi S6",
-   "url": "https://bringatrailer.com/listing/2021-audi-s6/",
-   "price": 30500,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "Audi s6"
-  },
-  {
-   "title": "5k-Mile 2010 BMW 650i Coupe Sport",
-   "url": "https://bringatrailer.com/listing/2010-bmw-650i-coupe-6-2/",
-   "price": 25000,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "matched": false,
-   "wantsKey": "BMW 650i"
-  },
-  {
-   "title": "Supercharged 355-Powered 1959 Chevrolet Apache 3100 Pickup",
-   "url": "https://bringatrailer.com/listing/1959-chevrolet-apache-3100-pickup-51/",
-   "price": 27500,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "Chevrolet apache"
-  },
-  {
-   "title": "1936 Ford Deluxe Three-Window Coupe",
-   "url": "https://bringatrailer.com/listing/1936-ford-deluxe-3-window-coupe-11/",
-   "price": 33636,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "Ford deluxe"
-  },
-  {
-   "title": "4,100-Mile 2019 Airstream Interstate 24GT",
-   "url": "https://bringatrailer.com/listing/2019-airstream-sprinter-rv-conversion-5/",
-   "price": 91500,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "bid-to",
-   "matched": false,
-   "wantsKey": "100 Mile"
   }
  ]
 }

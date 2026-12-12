@@ -1,12 +1,44 @@
 {
  "format": "price-watch-reported/1",
- "generated_at": "2026-12-11T23:21:21Z",
+ "generated_at": "2026-12-12T14:46:11Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
  },
  "note": "Reported intake from Bring a Trailer completed results, facts only (title, price, date, link). 'certified' here means the row meets the atlas's published-source rule and matched exactly one atlas model; these rows are staged intake and are NOT part of the certified set in price-watch.json, which stays hand-certified. A 'Bid to' result is never a sale and never appears here; bid-to and unmatched results live in atlas-wants.json only.",
  "results": [
+  {
+   "title": "22k-Mile 2015 Volkswagen Passat 1.8T SE",
+   "url": "https://bringatrailer.com/listing/2015-volkswagen-passat-5/",
+   "price": 14237,
+   "currency": "USD",
+   "ended": "2026-12-11",
+   "noreserve": true,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "make": "volkswagen",
+   "model": "passat",
+   "makeName": "Volkswagen",
+   "modelName": "Passat",
+   "classification": "certified",
+   "vpicMakeKnown": true
+  },
+  {
+   "title": "Subaru-Powered 1973 Volkswagen Type 2 Westfalia Campmobile",
+   "url": "https://bringatrailer.com/listing/1973-volkswagen-camper-t2-bay-window-4/",
+   "price": 52000,
+   "currency": "USD",
+   "ended": "2026-12-11",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "make": "volkswagen",
+   "model": "type-2",
+   "makeName": "Volkswagen",
+   "modelName": "Type 2 (Bus)",
+   "classification": "certified",
+   "vpicMakeKnown": true
+  },
   {
    "title": "40k-Mile 2014 Porsche 911 Carrera 4S Coupe",
    "url": "https://bringatrailer.com/listing/2014-porsche-911-carrera-4s-coupe-31/",
@@ -148,38 +180,6 @@
    "model": "a4",
    "makeName": "Audi",
    "modelName": "A4",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
-  {
-   "title": "22k-Mile 2015 Volkswagen Passat 1.8T SE",
-   "url": "https://bringatrailer.com/listing/2015-volkswagen-passat-5/",
-   "price": 14237,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "volkswagen",
-   "model": "passat",
-   "makeName": "Volkswagen",
-   "modelName": "Passat",
-   "classification": "certified",
-   "vpicMakeKnown": true
-  },
-  {
-   "title": "Subaru-Powered 1973 Volkswagen Type 2 Westfalia Campmobile",
-   "url": "https://bringatrailer.com/listing/1973-volkswagen-camper-t2-bay-window-4/",
-   "price": 52000,
-   "currency": "USD",
-   "ended": "2026-12-11",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "volkswagen",
-   "model": "type-2",
-   "makeName": "Volkswagen",
-   "modelName": "Type 2 (Bus)",
    "classification": "certified",
    "vpicMakeKnown": true
   }
