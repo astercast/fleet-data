@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-11T21:23:09Z",
+ "generated_at": "2026-12-12T20:04:03Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-11T21:23:09Z",
+ "last_data_change_at": "2026-12-12T20:04:02Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-11T21:23:06Z",
-   "last_ok_at": "2026-12-11T21:23:06Z",
+   "checked_at": "2026-12-12T20:03:58Z",
+   "last_ok_at": "2026-12-12T20:03:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-11T21:23:09Z",
-   "last_ok_at": "2026-12-11T21:23:09Z",
+   "checked_at": "2026-12-12T20:04:03Z",
+   "last_ok_at": "2026-12-12T20:04:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-11T21:23:09Z",
-   "last_ok_at": "2026-12-11T21:23:09Z",
+   "checked_at": "2026-12-12T20:04:03Z",
+   "last_ok_at": "2026-12-12T20:04:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,14 +45,26 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 57,
-   "checked_at": "2026-12-11T21:23:09Z",
-   "last_ok_at": "2026-12-11T21:23:09Z",
+   "items": 56,
+   "checked_at": "2026-12-12T20:04:02Z",
+   "last_ok_at": "2026-12-12T20:04:02Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-12T20:04:02Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Comic Inspired Spider-Man (Doom Suit) Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-comic-inspired-spider-man-doom-suit-action-figure"
+  },
+  {
+   "at": "2026-12-12T20:04:03Z",
+   "kind": "story",
+   "title": "Every Avengers: Doomsday Marvel Legends Figure and Where to Buy Them Before the Movie - ComicBook.com",
+   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rUDI3N05XZ2J0MnVrV0NWVGJVTkhsT0pKODlPNUV1ZnVvSG5adjBVWXI5QTN5MEVfbS1xejRSUFdfbW1UNHREY3ZXdUV1Z2h5Y3V6ZlpBWFdLcUdVeGFjcGlYbjNHdUt6eWp4dXIyTWxqbm1oNEdCX0NEZ0lqMWs?oc=5"
+  },
   {
    "at": "2026-12-11T21:23:09Z",
    "kind": "catalog",
@@ -400,12 +412,6 @@
    "kind": "story",
    "title": "Ghost Rider Marvel Legends Ghost Rider & Motorcycle In Hand Review - Toy Habits",
    "ref": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3RWVVJVY0dJTFlxWWJCMTNBOVowWnA1RG0wYTJwLUVfYzN3ZVI0VWhHRU5SX3VScHhEc2RnVU9SSmNPdkpDMzFwTlFVcDhpSnlEMFJDcWZIdnJhMkJkUVdZN0p3UG1SNXN0RmRhY0VkTTNlQTFhQlZZQ1pNak56VnFhWTNNcXlvTmNTQllZWUI?oc=5"
-  },
-  {
-   "at": "2026-11-25T14:54:09Z",
-   "kind": "story",
-   "title": "Marvel Officially Unmasks Doctor Doom Ahead of Robert Downey Jr.’s Return in ‘Avengers: Doomsday’ - Collider",
-   "ref": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EZDJhTHJVdFg1d1JwRXNRcEVLODh4dEZSSllpOTA3RWd0Y0V1VFgzR2dWdUx5REUycGh2MVhvUGdNaDViNjBhakF1b25tc2JPMnh3a21yam9KU0VMajRRSThwQ3Zobk1mM1Z3Sl9B?oc=5"
   }
  ]
 }
