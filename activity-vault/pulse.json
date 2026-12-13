@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-12T20:05:05Z",
+ "generated_at": "2026-12-13T19:30:09Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-12T20:04:06Z",
+ "last_data_change_at": "2026-12-13T19:29:12Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-12T20:05:05Z",
-   "last_ok_at": "2026-12-12T20:05:05Z",
+   "checked_at": "2026-12-13T19:30:09Z",
+   "last_ok_at": "2026-12-13T19:30:09Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-12T20:04:07Z",
-   "last_ok_at": "2026-12-12T20:04:07Z",
+   "checked_at": "2026-12-13T19:29:13Z",
+   "last_ok_at": "2026-12-13T19:29:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-12T20:04:05Z",
-   "last_ok_at": "2026-12-12T20:04:05Z",
+   "checked_at": "2026-12-13T19:29:12Z",
+   "last_ok_at": "2026-12-13T19:29:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-12T20:04:06Z",
-   "last_ok_at": "2026-12-12T20:04:06Z",
+   "checked_at": "2026-12-13T19:29:13Z",
+   "last_ok_at": "2026-12-13T19:29:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-12T20:04:05Z",
-   "last_ok_at": "2026-12-12T20:04:05Z",
+   "checked_at": "2026-12-13T19:29:13Z",
+   "last_ok_at": "2026-12-13T19:29:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-12T20:04:05Z",
-   "last_ok_at": "2026-12-12T20:04:05Z",
+   "checked_at": "2026-12-13T19:29:12Z",
+   "last_ok_at": "2026-12-13T19:29:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,55 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-12T20:04:04Z",
-   "last_ok_at": "2026-12-12T20:04:04Z",
+   "checked_at": "2026-12-13T19:29:10Z",
+   "last_ok_at": "2026-12-13T19:29:10Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-13T19:29:12Z",
+   "kind": "post",
+   "title": "Edible Layers of the Earth Project",
+   "ref": "https://teachbesideme.com/geography-earths-core-project/"
+  },
+  {
+   "at": "2026-12-13T19:29:13Z",
+   "kind": "post",
+   "title": "Brown Paper Bag Snowman Craft for Kids",
+   "ref": "https://kidsactivitiesblog.com/184237/paper-bag-snowman/"
+  },
+  {
+   "at": "2026-12-13T19:29:13Z",
+   "kind": "post",
+   "title": "Winter Drawing with Dimension Art Project for Kids",
+   "ref": "https://kidsactivitiesblog.com/288464/winter-drawing-with-dimension-art/"
+  },
+  {
+   "at": "2026-12-13T19:29:13Z",
+   "kind": "post",
+   "title": "How to Set Up a Hot Chocolate Bar (with Printables)",
+   "ref": "https://kidsactivitiesblog.com/311119/how-to-set-up-a-hot-chocolate-bar-with-printables/"
+  },
+  {
+   "at": "2026-12-13T19:29:13Z",
+   "kind": "post",
+   "title": "Game Reality Review: Trekking Through History (2022)",
+   "ref": "https://kidsactivitiesblog.com/311128/game-reality-review-trekking-through-history-2022/"
+  },
+  {
+   "at": "2026-12-13T19:29:13Z",
+   "kind": "post",
+   "title": "Holiday Hair Ideas: Fun Christmas Hair Styles for Kids",
+   "ref": "https://kidsactivitiesblog.com/64041/holiday-hair-ideas/"
+  },
+  {
+   "at": "2026-12-13T19:29:13Z",
+   "kind": "post",
+   "title": "The Best Instant Pot Meatloaf Recipe",
+   "ref": "https://kidsactivitiesblog.com/158247/instant-pot-meatloaf/"
+  },
   {
    "at": "2026-12-12T20:04:06Z",
    "kind": "post",
@@ -403,48 +445,6 @@
    "kind": "photo-candidate",
    "title": "Pillow Islands",
    "ref": "https://commons.wikimedia.org/wiki/File:Ancient_Pillow_lavas_-_geograph.org.uk_-_1156212.jpg"
-  },
-  {
-   "at": "2026-12-01T23:07:59Z",
-   "kind": "photo-candidate",
-   "title": "Show Me Your Move",
-   "ref": "https://commons.wikimedia.org/wiki/File:Billie_Eilish_and_her_brother_during_a_show_in_Inglewood_(Dec_2024).png"
-  },
-  {
-   "at": "2026-12-01T23:08:07Z",
-   "kind": "photo-candidate",
-   "title": "Soft Ball New Year Drop",
-   "ref": "https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_10_September_1850_(b06442d3-ced3-4d4f-b738-99491f4e4307).jpg"
-  },
-  {
-   "at": "2026-12-01T23:08:09Z",
-   "kind": "photo-candidate",
-   "title": "Cushion Train All Aboard",
-   "ref": "https://commons.wikimedia.org/wiki/File:US_Navy_050616-N-8146B-004_A_Landing_Craft_Air_Cushion,_(LCAC)_assigned_to_Assault_Craft_Unit_Five_(ACU-5)_transports_a_Leopard_AS1_Main_Battle_Tank.jpg"
-  },
-  {
-   "at": "2026-12-01T23:08:10Z",
-   "kind": "photo-candidate",
-   "title": "Box Boat Row Along",
-   "ref": "https://commons.wikimedia.org/wiki/File:(Recto)_The_English_fleet_off_the_entrance_to_the_Dardanelles;_(verso)_the_French_and_English_fleets_in_Besika_Bay,_October_1853_RMG_PZ0882-002.tiff"
-  },
-  {
-   "at": "2026-12-01T23:08:12Z",
-   "kind": "photo-candidate",
-   "title": "Wide Plank Bridge Crossing",
-   "ref": "https://commons.wikimedia.org/wiki/File:Abutment_at_northeast_corner_-_Atherton_Bridge,_Spanning_Nashua_River_on_Bolton_Road,_Lancaster,_Worcester_County,_MA_HAER_MASS,14-LANC.V,1-22.tif"
-  },
-  {
-   "at": "2026-12-01T23:08:15Z",
-   "kind": "photo-candidate",
-   "title": "Animal Sound Find Your Pair",
-   "ref": "https://commons.wikimedia.org/wiki/File:Post-Medieval,_Animal_(crotal)_Bell_(FindID_965283).jpg"
-  },
-  {
-   "at": "2026-11-30T16:08:39Z",
-   "kind": "post",
-   "title": "85 Interesting 8th Grade Science Projects & Learning Activities",
-   "ref": "https://www.weareteachers.com/8th-grade-science-projects/?utm_source=rss&utm_medium=rss&utm_campaign=8th-grade-science-projects"
   }
  ]
 }

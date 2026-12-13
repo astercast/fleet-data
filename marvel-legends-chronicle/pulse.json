@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-12T20:04:03Z",
+ "generated_at": "2026-12-13T19:29:08Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-12T20:04:02Z",
+ "last_data_change_at": "2026-12-13T19:29:08Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-12T20:03:58Z",
-   "last_ok_at": "2026-12-12T20:03:58Z",
+   "checked_at": "2026-12-13T19:29:05Z",
+   "last_ok_at": "2026-12-13T19:29:05Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-12T20:04:03Z",
-   "last_ok_at": "2026-12-12T20:04:03Z",
+   "checked_at": "2026-12-13T19:29:08Z",
+   "last_ok_at": "2026-12-13T19:29:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-12T20:04:03Z",
-   "last_ok_at": "2026-12-12T20:04:03Z",
+   "checked_at": "2026-12-13T19:29:08Z",
+   "last_ok_at": "2026-12-13T19:29:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,19 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 56,
-   "checked_at": "2026-12-12T20:04:02Z",
-   "last_ok_at": "2026-12-12T20:04:02Z",
+   "checked_at": "2026-12-13T19:29:08Z",
+   "last_ok_at": "2026-12-13T19:29:08Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-13T19:29:08Z",
+   "kind": "story",
+   "title": "Hasbro unveils new Marvel Legends Series action figures ahead of January pre-orders - Flickering Myth",
+   "ref": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2dmU2Z1SXpIZUl3N21KbjBpR3A5dnZzN2dDN2tTOFJ1VWwyLUdteGxWSnBEWU9SVVBnWVZzaENBT0hPcWozVC01N2I3dEVETENlOXI3dzN4bTJhdFpVQ1JBUXlqWWhmdERnc0N4bmhyekJ6OGczTzZDUEc4VW5URnM4ZTBLN0FWWENsUlhUbUpJR0JTMm0tOHkxUmJlenUzMGhPOU1TZFNCSmxJYjV0ZU1zUG4?oc=5"
+  },
   {
    "at": "2026-12-12T20:04:02Z",
    "kind": "catalog",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Symbiote Spider-Man Joins Hasbro’s Marvel Legends Maximum Series - Bleeding Cool News",
    "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNczBqLWgyVm1veVpCRktvQnNKWWtpRDdxM29tRGQ4Nkd1UFl4aHFzZTlVMkJVWlRkb0gyZ0U1WnFxdUpaTUxEQllsZXpKVzUwSlRPVGczRl9yLThOR0pfU3lJamd3UG9GTExXXzlDZ0tvQ29haDdoWUgzSWNadVo2Q0RaSC0zR3BBX3JYbndHU2U0Qmx5TFg1dXdXcTEwUUhENFE4Yw?oc=5"
-  },
-  {
-   "at": "2026-11-26T14:24:42Z",
-   "kind": "story",
-   "title": "Ghost Rider Marvel Legends Ghost Rider & Motorcycle In Hand Review - Toy Habits",
-   "ref": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR3RWVVJVY0dJTFlxWWJCMTNBOVowWnA1RG0wYTJwLUVfYzN3ZVI0VWhHRU5SX3VScHhEc2RnVU9SSmNPdkpDMzFwTlFVcDhpSnlEMFJDcWZIdnJhMkJkUVdZN0p3UG1SNXN0RmRhY0VkTTNlQTFhQlZZQ1pNak56VnFhWTNNcXlvTmNTQllZWUI?oc=5"
   }
  ]
 }
