@@ -1,7 +1,97 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-13T05:58:17Z",
+ "generated_at": "2026-12-13T21:23:16Z",
  "items": [
+  {
+   "id": "check-Seedance 3.0-2026-12-13",
+   "at": "2026-12-13T21:19:31+00:00",
+   "model": "Seedance 3.0",
+   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-wspbase/wan2.1-t2v-1.3b-wsp-visual",
+   "at": "2026-12-13T20:47:58Z",
+   "model": "wspbase/wan2.1-t2v-1.3b-wsp-visual",
+   "title": "New text-to-video model listed on Hugging Face: wspbase/wan2.1-t2v-1.3b-wsp-visual",
+   "url": "https://huggingface.co/wspbase/wan2.1-t2v-1.3b-wsp-visual",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Cesarkhan/text-to-video-ms-1.7b",
+   "at": "2026-12-13T19:26:12Z",
+   "model": "Cesarkhan/text-to-video-ms-1.7b",
+   "title": "New text-to-video model listed on Hugging Face: Cesarkhan/text-to-video-ms-1.7b",
+   "url": "https://huggingface.co/Cesarkhan/text-to-video-ms-1.7b",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-goodmai/Wan2.2-TI2V-5B-MACaQ-Diff4Diff-W4A4",
+   "at": "2026-12-13T15:28:11Z",
+   "model": "goodmai/Wan2.2-TI2V-5B-MACaQ-Diff4Diff-W4A4",
+   "title": "New text-to-video model listed on Hugging Face: goodmai/Wan2.2-TI2V-5B-MACaQ-Diff4Diff-W4A4",
+   "url": "https://huggingface.co/goodmai/Wan2.2-TI2V-5B-MACaQ-Diff4Diff-W4A4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Jugan1996/LTX-2-19B-WarpBit-T2.5",
+   "at": "2026-12-13T15:25:43Z",
+   "model": "Jugan1996/LTX-2-19B-WarpBit-T2.5",
+   "title": "New text-to-video model listed on Hugging Face: Jugan1996/LTX-2-19B-WarpBit-T2.5",
+   "url": "https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Jugan1996/LTX-2-19B-WarpBit-H4",
+   "at": "2026-12-13T15:25:30Z",
+   "model": "Jugan1996/LTX-2-19B-WarpBit-H4",
+   "title": "New text-to-video model listed on Hugging Face: Jugan1996/LTX-2-19B-WarpBit-H4",
+   "url": "https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-H4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Jugan1996/HunyuanVideo-13B-WarpBit-T2.5",
+   "at": "2026-12-13T15:24:58Z",
+   "model": "Jugan1996/HunyuanVideo-13B-WarpBit-T2.5",
+   "title": "New text-to-video model listed on Hugging Face: Jugan1996/HunyuanVideo-13B-WarpBit-T2.5",
+   "url": "https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-T2.5",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Jugan1996/HunyuanVideo-13B-WarpBit-H4",
+   "at": "2026-12-13T15:24:52Z",
+   "model": "Jugan1996/HunyuanVideo-13B-WarpBit-H4",
+   "title": "New text-to-video model listed on Hugging Face: Jugan1996/HunyuanVideo-13B-WarpBit-H4",
+   "url": "https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-H4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-argomxx/LTX-2.5-uncensored-v1.1-FP8",
+   "at": "2026-12-13T15:02:49Z",
+   "model": "argomxx/LTX-2.5-uncensored-v1.1-FP8",
+   "title": "New text-to-video model listed on Hugging Face: argomxx/LTX-2.5-uncensored-v1.1-FP8",
+   "url": "https://huggingface.co/argomxx/LTX-2.5-uncensored-v1.1-FP8",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-13",
    "at": "2026-12-13T05:58:12+00:00",
@@ -1409,96 +1499,6 @@
    "title": "New arXiv paper: Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance",
    "url": "http://arxiv.org/abs/2612.16660v1",
    "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.16492v1",
-   "at": "2026-12-10T10:19:01Z",
-   "model": "",
-   "title": "New arXiv paper: HetNanoSAM2: Foundation Model-Based Nanoparticle Segmentation and Tracking for Nanomanufacturing",
-   "url": "http://arxiv.org/abs/2612.16492v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.16424v1",
-   "at": "2026-12-10T09:32:09Z",
-   "model": "",
-   "title": "New arXiv paper: Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
-   "url": "http://arxiv.org/abs/2612.16424v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-12-10",
-   "at": "2026-12-10T09:27:36+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-12-10",
-   "at": "2026-12-10T09:27:34+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Lyria 3 Pro-2026-12-10",
-   "at": "2026-12-10T09:27:32+00:00",
-   "model": "Lyria 3 Pro",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Suno v5.5-2026-12-10",
-   "at": "2026-12-10T09:27:30+00:00",
-   "model": "Suno v5.5",
-   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Suno",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-ElevenLabs Eleven v3-2026-12-10",
-   "at": "2026-12-10T09:27:29+00:00",
-   "model": "ElevenLabs Eleven v3",
-   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aitoolblaze.com/blog/elevenlabs-review-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Adobe Firefly-2026-12-10",
-   "at": "2026-12-10T09:27:27+00:00",
-   "model": "Adobe Firefly",
-   "title": "Adobe Firefly: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Aleph 2.0-2026-12-10",
-   "at": "2026-12-10T09:27:25+00:00",
-   "model": "Runway Aleph 2.0",
-   "title": "Runway Aleph 2.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.therundown.ai/tools/aleph",
-   "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }

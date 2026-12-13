@@ -1,6 +1,6 @@
 {
  "format": "price-watch-reported/1",
- "generated_at": "2026-12-13T06:01:06Z",
+ "generated_at": "2026-12-13T21:25:25Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
@@ -68,6 +68,22 @@
    "model": "dmc-12",
    "makeName": "DeLorean",
    "modelName": "DMC-12",
+   "classification": "certified",
+   "vpicMakeKnown": true
+  },
+  {
+   "title": "1958 Chevrolet Bel Air Impala Convertible 348",
+   "url": "https://bringatrailer.com/listing/1958-chevrolet-bel-air-impala-7/",
+   "price": 130069,
+   "currency": "USD",
+   "ended": "2026-12-12",
+   "noreserve": false,
+   "house": "Bring a Trailer",
+   "status": "sold",
+   "make": "chevrolet",
+   "model": "bel-air",
+   "makeName": "Chevrolet",
+   "modelName": "Bel Air",
    "classification": "certified",
    "vpicMakeKnown": true
   },

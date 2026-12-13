@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-13T06:01:06Z",
+ "generated_at": "2026-12-13T21:25:25Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-13T06:01:06Z",
+ "last_data_change_at": "2026-12-13T21:25:25Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-13T06:01:03Z",
-   "last_ok_at": "2026-12-13T06:01:03Z",
+   "checked_at": "2026-12-13T21:25:25Z",
+   "last_ok_at": "2026-12-13T21:25:25Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,19 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12477,
-   "checked_at": "2026-12-13T06:01:06Z",
-   "last_ok_at": "2026-12-13T06:01:06Z",
+   "checked_at": "2026-12-13T21:25:25Z",
+   "last_ok_at": "2026-12-13T21:25:25Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-13T21:25:25Z",
+   "kind": "sale",
+   "title": "1958 Chevrolet Bel Air Impala Convertible 348",
+   "ref": "https://bringatrailer.com/listing/1958-chevrolet-bel-air-impala-7/"
+  },
   {
    "at": "2026-12-13T06:01:06Z",
    "kind": "sale",
@@ -384,12 +390,6 @@
    "kind": "sale",
    "title": "Original-Owner, 6k-Mile 2015 Audi R8 Spyder",
    "ref": "https://bringatrailer.com/listing/2015-audi-r8-spyder-22/"
-  },
-  {
-   "at": "2026-12-08T04:20:58Z",
-   "kind": "sale",
-   "title": "Original-Owner 2014 Chevrolet Corvette Stingray Premiere Edition Coupe 3LT 7-Speed",
-   "ref": "https://bringatrailer.com/listing/2014-chevrolet-corvette-stingray-coupe-99/"
   }
  ]
 }
