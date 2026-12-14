@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-13T21:25:25Z",
+ "generated_at": "2026-12-14T13:57:12Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-13T21:25:25Z",
+ "last_data_change_at": "2026-12-14T13:57:12Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-13T21:25:25Z",
-   "last_ok_at": "2026-12-13T21:25:25Z",
+   "checked_at": "2026-12-14T13:57:11Z",
+   "last_ok_at": "2026-12-14T13:57:11Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,67 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12477,
-   "checked_at": "2026-12-13T21:25:25Z",
-   "last_ok_at": "2026-12-13T21:25:25Z",
+   "checked_at": "2026-12-14T13:57:12Z",
+   "last_ok_at": "2026-12-14T13:57:12Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "27-Years-Owned 1998 Porsche 911 Carrera S Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1998-porsche-911-carrera-s-coupe-111/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "19k-Mile 1981 DeLorean DMC-12 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1981-delorean-dmc-12-208/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "440-Powered 1972 Dodge Challenger Rallye 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1972-dodge-challenger-rallye-4/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "Fuel-Injected 1973 Ford Bronco 302",
+   "ref": "https://bringatrailer.com/listing/1973-ford-bronco-351/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "40k-Mile 2001 Porsche 911 Carrera Cabriolet 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2001-porsche-911-carrera-cabriolet-154/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "46k-Mile 2002 Porsche 911 Carrera 4 Cabriolet 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-4-cabriolet-78/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "2005 GMC Yukon SLT 4×4",
+   "ref": "https://bringatrailer.com/listing/2005-gmc-yukon-22/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "887-Mile 2012 Ford Mustang Boss 302",
+   "ref": "https://bringatrailer.com/listing/2012-ford-mustang-boss-302-137/"
+  },
+  {
+   "at": "2026-12-14T13:57:12Z",
+   "kind": "sale",
+   "title": "2006 Jeep Wrangler Sport Golden Eagle 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2006-jeep-wrangler-429/"
+  },
   {
    "at": "2026-12-13T21:25:25Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "19k-Mile 2006 Jeep Grand Cherokee Laredo 4×4",
    "ref": "https://bringatrailer.com/listing/2006-jeep-grand-cherokee-19/"
-  },
-  {
-   "at": "2026-12-09T03:46:01Z",
-   "kind": "sale",
-   "title": "2007 Audi A4 2.0T Avant Quattro",
-   "ref": "https://bringatrailer.com/listing/2007-audi-a4-32/"
-  },
-  {
-   "at": "2026-12-09T03:46:01Z",
-   "kind": "sale",
-   "title": "Coyote-Powered 1964.5 Ford Mustang Convertible",
-   "ref": "https://bringatrailer.com/listing/1965-ford-mustang-969/"
-  },
-  {
-   "at": "2026-12-09T03:46:01Z",
-   "kind": "sale",
-   "title": "2015 Lamborghini Aventador LP700-4 Roadster",
-   "ref": "https://bringatrailer.com/listing/2015-lamborghini-aventador-lp700-4-roadster-5/"
-  },
-  {
-   "at": "2026-12-09T03:46:01Z",
-   "kind": "sale",
-   "title": "1967 Chevrolet Camaro RS 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1967-chevrolet-camaro-555/"
-  },
-  {
-   "at": "2026-12-08T04:20:58Z",
-   "kind": "sale",
-   "title": "2001 Chevrolet Corvette Convertible",
-   "ref": "https://bringatrailer.com/listing/2001-chevrolet-corvette-convertible-51/"
-  },
-  {
-   "at": "2026-12-08T04:20:58Z",
-   "kind": "sale",
-   "title": "1923 Ford Model T Runabout",
-   "ref": "https://bringatrailer.com/listing/1923-ford-model-t-76/"
-  },
-  {
-   "at": "2026-12-08T04:20:58Z",
-   "kind": "sale",
-   "title": "29k-Mile 2005 Bentley Continental GT",
-   "ref": "https://bringatrailer.com/listing/2005-bentley-continental-gt-122/"
-  },
-  {
-   "at": "2026-12-08T04:20:58Z",
-   "kind": "sale",
-   "title": "20-Years-Owned 1989 Jeep Wrangler Sahara 4.2",
-   "ref": "https://bringatrailer.com/listing/1989-jeep-wrangler-91/"
-  },
-  {
-   "at": "2026-12-08T04:20:58Z",
-   "kind": "sale",
-   "title": "Original-Owner, 6k-Mile 2015 Audi R8 Spyder",
-   "ref": "https://bringatrailer.com/listing/2015-audi-r8-spyder-22/"
   }
  ]
 }

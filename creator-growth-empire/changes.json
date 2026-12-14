@@ -1,6 +1,44 @@
 {
  "changes": [
   {
+   "id": "yt-a-lawsuit-alleges-creators-get-less-than-half-of-b55e8d",
+   "platform": "youtube",
+   "title": "A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts",
+   "summary": "Legal firm Morgan & Morgan is one of YouTube‘s most prolific creator sponsors. It’s doled out thousands of dollars to hundreds of channels. And now, it’s representing the plaintiff in a proposed class-action lawsuit that accuses YouTube of misleading consumers about how much fan purchases like Super Chats and Super Thanks actually benefit creators. Liam […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-14T13:54:36Z",
+   "announced_at": "2026-12-14T04:05:16Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/13/youtube-lawsuit-super-chat-apple-fees/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/13/youtube-lawsuit-super-chat-apple-fees/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "tt-algorithmic-feeds-fuel-regret-among-us-social-me-19970f",
+   "platform": "tiktok",
+   "title": "Algorithmic feeds fuel regret among US social media users",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/DnL8exK61F-smI3xc2BfprKu8nMMUrP3rq27DoPizH4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzEyMTMzNTI4LmpwZw==.webp\"/></div></figure><p>Scrolling on Instagram, TikTok and Facebook ranked as one of the most regretted activities, according to a new report from Verasight.</p>",
+   "detected_at": "2026-12-14T13:54:36Z",
+   "announced_at": "2026-12-13T23:20:03Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "tt-it-was-another-banner-black-friday-on-tiktok-sho-17e57a",
    "platform": "tiktok",
    "title": "It was another banner Black Friday on TikTok Shop. So why do some sellers lose money?",
@@ -2646,8 +2684,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-11T23:19:03Z",
+ "generated_at": "2026-12-14T13:54:36Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "version": "1.7.0"
 }
