@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-13T19:30:09Z",
+ "generated_at": "2026-12-14T21:34:09Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-13T19:29:12Z",
+ "last_data_change_at": "2026-12-14T21:33:15Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-13T19:30:09Z",
-   "last_ok_at": "2026-12-13T19:30:09Z",
+   "checked_at": "2026-12-14T21:34:09Z",
+   "last_ok_at": "2026-12-14T21:34:09Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-13T19:29:13Z",
-   "last_ok_at": "2026-12-13T19:29:13Z",
+   "checked_at": "2026-12-14T21:33:16Z",
+   "last_ok_at": "2026-12-14T21:33:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-13T19:29:12Z",
-   "last_ok_at": "2026-12-13T19:29:12Z",
+   "checked_at": "2026-12-14T21:33:15Z",
+   "last_ok_at": "2026-12-14T21:33:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-13T19:29:13Z",
-   "last_ok_at": "2026-12-13T19:29:13Z",
+   "checked_at": "2026-12-14T21:33:15Z",
+   "last_ok_at": "2026-12-14T21:33:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-13T19:29:13Z",
-   "last_ok_at": "2026-12-13T19:29:13Z",
+   "checked_at": "2026-12-14T21:33:15Z",
+   "last_ok_at": "2026-12-14T21:33:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-13T19:29:12Z",
-   "last_ok_at": "2026-12-13T19:29:12Z",
+   "checked_at": "2026-12-14T21:33:15Z",
+   "last_ok_at": "2026-12-14T21:33:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,37 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-13T19:29:10Z",
-   "last_ok_at": "2026-12-13T19:29:10Z",
+   "checked_at": "2026-12-14T21:33:14Z",
+   "last_ok_at": "2026-12-14T21:33:14Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-14T21:33:15Z",
+   "kind": "post",
+   "title": "9 Christmas Picture Books to Snuggle Up & Read Together",
+   "ref": "https://handsonaswegrow.com/9-christmas-picture-books-to-snuggle-up-read-together/"
+  },
+  {
+   "at": "2026-12-14T21:33:15Z",
+   "kind": "post",
+   "title": "Easy Strawberries & Cream Smoothie Recipe",
+   "ref": "https://kidsactivitiesblog.com/51887/strawberries-cream-smoothie-recipe/"
+  },
+  {
+   "at": "2026-12-14T21:33:15Z",
+   "kind": "post",
+   "title": "Build a Snowman Game",
+   "ref": "https://kidsactivitiesblog.com/311177/build-a-snowman-game/"
+  },
+  {
+   "at": "2026-12-14T21:33:15Z",
+   "kind": "post",
+   "title": "Game Reality Review: Earth (2023)",
+   "ref": "https://kidsactivitiesblog.com/311135/game-reality-review-earth-2023/"
+  },
   {
    "at": "2026-12-13T19:29:12Z",
    "kind": "post",
@@ -421,30 +445,6 @@
    "kind": "photo-candidate",
    "title": "Sponge Squeeze Station",
    "ref": "https://commons.wikimedia.org/wiki/File:PSM_V59_D437_The_aquarium.png"
-  },
-  {
-   "at": "2026-12-01T23:07:52Z",
-   "kind": "photo-candidate",
-   "title": "Kindness Post Office",
-   "ref": "https://commons.wikimedia.org/wiki/File:Tom_Kindness_94th_Congress_1975.jpg"
-  },
-  {
-   "at": "2026-12-01T23:07:53Z",
-   "kind": "photo-candidate",
-   "title": "Fold-and-Open Symmetry Hearts",
-   "ref": "https://commons.wikimedia.org/wiki/File:Carndonagh_Church_of_the_Sacred_Heart_Ceiling_2014_09_11.jpg"
-  },
-  {
-   "at": "2026-12-01T23:07:56Z",
-   "kind": "photo-candidate",
-   "title": "Pass-It-Down Delivery Line",
-   "ref": "https://commons.wikimedia.org/wiki/File:60043_Castleton_East_Junction.jpg"
-  },
-  {
-   "at": "2026-12-01T23:07:58Z",
-   "kind": "photo-candidate",
-   "title": "Pillow Islands",
-   "ref": "https://commons.wikimedia.org/wiki/File:Ancient_Pillow_lavas_-_geograph.org.uk_-_1156212.jpg"
   }
  ]
 }

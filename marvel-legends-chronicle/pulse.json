@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-13T19:29:08Z",
+ "generated_at": "2026-12-14T21:33:12Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-13T19:29:08Z",
+ "last_data_change_at": "2026-12-14T21:33:12Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 52,
-   "checked_at": "2026-12-13T19:29:05Z",
-   "last_ok_at": "2026-12-13T19:29:05Z",
+   "checked_at": "2026-12-14T21:33:09Z",
+   "last_ok_at": "2026-12-14T21:33:09Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-13T19:29:08Z",
-   "last_ok_at": "2026-12-13T19:29:08Z",
+   "checked_at": "2026-12-14T21:33:12Z",
+   "last_ok_at": "2026-12-14T21:33:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-13T19:29:08Z",
-   "last_ok_at": "2026-12-13T19:29:08Z",
+   "checked_at": "2026-12-14T21:33:12Z",
+   "last_ok_at": "2026-12-14T21:33:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,25 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 56,
-   "checked_at": "2026-12-13T19:29:08Z",
-   "last_ok_at": "2026-12-13T19:29:08Z",
+   "checked_at": "2026-12-14T21:33:12Z",
+   "last_ok_at": "2026-12-14T21:33:12Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-14T21:33:12Z",
+   "kind": "story",
+   "title": "Marvel Legends X-Men ’97 Vindicator review (2026) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0QXNScGRneDZnamtVOWJ2YTd0TVpkdFVOaHM5MzZjUHkyVVNubVl6NU9yRUd5LVZtcnpGMGcwd0liY2ZUS1diTTVFbTMxNGt2c2N2X2hmN3o0TmdXaS1QX3NZeTVZM0QyVWUtUTNBaDFCT2R0cDZMTndIRnVzRmc?oc=5"
+  },
+  {
+   "at": "2026-12-14T21:33:12Z",
+   "kind": "story",
+   "title": "Wolverine’s Most Ferocious Rival Officially Returns to Marvel Legends in 2027 - IMDb",
+   "ref": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoYnpaOUV1M2lvR2hiNmFzQkRST3E4Z3RLa0tzZV9IVGwzOGwxVW1QS3RXd3NTd2w0ZEQwd0NhWlY5Mm9veGZnaWQwOEFvV0ZObkJGQVVIekNEQTBPTW9oV00xLS12MTg?oc=5"
+  },
   {
    "at": "2026-12-13T19:29:08Z",
    "kind": "story",
@@ -400,18 +412,6 @@
    "kind": "story",
    "title": "Top 10 Action Figures of 2026 - Nerdist",
    "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWElkb0JBaDZBa25SZTRqNy0xSHVKeFBUekhXZ0xhT2ZpVHBXQ21rbFk4THJhRkJ2UXRrVXZOM1VTcGk3cEx3RzZ1TFZtbmdPRHVSZFNOMmlRYlQyb2sxeE5iQ1IxMXl6U05naGFYc2Z6SEcwckZvb1NSSlV3WkFVQjROdEY0ZFZKVEdYZnRiQzNqMmdQb0ZkaW9fZXJYblZjQlp4R0ZjRWRaRjdoX2twTWt3?oc=5"
-  },
-  {
-   "at": "2026-11-26T14:24:42Z",
-   "kind": "story",
-   "title": "Marvel Legends DEATH GAMBIT X-Men '97 Season 2 MCU Animation Figure Review - YouTube",
-   "ref": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NaTF2Wk43NDhqLUh3RlJ2cGQ5cE1zUlRkWHdGWXdaUDJCQlp1TVctS0hwUV8zRUU0bnVDZzlCcTQzQQ?oc=5"
-  },
-  {
-   "at": "2026-11-26T14:24:42Z",
-   "kind": "story",
-   "title": "Symbiote Spider-Man Joins Hasbro’s Marvel Legends Maximum Series - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNczBqLWgyVm1veVpCRktvQnNKWWtpRDdxM29tRGQ4Nkd1UFl4aHFzZTlVMkJVWlRkb0gyZ0U1WnFxdUpaTUxEQllsZXpKVzUwSlRPVGczRl9yLThOR0pfU3lJamd3UG9GTExXXzlDZ0tvQ29haDdoWUgzSWNadVo2Q0RaSC0zR3BBX3JYbndHU2U0Qmx5TFg1dXdXcTEwUUhENFE4Yw?oc=5"
   }
  ]
 }
