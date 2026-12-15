@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-14T13:57:12Z",
+ "generated_at": "2026-12-15T12:05:36Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-14T13:57:12Z",
+ "last_data_change_at": "2026-12-15T12:05:36Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-14T13:57:11Z",
-   "last_ok_at": "2026-12-14T13:57:11Z",
+   "checked_at": "2026-12-15T12:05:35Z",
+   "last_ok_at": "2026-12-15T12:05:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,68 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12477,
-   "checked_at": "2026-12-14T13:57:12Z",
-   "last_ok_at": "2026-12-14T13:57:12Z",
+   "items": 12479,
+   "checked_at": "2026-12-15T12:05:36Z",
+   "last_ok_at": "2026-12-15T12:05:36Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "Single-Family-Owned 1995 Porsche 911 Carrera Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1995-porsche-911-carrera-coupe-162/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "2023 Chevrolet Corvette Stingray Convertible 3LT Z51",
+   "ref": "https://bringatrailer.com/listing/2023-chevrolet-corvette-stingray-convertible-134/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "18k-Mile, Carbon Steel Gray Metallic 2018 Porsche 911 GT3",
+   "ref": "https://bringatrailer.com/listing/2018-porsche-911-gt3-212/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "2001 Honda Accord LX V6 Sedan",
+   "ref": "https://bringatrailer.com/listing/2001-honda-accord-11/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "2014 Cadillac Escalade Premium AWD",
+   "ref": "https://bringatrailer.com/listing/2014-cadillac-escalade-9/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "1961 Austin-Healey Bugeye Sprite Project",
+   "ref": "https://bringatrailer.com/listing/1961-austin-healey-bugeye-sprite-14/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "2026 Tesla Cybertruck Premium AWD",
+   "ref": "https://bringatrailer.com/listing/2026-tesla-cybertruck-awd-2/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "2012 Porsche Cayenne Turbo",
+   "ref": "https://bringatrailer.com/listing/2012-porsche-cayenne-turbo-41/"
+  },
+  {
+   "at": "2026-12-15T12:05:36Z",
+   "kind": "sale",
+   "title": "1968 MG MGB Roadster",
+   "ref": "https://bringatrailer.com/listing/1968-mg-mgb-roadster-17/"
+  },
   {
    "at": "2026-12-14T13:57:12Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "2013 Porsche Cayenne Diesel",
    "ref": "https://bringatrailer.com/listing/2013-porsche-cayenne-diesel-167/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "Supercharged 2015 Chevrolet Camaro Coupe 1SS 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2015-chevrolet-camaro-coupe-23/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "1997 Toyota Tacoma LX XtraCab V6 4×4",
-   "ref": "https://bringatrailer.com/listing/1997-toyota-tacoma-55/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "1969 Ford Mustang Mach 1 428 Cobra Jet Ram-Air 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1969-ford-mustang-mach-1-206/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "2002 Dodge Viper GTS",
-   "ref": "https://bringatrailer.com/listing/2002-dodge-viper-gts-60/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "33k-Mile 2013 Land Rover Range Rover Sport Supercharged",
-   "ref": "https://bringatrailer.com/listing/2013-land-rover-range-rover-sport-supercharged-2-2/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "2006 BMW M3 Convertible",
-   "ref": "https://bringatrailer.com/listing/2006-bmw-m3-convertible-151/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "1968 Ford Mustang Coupe California Special J-Code 302",
-   "ref": "https://bringatrailer.com/listing/1968-ford-mustang-417/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "2004 Porsche Cayenne Turbo",
-   "ref": "https://bringatrailer.com/listing/2004-porsche-cayenne-turbo-67/"
-  },
-  {
-   "at": "2026-12-09T03:46:01Z",
-   "kind": "sale",
-   "title": "19k-Mile 2006 Jeep Grand Cherokee Laredo 4×4",
-   "ref": "https://bringatrailer.com/listing/2006-jeep-grand-cherokee-19/"
   }
  ]
 }

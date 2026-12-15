@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-14T21:34:13Z",
+ "generated_at": "2026-12-15T12:06:17Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -10,7 +10,7 @@
     [
      "freshness",
      "ok",
-     "7.7 h old, limit 14 h"
+     "0.1 h old, limit 14 h"
     ],
     [
      "sources",
@@ -19,18 +19,18 @@
     ],
     [
      "site",
-     "ok",
-     "56 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 7.7,
-   "changed_age_h": 7.7,
+   "data_age_h": 0.1,
+   "changed_age_h": 0.1,
    "sources": [
     {
      "id": "arxiv",
      "ok": true,
      "fails": 0,
-     "items": 495
+     "items": 515
     },
     {
      "id": "github",
@@ -57,7 +57,7 @@
      "items": 44
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "marvel-legends-chronicle",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "14.5 h old, limit 50 h"
     ],
     [
      "sources",
@@ -76,12 +76,12 @@
     ],
     [
      "site",
-     "ok",
-     "151 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 14.5,
+   "changed_age_h": 14.5,
    "sources": [
     {
      "id": "cmdstore",
@@ -108,7 +108,7 @@
      "items": 56
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "aster-da-master",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "14.5 h old, limit 50 h"
     ],
     [
      "sources",
@@ -132,11 +132,11 @@
     ],
     [
      "site",
-     "ok",
-     "179 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 0.0,
+   "data_age_h": 14.5,
    "changed_age_h": null,
    "sources": [
     {
@@ -158,7 +158,7 @@
      "items": 20
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "creator-growth-empire",
@@ -168,7 +168,7 @@
     [
      "freshness",
      "ok",
-     "7.7 h old, limit 14 h"
+     "0.1 h old, limit 14 h"
     ],
     [
      "sources",
@@ -177,12 +177,12 @@
     ],
     [
      "site",
-     "ok",
-     "158 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 7.7,
-   "changed_age_h": 7.7,
+   "data_age_h": 0.1,
+   "changed_age_h": 0.1,
    "sources": [
     {
      "id": "meta-newsroom",
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 136,
+     "fails": 137,
      "items": 0
     },
     {
@@ -227,7 +227,7 @@
      "items": 1
     }
    ],
-   "state": "warn"
+   "state": "fail"
   },
   {
    "site": "trend-machine",
@@ -237,7 +237,7 @@
     [
      "freshness",
      "ok",
-     "7.6 h old, limit 8 h"
+     "0.0 h old, limit 8 h"
     ],
     [
      "sources",
@@ -246,17 +246,17 @@
     ],
     [
      "site",
-     "ok",
-     "391 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 7.6,
+   "data_age_h": 0.0,
    "changed_age_h": null,
    "sources": [
     {
      "id": "board",
      "ok": false,
-     "fails": 136,
+     "fails": 137,
      "items": 0
     },
     {
@@ -269,7 +269,7 @@
      "id": "lane-charts",
      "ok": true,
      "fails": 0,
-     "items": 20
+     "items": 10
     },
     {
      "id": "lane-gtrends",
@@ -299,7 +299,7 @@
      "id": "lane-netflix",
      "ok": true,
      "fails": 0,
-     "items": 20
+     "items": 0
     },
     {
      "id": "lane-news",
@@ -311,7 +311,7 @@
      "id": "lane-news_search",
      "ok": true,
      "fails": 0,
-     "items": 100
+     "items": 80
     },
     {
      "id": "lane-reddit",
@@ -335,12 +335,12 @@
      "id": "lane-streamers",
      "ok": true,
      "fails": 0,
-     "items": 32
+     "items": 24
     },
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 136,
+     "fails": 137,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 136,
+     "fails": 137,
      "items": 0
     },
     {
@@ -362,7 +362,7 @@
      "items": 80
     }
    ],
-   "state": "warn"
+   "state": "fail"
   },
   {
    "site": "activity-vault",
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "14.5 h old, limit 50 h"
     ],
     [
      "sources",
@@ -381,12 +381,12 @@
     ],
     [
      "site",
-     "ok",
-     "253 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "data_age_h": 14.5,
+   "changed_age_h": 14.5,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -431,7 +431,7 @@
      "items": 16
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "button-mash",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "0.0 h old, limit 50 h"
+     "14.5 h old, limit 50 h"
     ],
     [
      "sources",
@@ -450,11 +450,11 @@
     ],
     [
      "site",
-     "ok",
-     "265 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 0.0,
+   "data_age_h": 14.5,
    "changed_age_h": null,
    "sources": [
     {
@@ -476,7 +476,7 @@
      "items": 1
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "car-atlas",
@@ -486,7 +486,7 @@
     [
      "freshness",
      "ok",
-     "7.6 h old, limit 14 h"
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -495,12 +495,12 @@
     ],
     [
      "site",
-     "ok",
-     "319 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 7.6,
-   "changed_age_h": 7.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "bat",
@@ -512,10 +512,10 @@
      "id": "nhtsa-vpic",
      "ok": true,
      "fails": 0,
-     "items": 12477
+     "items": 12479
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "the-9th-website",
@@ -524,11 +524,11 @@
    "checks": [
     [
      "site",
-     "ok",
-     "253 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "fantasy-rivals",
@@ -538,7 +538,7 @@
     [
      "freshness",
      "ok",
-     "7.6 h old, limit 14 h"
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -547,17 +547,17 @@
     ],
     [
      "site",
-     "ok",
-     "191 ms"
+     "fail",
+     "http 503"
     ],
     [
      "health",
-     "ok",
-     "ok"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 7.6,
-   "changed_age_h": 7.6,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "liquipedia",
@@ -566,7 +566,7 @@
      "items": 6
     }
    ],
-   "state": "ok"
+   "state": "fail"
   },
   {
    "site": "sonny-angel-archive",
@@ -576,7 +576,7 @@
     [
      "freshness",
      "ok",
-     "7.6 h old, limit 14 h"
+     "0.0 h old, limit 14 h"
     ],
     [
      "sources",
@@ -590,21 +590,21 @@
     ],
     [
      "site",
-     "ok",
-     "144 ms"
+     "fail",
+     "http 503"
     ]
    ],
-   "data_age_h": 7.6,
-   "changed_age_h": 70.2,
+   "data_age_h": 0.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "store",
      "ok": true,
      "fails": 0,
-     "items": 18
+     "items": 17
     }
    ],
-   "state": "ok"
+   "state": "fail"
   }
  ]
 }

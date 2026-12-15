@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-14T13:54:38Z",
+ "generated_at": "2026-12-15T12:01:56Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-14T13:54:37Z",
+ "last_data_change_at": "2026-12-15T12:01:54Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-14T13:54:37Z",
-   "last_ok_at": "2026-12-14T13:54:37Z",
+   "checked_at": "2026-12-15T12:01:53Z",
+   "last_ok_at": "2026-12-15T12:01:53Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-14T13:54:37Z",
-   "last_ok_at": "2026-12-14T13:54:37Z",
+   "checked_at": "2026-12-15T12:01:54Z",
+   "last_ok_at": "2026-12-15T12:01:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-14T13:54:38Z",
-   "last_ok_at": "2026-12-14T13:54:38Z",
+   "checked_at": "2026-12-15T12:01:55Z",
+   "last_ok_at": "2026-12-15T12:01:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-14T13:54:37Z",
-   "last_ok_at": "2026-12-14T13:54:37Z",
+   "checked_at": "2026-12-15T12:01:54Z",
+   "last_ok_at": "2026-12-15T12:01:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-14T13:54:37Z",
-   "last_ok_at": "2026-12-14T13:54:37Z",
+   "checked_at": "2026-12-15T12:01:54Z",
+   "last_ok_at": "2026-12-15T12:01:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-14T13:54:37Z",
+   "checked_at": "2026-12-15T12:01:53Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 136
+   "fails_in_a_row": 137
   },
   {
    "id": "ypp-help",
@@ -79,13 +79,49 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-14T13:54:38Z",
-   "last_ok_at": "2026-12-14T13:54:38Z",
+   "checked_at": "2026-12-15T12:01:56Z",
+   "last_ok_at": "2026-12-15T12:01:56Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-15T12:01:54Z",
+   "kind": "change",
+   "title": "Meta allegedly planned to cut up millions of books for AI training",
+   "ref": "https://www.tubefilter.com/2026/12/14/meta-project-vellum-books-for-ai-training/"
+  },
+  {
+   "at": "2026-12-15T12:01:54Z",
+   "kind": "change",
+   "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/13/2026",
+   "ref": "https://www.tubefilter.com/2026/12/14/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-13-2026/"
+  },
+  {
+   "at": "2026-12-15T12:01:54Z",
+   "kind": "change",
+   "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/13/2026",
+   "ref": "https://www.tubefilter.com/2026/12/14/top-50-most-viewed-youtube-channels-worldwide-week-of-12-13-2026/"
+  },
+  {
+   "at": "2026-12-15T12:01:54Z",
+   "kind": "change",
+   "title": "TikTok expands its partnership with Disney",
+   "ref": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
+  },
+  {
+   "at": "2026-12-15T12:01:55Z",
+   "kind": "source-changed",
+   "title": "TikTok Newsroom page changed",
+   "ref": "https://newsroom.tiktok.com/en-us/"
+  },
+  {
+   "at": "2026-12-15T12:01:56Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
   {
    "at": "2026-12-14T13:54:37Z",
    "kind": "change",
@@ -97,12 +133,6 @@
    "kind": "change",
    "title": "Algorithmic feeds fuel regret among US social media users",
    "ref": "https://www.socialmediatoday.com/news/algorithmic-feeds-fuel-regret-among-us-social-media-users/877173/"
-  },
-  {
-   "at": "2026-12-14T13:54:38Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-11T23:19:04Z",
@@ -133,12 +163,6 @@
    "kind": "change",
    "title": "Top 5 Branded Videos of the Week: Google galore",
    "ref": "https://www.tubefilter.com/2026/12/09/mrbeast/"
-  },
-  {
-   "at": "2026-12-11T05:48:38Z",
-   "kind": "source-changed",
-   "title": "TikTok Newsroom page changed",
-   "ref": "https://newsroom.tiktok.com/en-us/"
   },
   {
    "at": "2026-12-10T09:27:42Z",
@@ -409,36 +433,6 @@
    "kind": "change",
    "title": "Top 5 Branded Videos of the Week: Golf is happening",
    "ref": "https://www.tubefilter.com/2026/11/12/top-5-branded-videos-zack-d-films-barstool-sports-bob-internet-invitational/"
-  },
-  {
-   "at": "2026-11-13T01:49:17Z",
-   "kind": "change",
-   "title": "Which social platforms do Americans use to communicate? Depends who you ask.",
-   "ref": "https://www.tubefilter.com/2026/11/12/pew-research-center-us-social-media-usage-2026/"
-  },
-  {
-   "at": "2026-11-13T01:49:17Z",
-   "kind": "change",
-   "title": "Mark Vins’ ‘Reef to Ridge’ premiered at TIFF. Now pocket.watch is on board as its distributor.",
-   "ref": "https://www.tubefilter.com/2026/11/12/reef-to-ridge-mark-vins-brave-wilderness-pocket-watch/"
-  },
-  {
-   "at": "2026-11-12T10:57:24Z",
-   "kind": "change",
-   "title": "Meta publishes explainer on Your Algorithm controls",
-   "ref": "https://www.socialmediatoday.com/news/meta-publishes-explainer-on-your-algorithm-controls/874460/"
-  },
-  {
-   "at": "2026-11-11T10:46:37Z",
-   "kind": "change",
-   "title": "X adds video clipping",
-   "ref": "https://www.socialmediatoday.com/news/x-adds-video-clipping/874341/"
-  },
-  {
-   "at": "2026-11-11T10:46:37Z",
-   "kind": "change",
-   "title": "TikTok tests shopping subscriptions",
-   "ref": "https://www.socialmediatoday.com/news/tiktok-tests-shopping-subscriptions/874337/"
   }
  ]
 }

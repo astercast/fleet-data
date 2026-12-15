@@ -1,6 +1,82 @@
 {
  "changes": [
   {
+   "id": "fb-meta-allegedly-planned-to-cut-up-millions-of-boo-e39678",
+   "platform": "facebook",
+   "title": "Meta allegedly planned to cut up millions of books for AI training",
+   "summary": "If dog-earing a page in a book makes you cringe, read on at your own risk. Over the last year, multiple lawsuits and investigations have accused tech giants of training their AI models by collecting and scanning print books—and sometimes destroying them in the process. Apple, Amazon, and Anthropic have all faced allegations along those […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-15T12:01:53Z",
+   "announced_at": "2026-12-15T01:44:51Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/14/meta-project-vellum-books-for-ai-training/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/14/meta-project-vellum-books-for-ai-training/"
+    }
+   ],
+   "category": "legal",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "yt-top-50-most-subscribed-youtube-channels-worldwid-6fc96a",
+   "platform": "youtube",
+   "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/13/2026",
+   "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected within a given time frame. Check out all of our Tubefilter Charts with new installments every week right here.] Scroll down for this week’s Tubefilter Chart. […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-15T12:01:53Z",
+   "announced_at": "2026-12-14T23:29:57Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/14/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-13-2026/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/14/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-13-2026/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "yt-top-50-most-viewed-youtube-channels-worldwide-we-75ca83",
+   "platform": "youtube",
+   "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/13/2026",
+   "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected within a given time frame. Check out all of our Tubefilter Charts with new installments every week right here.] Scroll down for this week’s Tubefilter Chart. […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-15T12:01:53Z",
+   "announced_at": "2026-12-14T22:57:45Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/14/top-50-most-viewed-youtube-channels-worldwide-week-of-12-13-2026/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/14/top-50-most-viewed-youtube-channels-worldwide-week-of-12-13-2026/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "tt-tiktok-expands-its-partnership-with-disney-0c027b",
+   "platform": "tiktok",
+   "title": "TikTok expands its partnership with Disney",
+   "summary": "<p>Short-form videos from TikTok will now have a dedicated display space in the Disney+ app, which will help creators reach new audiences.</p>",
+   "detected_at": "2026-12-15T12:01:53Z",
+   "announced_at": "2026-12-14T23:06:17Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "yt-a-lawsuit-alleges-creators-get-less-than-half-of-b55e8d",
    "platform": "youtube",
    "title": "A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts",
@@ -2684,8 +2760,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-14T13:54:36Z",
+ "generated_at": "2026-12-15T12:01:53Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "version": "1.7.0"
 }
