@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-15T12:05:37Z",
+ "generated_at": "2026-12-16T05:58:03Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-12-15T12:05:37Z",
+ "last_data_change_at": "2026-12-16T05:58:03Z",
  "sources": [
   {
    "id": "store",
@@ -13,13 +13,49 @@
    "url": "https://sonnyangelusa.com",
    "ok": true,
    "items": 17,
-   "checked_at": "2026-12-15T12:05:37Z",
-   "last_ok_at": "2026-12-15T12:05:37Z",
+   "checked_at": "2026-12-16T05:58:03Z",
+   "last_ok_at": "2026-12-16T05:58:03Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "stock",
+   "title": "Flower Gift Series: back in stock at the official store",
+   "ref": "flower-gift"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "stock",
+   "title": "Snack Series: back in stock at the official store",
+   "ref": "snack"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "stock",
+   "title": "Animal Series Ver. 3: back in stock at the official store",
+   "ref": "animal-3"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "stock",
+   "title": "HIPPERS Harvest Series: back in stock at the official store",
+   "ref": "hippers-harvest"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "stock",
+   "title": "Flower Series: sold out at the official store",
+   "ref": "flower"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "stock",
+   "title": "Animal Series Ver. 2: back in stock at the official store",
+   "ref": "animal-2"
+  },
   {
    "at": "2026-12-15T12:05:37Z",
    "kind": "stock",
@@ -53,12 +89,6 @@
   {
    "at": "2026-12-09T03:46:24Z",
    "kind": "stock",
-   "title": "Animal Series Ver. 3: back in stock at the official store",
-   "ref": "animal-3"
-  },
-  {
-   "at": "2026-12-09T03:46:24Z",
-   "kind": "stock",
    "title": "Animal Series Ver. 4: back in stock at the official store",
    "ref": "animal-4"
   },
@@ -79,12 +109,6 @@
    "kind": "stock",
    "title": "HIPPERS Dreaming Series: back in stock at the official store",
    "ref": "hippers-dreaming"
-  },
-  {
-   "at": "2026-12-05T02:57:29Z",
-   "kind": "stock",
-   "title": "Snack Series: back in stock at the official store",
-   "ref": "snack"
   },
   {
    "at": "2026-12-05T02:57:29Z",
@@ -123,12 +147,6 @@
    "ref": "flower-gift"
   },
   {
-   "at": "2026-11-29T07:14:29Z",
-   "kind": "stock",
-   "title": "Flower Series: sold out at the official store",
-   "ref": "flower"
-  },
-  {
    "at": "2026-11-28T15:30:52Z",
    "kind": "stock",
    "title": "Sweets Series: sold out at the official store",
@@ -143,20 +161,8 @@
   {
    "at": "2026-11-25T19:13:56Z",
    "kind": "stock",
-   "title": "Flower Gift Series: back in stock at the official store",
-   "ref": "flower-gift"
-  },
-  {
-   "at": "2026-11-25T19:13:56Z",
-   "kind": "stock",
    "title": "Marine Series: back in stock at the official store",
    "ref": "marine"
-  },
-  {
-   "at": "2026-11-25T19:13:56Z",
-   "kind": "stock",
-   "title": "HIPPERS Harvest Series: back in stock at the official store",
-   "ref": "hippers-harvest"
   },
   {
    "at": "2026-11-25T19:13:56Z",

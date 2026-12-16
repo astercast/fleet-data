@@ -1,6 +1,25 @@
 {
  "changes": [
   {
+   "id": "yt-youtube-adds-video-channel-banners-to-help-creat-fee8be",
+   "platform": "youtube",
+   "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
+   "summary": "Seems like everything on YouTube is getting more dynamic. Last week, it debuted dynamic thumbnails, which lets creators assign up to three thumbnails for a single video (YouTube then does algorithm things to determine which thumbnail will “resonate” best with each individual viewer). Now, it’s adding dynamic video channel banners for all creators. “Imagine this: […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-16T05:55:00Z",
+   "announced_at": "2026-12-16T00:26:58Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/"
+    }
+   ],
+   "category": "policy",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "fb-meta-allegedly-planned-to-cut-up-millions-of-boo-e39678",
    "platform": "facebook",
    "title": "Meta allegedly planned to cut up millions of books for AI training",
@@ -2760,8 +2779,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-15T12:01:53Z",
+ "generated_at": "2026-12-16T05:55:00Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "version": "1.7.0"
 }

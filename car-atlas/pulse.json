@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-15T12:05:36Z",
+ "generated_at": "2026-12-16T05:58:03Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-15T12:05:36Z",
+ "last_data_change_at": "2026-12-16T05:58:03Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-15T12:05:35Z",
-   "last_ok_at": "2026-12-15T12:05:35Z",
+   "checked_at": "2026-12-16T05:58:02Z",
+   "last_ok_at": "2026-12-16T05:58:02Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,68 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12479,
-   "checked_at": "2026-12-15T12:05:36Z",
-   "last_ok_at": "2026-12-15T12:05:36Z",
+   "items": 12484,
+   "checked_at": "2026-12-16T05:58:03Z",
+   "last_ok_at": "2026-12-16T05:58:03Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "Original-Owner 2009 Chevrolet Corvette Z06 2LZ",
+   "ref": "https://bringatrailer.com/listing/2009-chevrolet-corvette-z06-59/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "1998 BMW M3 Coupe 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1998-bmw-m3-252/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "351-Powered 1995 Jeep Wrangler",
+   "ref": "https://bringatrailer.com/listing/1995-jeep-wrangler-136/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "27k-Mile 2000 Honda Civic EX Coupe",
+   "ref": "https://bringatrailer.com/listing/2000-honda-civic-87-2/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "2012 Porsche Cayenne Turbo",
+   "ref": "https://bringatrailer.com/listing/2012-porsche-cayenne-turbo-43/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "39k-Mile 1990 Chevrolet Corvette Convertible",
+   "ref": "https://bringatrailer.com/listing/1990-chevrolet-corvette-convertible-42/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "3,700-Mile 2003 Porsche 911 Carrera 4S Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2003-porsche-911-carrera-4s-coupe-77-2/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "2004 Land Rover Discovery II Westminster",
+   "ref": "https://bringatrailer.com/listing/2004-land-rover-discovery-ii-173/"
+  },
+  {
+   "at": "2026-12-16T05:58:03Z",
+   "kind": "sale",
+   "title": "2013 Dodge Challenger R/T Classic",
+   "ref": "https://bringatrailer.com/listing/2013-dodge-challenger-r-t-classic-7/"
+  },
   {
    "at": "2026-12-15T12:05:36Z",
    "kind": "sale",
@@ -72,12 +126,6 @@
    "kind": "sale",
    "title": "2026 Tesla Cybertruck Premium AWD",
    "ref": "https://bringatrailer.com/listing/2026-tesla-cybertruck-awd-2/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "2012 Porsche Cayenne Turbo",
-   "ref": "https://bringatrailer.com/listing/2012-porsche-cayenne-turbo-41/"
   },
   {
    "at": "2026-12-15T12:05:36Z",
@@ -336,60 +384,6 @@
    "kind": "sale",
    "title": "1978 Volkswagen Super Beetle Convertible",
    "ref": "https://bringatrailer.com/listing/1978-volkswagen-super-beetle-convertible-63/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "1993 Porsche 911 Carrera 4 30th Anniversary Jubilee Edition",
-   "ref": "https://bringatrailer.com/listing/1993-porsche-911-carrera-4-coupe-17/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "2007 Porsche 911 Carrera 4S Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2007-porsche-911-carrera-4s-coupe-44/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "1979 Volkswagen Super Beetle Convertible for The Automobile Gallery",
-   "ref": "https://bringatrailer.com/listing/1979-volkswagen-super-beetle-convertible-138/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "One-Owner 2003 Jeep Wrangler Sport 4.0",
-   "ref": "https://bringatrailer.com/listing/2003-jeep-wrangler-179/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "14k-Mile 1991 Chevrolet Corvette ZR-1",
-   "ref": "https://bringatrailer.com/listing/1991-chevrolet-corvette-zr-1-76/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "34k-Mile 2008 Ford Mustang Shelby GT500 Convertible",
-   "ref": "https://bringatrailer.com/listing/2008-ford-mustang-shelby-gt500-convertible-30/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "1975 Pontiac Firebird Trans Am 455 HO 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1975-pontiac-firebird-trans-am-19/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "2002 BMW M3 Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2002-bmw-m3-coupe-146/"
-  },
-  {
-   "at": "2026-12-09T20:42:29Z",
-   "kind": "sale",
-   "title": "2013 Porsche Cayenne Diesel",
-   "ref": "https://bringatrailer.com/listing/2013-porsche-cayenne-diesel-167/"
   }
  ]
 }

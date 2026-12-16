@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T12:01:53Z",
+ "generated_at": "2026-12-16T05:55:00Z",
  "sources": [
   {
    "id": "tiktok-newsroom",
    "label": "TikTok Newsroom",
    "url": "https://newsroom.tiktok.com/en-us/",
    "hash": "67500201304202d8",
-   "checked_at": "2026-12-15T12:01:55Z",
+   "checked_at": "2026-12-16T05:55:01Z",
    "ok": true,
    "error": null,
    "verified_at": null,
@@ -18,9 +18,9 @@
    "label": "YouTube Partner Program help page",
    "url": "https://support.google.com/youtube/answer/72851",
    "hash": "9c78852515a1779d",
-   "checked_at": "2026-12-15T12:01:56Z",
-   "ok": true,
-   "error": null,
+   "checked_at": "2026-12-16T05:55:09Z",
+   "ok": false,
+   "error": "http 429",
    "verified_at": "2026-10-12",
    "changed": true,
    "changed_at": "2026-10-25T08:36:40Z"
