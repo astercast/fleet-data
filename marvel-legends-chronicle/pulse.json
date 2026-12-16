@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-14T21:33:12Z",
+ "generated_at": "2026-12-16T00:43:29Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-14T21:33:12Z",
+ "last_data_change_at": "2026-12-16T00:43:28Z",
  "sources": [
   {
    "id": "cmdstore",
    "label": "CMDStore catalog",
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
-   "items": 52,
-   "checked_at": "2026-12-14T21:33:09Z",
-   "last_ok_at": "2026-12-14T21:33:09Z",
+   "items": 51,
+   "checked_at": "2026-12-16T00:43:26Z",
+   "last_ok_at": "2026-12-16T00:43:26Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-14T21:33:12Z",
-   "last_ok_at": "2026-12-14T21:33:12Z",
+   "checked_at": "2026-12-16T00:43:29Z",
+   "last_ok_at": "2026-12-16T00:43:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-14T21:33:12Z",
-   "last_ok_at": "2026-12-14T21:33:12Z",
+   "checked_at": "2026-12-16T00:43:29Z",
+   "last_ok_at": "2026-12-16T00:43:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,25 +45,37 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 56,
-   "checked_at": "2026-12-14T21:33:12Z",
-   "last_ok_at": "2026-12-14T21:33:12Z",
+   "items": 57,
+   "checked_at": "2026-12-16T00:43:28Z",
+   "last_ok_at": "2026-12-16T00:43:28Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
-   "at": "2026-12-14T21:33:12Z",
+   "at": "2026-12-16T00:43:28Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Your Friendly Neighborhood Spider-Man Spiderman and Rhino 2 Pack Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-your-friendly-neighborhood-spider-man-spiderman-and-rhino-2-pack-action-figure"
+  },
+  {
+   "at": "2026-12-16T00:43:29Z",
    "kind": "story",
-   "title": "Marvel Legends X-Men ’97 Vindicator review (2026) - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0QXNScGRneDZnamtVOWJ2YTd0TVpkdFVOaHM5MzZjUHkyVVNubVl6NU9yRUd5LVZtcnpGMGcwd0liY2ZUS1diTTVFbTMxNGt2c2N2X2hmN3o0TmdXaS1QX3NZeTVZM0QyVWUtUTNBaDFCT2R0cDZMTndIRnVzRmc?oc=5"
+   "title": "Wolverine’s Most Ferocious Rival Officially Returns to Marvel Legends in 2027 - IMDb",
+   "ref": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sN1Z2NjVyZjVkZDNJUTlPM1RwRXZBVHI2bWt3VjRmSDFTSHdMUlRMT0xveTg3ckNUcGs1M190TjFPcU5NMkNXNHIwMk02QQ?oc=5"
+  },
+  {
+   "at": "2026-12-16T00:43:29Z",
+   "kind": "story",
+   "title": "Hasbro Unveils Six New Spider-Man Universe Figures for the Marvel Legends Series - Get Your Comic On",
+   "ref": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRnloT2pzRi1heDV0RGZTN0oxcGNnejZBc2Y5UFR1S3dPSWdoQm1BeU9YbXE4a0hpd0dkcDM4VEpuRkVodTVlRGNBXzFqRHFTdlh4Z0VudXBFZDVLdmhVMy0teXhhazRib0x2dEJSSFNVUjVLc3h3U1RXTkZOZTFzM1NGS0pKclpxRWdTbE8waWVxeFhjMng4RHh6T05XeWItRmY3RDJsZEJmVGQ0ak9TbGk5dmsxblRlTTVaUFpPVkU1RU55?oc=5"
   },
   {
    "at": "2026-12-14T21:33:12Z",
    "kind": "story",
-   "title": "Wolverine’s Most Ferocious Rival Officially Returns to Marvel Legends in 2027 - IMDb",
-   "ref": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoYnpaOUV1M2lvR2hiNmFzQkRST3E4Z3RLa0tzZV9IVGwzOGwxVW1QS3RXd3NTd2w0ZEQwd0NhWlY5Mm9veGZnaWQwOEFvV0ZObkJGQVVIekNEQTBPTW9oV00xLS12MTg?oc=5"
+   "title": "Marvel Legends X-Men ’97 Vindicator review (2026) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0QXNScGRneDZnamtVOWJ2YTd0TVpkdFVOaHM5MzZjUHkyVVNubVl6NU9yRUd5LVZtcnpGMGcwd0liY2ZUS1diTTVFbTMxNGt2c2N2X2hmN3o0TmdXaS1QX3NZeTVZM0QyVWUtUTNBaDFCT2R0cDZMTndIRnVzRmc?oc=5"
   },
   {
    "at": "2026-12-13T19:29:08Z",
@@ -394,24 +406,6 @@
    "kind": "story",
    "title": "New Avengers Marvel Legends Scarlet Witch & Vision 2-Pack Revealed - Head Topics",
    "ref": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWDdvXzRRU210YmI3LTdRa2dCbGM3emVPeHpHR1RwVkhpc0Q5TDA4Qy1mcDJNbnhGWnV5OVR5cWhRMDRkdE9vMXBURnJtRERWaUJ2VzgySkhMVG56SzR6NHdjOEZGUFV2OFd4dmt6MDh5T2h0T0dXd21VN09jdjFOQ2dHMFVOS1NhYlAxU01XS2ZKTVNNeWlhd1FjTQ?oc=5"
-  },
-  {
-   "at": "2026-11-27T14:17:49Z",
-   "kind": "story",
-   "title": "Cypher joins Marvel Legends with retro packaging and questionable portrait - Foro3D",
-   "ref": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVFRvS1FpSF83Q2dhMVVnZ3JxN1pIa0lCc2J3bDhKVks0RmZxanRQdllxYWViN2VtbC00c3E1MWFsaV9tQlpTSElhMnFEVGpxZGtsY0ZyT0I5MkJUSzRvQnVMX0V0LXlmazhxcHZQb0RKbFB2V3dnYlhRVTg3RWw3NXN2WF9lc3hKT2RyLU4zRGJCbXZNaGZMdTNNMXhKU2xQaWtWZklPdVVPZ0loajRiRg?oc=5"
-  },
-  {
-   "at": "2026-11-26T14:24:38Z",
-   "kind": "catalog",
-   "title": "CMDStore: Marvel Legends Comics Inspired 6 Inch Action Figure Wave 1 - Rom [Up to 10% OFF!]",
-   "ref": "https://cmdstore.com/products/marvel-legends-comics-inspired-wave-1-rom-5010996290922"
-  },
-  {
-   "at": "2026-11-26T14:24:42Z",
-   "kind": "story",
-   "title": "Top 10 Action Figures of 2026 - Nerdist",
-   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWElkb0JBaDZBa25SZTRqNy0xSHVKeFBUekhXZ0xhT2ZpVHBXQ21rbFk4THJhRkJ2UXRrVXZOM1VTcGk3cEx3RzZ1TFZtbmdPRHVSZFNOMmlRYlQyb2sxeE5iQ1IxMXl6U05naGFYc2Z6SEcwckZvb1NSSlV3WkFVQjROdEY0ZFZKVEdYZnRiQzNqMmdQb0ZkaW9fZXJYblZjQlp4R0ZjRWRaRjdoX2twTWt3?oc=5"
   }
  ]
 }

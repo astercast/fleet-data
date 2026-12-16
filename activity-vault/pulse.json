@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-14T21:34:09Z",
+ "generated_at": "2026-12-16T00:44:27Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-14T21:33:15Z",
+ "last_data_change_at": "2026-12-16T00:43:30Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-14T21:34:09Z",
-   "last_ok_at": "2026-12-14T21:34:09Z",
+   "checked_at": "2026-12-16T00:44:27Z",
+   "last_ok_at": "2026-12-16T00:44:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-14T21:33:16Z",
-   "last_ok_at": "2026-12-14T21:33:16Z",
+   "checked_at": "2026-12-16T00:43:32Z",
+   "last_ok_at": "2026-12-16T00:43:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-14T21:33:15Z",
-   "last_ok_at": "2026-12-14T21:33:15Z",
+   "checked_at": "2026-12-16T00:43:31Z",
+   "last_ok_at": "2026-12-16T00:43:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-14T21:33:15Z",
-   "last_ok_at": "2026-12-14T21:33:15Z",
+   "checked_at": "2026-12-16T00:43:32Z",
+   "last_ok_at": "2026-12-16T00:43:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-14T21:33:15Z",
-   "last_ok_at": "2026-12-14T21:33:15Z",
+   "checked_at": "2026-12-16T00:43:32Z",
+   "last_ok_at": "2026-12-16T00:43:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-14T21:33:15Z",
-   "last_ok_at": "2026-12-14T21:33:15Z",
+   "checked_at": "2026-12-16T00:43:31Z",
+   "last_ok_at": "2026-12-16T00:43:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,55 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-14T21:33:14Z",
-   "last_ok_at": "2026-12-14T21:33:14Z",
+   "checked_at": "2026-12-16T00:43:30Z",
+   "last_ok_at": "2026-12-16T00:43:30Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-16T00:43:30Z",
+   "kind": "post",
+   "title": "One Word for the New Year: A Free Printable Goal-Setting Activity",
+   "ref": "https://www.weareteachers.com/one-word-for-the-new-year/?utm_source=rss&utm_medium=rss&utm_campaign=one-word-for-the-new-year"
+  },
+  {
+   "at": "2026-12-16T00:43:31Z",
+   "kind": "post",
+   "title": "A Fun Shaving Cream Activity for Hands on Learning",
+   "ref": "https://handsonaswegrow.com/fun-shaving-cream-activity-hands-learning/"
+  },
+  {
+   "at": "2026-12-16T00:43:31Z",
+   "kind": "post",
+   "title": "Gumdrop Christmas STEM Challenge Cards for Kids",
+   "ref": "https://teachbesideme.com/christmas-gumdrop-stem-challenge-cards/"
+  },
+  {
+   "at": "2026-12-16T00:43:32Z",
+   "kind": "post",
+   "title": "Printable Birthday Cash Gift Cards",
+   "ref": "https://kidsactivitiesblog.com/311208/printable-birthday-cash-gift-cards/"
+  },
+  {
+   "at": "2026-12-16T00:43:32Z",
+   "kind": "post",
+   "title": "Dinosaur Paper Plate Craft",
+   "ref": "https://kidsactivitiesblog.com/285800/dinosaur-paper-plate-craft/"
+  },
+  {
+   "at": "2026-12-16T00:43:32Z",
+   "kind": "post",
+   "title": "1 Fish 2 Fish Game Inspired by Dr. Seuss",
+   "ref": "https://kidsactivitiesblog.com/81463/1-fish-2-fish-game/"
+  },
+  {
+   "at": "2026-12-16T00:43:32Z",
+   "kind": "post",
+   "title": "Game Reality Review: Hot Streak (2025)",
+   "ref": "https://kidsactivitiesblog.com/311139/game-reality-review-hot-streak-2025/"
+  },
   {
    "at": "2026-12-14T21:33:15Z",
    "kind": "post",
@@ -403,48 +445,6 @@
    "kind": "post",
    "title": "December Science Activities for Kids",
    "ref": "https://littlebinsforlittlehands.com/december-science-activities/"
-  },
-  {
-   "at": "2026-12-04T05:33:23Z",
-   "kind": "post",
-   "title": "Hot Chocolate Heat Transfer Experiment",
-   "ref": "https://littlebinsforlittlehands.com/hot-chocolate-heat-transfer-experiment/"
-  },
-  {
-   "at": "2026-12-03T04:16:35Z",
-   "kind": "post",
-   "title": "How to Make a Menorah Hanukkah Craft with Shapes",
-   "ref": "https://handsonaswegrow.com/shape-menorah-hanukkah-craft/"
-  },
-  {
-   "at": "2026-12-01T23:07:24Z",
-   "kind": "post",
-   "title": "44 Hands-On Weather Activities for Kids",
-   "ref": "https://www.weareteachers.com/best-weather-activities/?utm_source=rss&utm_medium=rss&utm_campaign=best-weather-activities"
-  },
-  {
-   "at": "2026-12-01T23:07:25Z",
-   "kind": "post",
-   "title": "21 Winter Fine Motor Activities with Snowmen, Snowballs, Snowflakes & Mittens!",
-   "ref": "https://handsonaswegrow.com/fine-motor-skills-winter-crafts/"
-  },
-  {
-   "at": "2026-12-01T23:07:34Z",
-   "kind": "photo-candidate",
-   "title": "Tribal Nations Map Study",
-   "ref": "https://commons.wikimedia.org/wiki/File:Don_Mose_Navajo_Elder_at_Monument_Valley_2026_by_Ithaka_Darin_Pappas_1.jpg"
-  },
-  {
-   "at": "2026-12-01T23:07:41Z",
-   "kind": "photo-candidate",
-   "title": "Tape Path Balance Walk",
-   "ref": "https://commons.wikimedia.org/wiki/File:Salisbury,_Gillis_Rail_Trail_Connector,_May_17,_2013_(8748443008).jpg"
-  },
-  {
-   "at": "2026-12-01T23:07:44Z",
-   "kind": "photo-candidate",
-   "title": "Sponge Squeeze Station",
-   "ref": "https://commons.wikimedia.org/wiki/File:PSM_V59_D437_The_aquarium.png"
   }
  ]
 }
