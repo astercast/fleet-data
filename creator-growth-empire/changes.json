@@ -1,6 +1,25 @@
 {
  "changes": [
   {
+   "id": "fb-disrupting-the-connectivity-behind-myanmar-based-a0e903",
+   "platform": "facebook",
+   "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+   "summary": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
+   "detected_at": "2026-12-16T17:06:22Z",
+   "announced_at": "2026-12-16T11:00:12Z",
+   "effective_at": null,
+   "source_url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+   "sources": [
+    {
+     "name": "Meta Newsroom",
+     "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/"
+    }
+   ],
+   "category": "policy",
+   "confidence": "verified",
+   "affects": []
+  },
+  {
    "id": "yt-youtube-adds-video-channel-banners-to-help-creat-fee8be",
    "platform": "youtube",
    "title": "YouTube adds video channel banners to help creators put their “best moments” front and center",
@@ -2779,7 +2798,7 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-16T05:55:00Z",
+ "generated_at": "2026-12-16T17:06:22Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
  "updated": "2026-12-16",
  "version": "1.7.0"

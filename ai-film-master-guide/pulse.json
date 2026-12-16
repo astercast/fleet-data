@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-16T05:55:00Z",
+ "generated_at": "2026-12-16T17:06:22Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-16T05:55:00Z",
+ "last_data_change_at": "2026-12-16T17:06:22Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 528,
-   "checked_at": "2026-12-16T05:54:58Z",
-   "last_ok_at": "2026-12-16T05:54:58Z",
+   "checked_at": "2026-12-16T17:06:18Z",
+   "last_ok_at": "2026-12-16T17:06:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-16T05:55:00Z",
-   "last_ok_at": "2026-12-16T05:55:00Z",
+   "checked_at": "2026-12-16T17:06:22Z",
+   "last_ok_at": "2026-12-16T17:06:22Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-16T05:54:58Z",
-   "last_ok_at": "2026-12-16T05:54:58Z",
+   "checked_at": "2026-12-16T17:06:18Z",
+   "last_ok_at": "2026-12-16T17:06:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-16T05:54:58Z",
-   "last_ok_at": "2026-12-16T05:54:58Z",
+   "checked_at": "2026-12-16T17:06:19Z",
+   "last_ok_at": "2026-12-16T17:06:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,43 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-16T05:54:58Z",
-   "last_ok_at": "2026-12-16T05:54:58Z",
+   "checked_at": "2026-12-16T17:06:18Z",
+   "last_ok_at": "2026-12-16T17:06:18Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-16T17:06:22Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: SkyWorldAI/Sky-Video-v1",
+   "ref": "https://huggingface.co/SkyWorldAI/Sky-Video-v1"
+  },
+  {
+   "at": "2026-12-16T17:06:22Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: SkyWorldAI/Sky-Video-Mini",
+   "ref": "https://huggingface.co/SkyWorldAI/Sky-Video-Mini"
+  },
+  {
+   "at": "2026-12-16T17:06:22Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Alrightlone/OBS-Diff-Video",
+   "ref": "https://huggingface.co/Alrightlone/OBS-Diff-Video"
+  },
+  {
+   "at": "2026-12-16T17:06:22Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: SOLRICKS/ltx-2.3-product-ad-style",
+   "ref": "https://huggingface.co/SOLRICKS/ltx-2.3-product-ad-style"
+  },
+  {
+   "at": "2026-12-16T17:06:22Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: YueMafighting/FollowYourPose_v1",
+   "ref": "https://huggingface.co/YueMafighting/FollowYourPose_v1"
+  },
   {
    "at": "2026-12-16T05:55:00Z",
    "kind": "price-signal",

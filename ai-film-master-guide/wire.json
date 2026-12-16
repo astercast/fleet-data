@@ -1,7 +1,57 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-16T05:55:00Z",
+ "generated_at": "2026-12-16T17:06:22Z",
  "items": [
+  {
+   "id": "hf-SkyWorldAI/Sky-Video-v1",
+   "at": "2026-12-16T17:02:42Z",
+   "model": "SkyWorldAI/Sky-Video-v1",
+   "title": "New text-to-video model listed on Hugging Face: SkyWorldAI/Sky-Video-v1",
+   "url": "https://huggingface.co/SkyWorldAI/Sky-Video-v1",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-SkyWorldAI/Sky-Video-Mini",
+   "at": "2026-12-16T17:02:36Z",
+   "model": "SkyWorldAI/Sky-Video-Mini",
+   "title": "New text-to-video model listed on Hugging Face: SkyWorldAI/Sky-Video-Mini",
+   "url": "https://huggingface.co/SkyWorldAI/Sky-Video-Mini",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Alrightlone/OBS-Diff-Video",
+   "at": "2026-12-16T15:15:45Z",
+   "model": "Alrightlone/OBS-Diff-Video",
+   "title": "New text-to-video model listed on Hugging Face: Alrightlone/OBS-Diff-Video",
+   "url": "https://huggingface.co/Alrightlone/OBS-Diff-Video",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-SOLRICKS/ltx-2.3-product-ad-style",
+   "at": "2026-12-16T11:30:31Z",
+   "model": "SOLRICKS/ltx-2.3-product-ad-style",
+   "title": "New text-to-video model listed on Hugging Face: SOLRICKS/ltx-2.3-product-ad-style",
+   "url": "https://huggingface.co/SOLRICKS/ltx-2.3-product-ad-style",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-YueMafighting/FollowYourPose_v1",
+   "at": "2026-12-16T10:25:20Z",
+   "model": "YueMafighting/FollowYourPose_v1",
+   "title": "New text-to-video model listed on Hugging Face: YueMafighting/FollowYourPose_v1",
+   "url": "https://huggingface.co/YueMafighting/FollowYourPose_v1",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-16",
    "at": "2026-12-16T05:54:55+00:00",
@@ -1448,56 +1498,6 @@
    "model": "",
    "title": "New arXiv paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos",
    "url": "http://arxiv.org/abs/2612.22041v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-shawks19/DECODE",
-   "at": "2026-12-14T11:25:33Z",
-   "model": "shawks19/DECODE",
-   "title": "New text-to-video model listed on Hugging Face: shawks19/DECODE",
-   "url": "https://huggingface.co/shawks19/DECODE",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.21869v1",
-   "at": "2026-12-14T09:58:46Z",
-   "model": "",
-   "title": "New arXiv paper: RACE: Refresh-Anchored Cache for Diffusion Acceleration",
-   "url": "http://arxiv.org/abs/2612.21869v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.21777v1",
-   "at": "2026-12-14T08:51:05Z",
-   "model": "",
-   "title": "New arXiv paper: Reshaping RoPE Phase of Sink Frames for Consistent Autoregressive Video Generation",
-   "url": "http://arxiv.org/abs/2612.21777v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.21682v1",
-   "at": "2026-12-14T07:45:51Z",
-   "model": "",
-   "title": "New arXiv paper: Hot-Swapping On-Screen Content in Streaming Video Generation",
-   "url": "http://arxiv.org/abs/2612.21682v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.21654v1",
-   "at": "2026-12-14T07:26:35Z",
-   "model": "",
-   "title": "New arXiv paper: WAMU: Understanding How World Action Models Use Video Representations to Generalize",
-   "url": "http://arxiv.org/abs/2612.21654v1",
    "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
