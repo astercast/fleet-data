@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-17T12:57:21Z",
+ "generated_at": "2026-12-17T19:46:41Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-17T00:03:49Z",
+ "last_data_change_at": "2026-12-17T19:46:41Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-17T12:57:20Z",
-   "last_ok_at": "2026-12-17T12:57:20Z",
+   "items": 72,
+   "checked_at": "2026-12-17T19:46:41Z",
+   "last_ok_at": "2026-12-17T19:46:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,62 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12486,
-   "checked_at": "2026-12-17T12:57:21Z",
-   "last_ok_at": "2026-12-17T12:57:21Z",
+   "items": 12487,
+   "checked_at": "2026-12-17T19:46:41Z",
+   "last_ok_at": "2026-12-17T19:46:41Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "15k-Mile 2003 Honda Civic Si",
+   "ref": "https://bringatrailer.com/listing/2003-honda-civic-si-3/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "1969 Oldsmobile Cutlass S Convertible",
+   "ref": "https://bringatrailer.com/listing/1969-oldsmobile-cutlass-15/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "6k-Mile 1994 Cadillac Eldorado",
+   "ref": "https://bringatrailer.com/listing/1994-cadillac-eldorado-7/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "2019 Porsche Cayenne S",
+   "ref": "https://bringatrailer.com/listing/2019-porsche-cayenne-s-24/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "30k-Mile 2007 Pontiac Solstice GXP 5-Speed",
+   "ref": "https://bringatrailer.com/listing/2007-pontiac-solstice-gxp-72/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "1969 Alfa Romeo 1750 Spider Veloce",
+   "ref": "https://bringatrailer.com/listing/1969-alfa-romeo-spider-veloce-1750-7-2/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "4,900-Mile 2018 Jeep Grand Cherokee Trackhawk",
+   "ref": "https://bringatrailer.com/listing/2018-jeep-grand-cherokee-trackhawk-53/"
+  },
+  {
+   "at": "2026-12-17T19:46:41Z",
+   "kind": "sale",
+   "title": "45k-Mile 2009 GMC Sierra 1500 WT Regular Cab",
+   "ref": "https://bringatrailer.com/listing/2009-gmc-sierra-1500-2/"
+  },
   {
    "at": "2026-12-17T00:03:49Z",
    "kind": "sale",
@@ -342,54 +390,6 @@
    "kind": "sale",
    "title": "1968 Chevrolet Camaro Z/28 302 Engine",
    "ref": "https://bringatrailer.com/listing/engine-386/"
-  },
-  {
-   "at": "2026-12-13T06:01:06Z",
-   "kind": "sale",
-   "title": "1968 Chevrolet Camaro Coupe 327 3-Speed",
-   "ref": "https://bringatrailer.com/listing/1968-chevrolet-camaro-469/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "40k-Mile 2014 Porsche 911 Carrera 4S Coupe",
-   "ref": "https://bringatrailer.com/listing/2014-porsche-911-carrera-4s-coupe-31/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "44k-Mile 2007 Porsche 911 Turbo Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2007-porsche-911-turbo-coupe-228-2/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "2003 Porsche 911 Carrera 4 Cabriolet 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2003-porsche-911-carrera-4-cabriolet-43/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "1996 Ford Bronco XL",
-   "ref": "https://bringatrailer.com/listing/1996-ford-bronco-293/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "Modified, JDM 1993 Toyota Supra RZ 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1993-toyota-supra-199/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "1995 BMW M3 Coupe 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1995-bmw-m3-393/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "10k-Mile 2020 Audi R8 V10 Spyder",
-   "ref": "https://bringatrailer.com/listing/2020-audi-r8-v10-spyder-2/"
   }
  ]
 }

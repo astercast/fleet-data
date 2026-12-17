@@ -1,7 +1,17 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-17T12:55:16Z",
+ "generated_at": "2026-12-17T19:44:01Z",
  "items": [
+  {
+   "id": "hf-PotatoForge/Wan2.2-T2V-A14B-W4A8",
+   "at": "2026-12-17T14:07:11Z",
+   "model": "PotatoForge/Wan2.2-T2V-A14B-W4A8",
+   "title": "New text-to-video model listed on Hugging Face: PotatoForge/Wan2.2-T2V-A14B-W4A8",
+   "url": "https://huggingface.co/PotatoForge/Wan2.2-T2V-A14B-W4A8",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-Jellyman1234/sexgod-ltx-2.3-female-nudity",
    "at": "2026-12-17T11:49:13Z",
@@ -419,6 +429,16 @@
    "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model",
    "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA",
+   "at": "2026-12-16T23:18:25Z",
+   "model": "Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA",
+   "title": "New text-to-video model listed on Hugging Face: Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA",
+   "url": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA",
+   "kind": "new-model",
    "label": "Unconfirmed",
    "source": "heartbeat"
   },
@@ -1478,26 +1498,6 @@
    "model": "",
    "title": "New arXiv paper: MOSAICache: Heterogeneous Memory for Long-Video Generation",
    "url": "http://arxiv.org/abs/2612.23678v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "gh-comfyui-v0.49.1",
-   "at": "2026-12-15T02:51:13Z",
-   "model": "comfyui",
-   "title": "comfyui release: v0.49.1",
-   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
-   "kind": "release",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.23533v1",
-   "at": "2026-12-15T01:21:31Z",
-   "model": "",
-   "title": "New arXiv paper: SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
-   "url": "http://arxiv.org/abs/2612.23533v1",
    "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
