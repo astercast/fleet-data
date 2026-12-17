@@ -1,7 +1,97 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-16T17:06:22Z",
+ "generated_at": "2026-12-17T00:01:29Z",
  "items": [
+  {
+   "id": "check-Runway Act-Two-2026-12-17",
+   "at": "2026-12-17T00:00:11+00:00",
+   "model": "Runway Act-Two",
+   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-Topaz Astra-2026-12-17",
+   "at": "2026-12-17T00:00:10+00:00",
+   "model": "Topaz Astra",
+   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://www.topazlabs.com/astra",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-Lyria 3 Pro-2026-12-17",
+   "at": "2026-12-17T00:00:08+00:00",
+   "model": "Lyria 3 Pro",
+   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-Suno v5.5-2026-12-17",
+   "at": "2026-12-17T00:00:07+00:00",
+   "model": "Suno v5.5",
+   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://en.wikipedia.org/wiki/Suno",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-ElevenLabs Eleven v3-2026-12-17",
+   "at": "2026-12-17T00:00:04+00:00",
+   "model": "ElevenLabs Eleven v3",
+   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://aitoolblaze.com/blog/elevenlabs-review-2026",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-Adobe Firefly-2026-12-17",
+   "at": "2026-12-17T00:00:03+00:00",
+   "model": "Adobe Firefly",
+   "title": "Adobe Firefly: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-Runway Aleph 2.0-2026-12-17",
+   "at": "2026-12-17T00:00:01+00:00",
+   "model": "Runway Aleph 2.0",
+   "title": "Runway Aleph 2.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://www.therundown.ai/tools/aleph",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "check-Midjourney V8.2-2026-12-17",
+   "at": "2026-12-17T00:00:00+00:00",
+   "model": "Midjourney V8.2",
+   "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "url": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model",
+   "kind": "price-signal",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "gh-comfyui-v0.49.2",
+   "at": "2026-12-16T19:29:14Z",
+   "model": "comfyui",
+   "title": "comfyui release: v0.49.2",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+   "kind": "release",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-SkyWorldAI/Sky-Video-v1",
    "at": "2026-12-16T17:02:42Z",
@@ -1409,96 +1499,6 @@
    "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
    "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 2.5-2026-12-14",
-   "at": "2026-12-14T13:50:53+00:00",
-   "model": "Seedance 2.5",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://cellcog.ai/blog/seedance-2-5-pricing/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-AI-KSK/ksk-video-37-comfyui-workflows",
-   "at": "2026-12-14T13:46:34Z",
-   "model": "AI-KSK/ksk-video-37-comfyui-workflows",
-   "title": "New text-to-video model listed on Hugging Face: AI-KSK/ksk-video-37-comfyui-workflows",
-   "url": "https://huggingface.co/AI-KSK/ksk-video-37-comfyui-workflows",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-AI-KSK/ksk-video-36-comfyui-workflows",
-   "at": "2026-12-14T13:46:32Z",
-   "model": "AI-KSK/ksk-video-36-comfyui-workflows",
-   "title": "New text-to-video model listed on Hugging Face: AI-KSK/ksk-video-36-comfyui-workflows",
-   "url": "https://huggingface.co/AI-KSK/ksk-video-36-comfyui-workflows",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-AI-KSK/ksk-video-35-comfyui-workflows",
-   "at": "2026-12-14T13:46:19Z",
-   "model": "AI-KSK/ksk-video-35-comfyui-workflows",
-   "title": "New text-to-video model listed on Hugging Face: AI-KSK/ksk-video-35-comfyui-workflows",
-   "url": "https://huggingface.co/AI-KSK/ksk-video-35-comfyui-workflows",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.22137v1",
-   "at": "2026-12-14T12:36:27Z",
-   "model": "",
-   "title": "New arXiv paper: GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space",
-   "url": "http://arxiv.org/abs/2612.22137v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.22110v1",
-   "at": "2026-12-14T12:21:49Z",
-   "model": "",
-   "title": "New arXiv paper: SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation",
-   "url": "http://arxiv.org/abs/2612.22110v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.22081v1",
-   "at": "2026-12-14T12:04:51Z",
-   "model": "",
-   "title": "New arXiv paper: MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports",
-   "url": "http://arxiv.org/abs/2612.22081v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Ziyaad30/sulphur-2-distilled-gguf",
-   "at": "2026-12-14T12:02:53Z",
-   "model": "Ziyaad30/sulphur-2-distilled-gguf",
-   "title": "New text-to-video model listed on Hugging Face: Ziyaad30/sulphur-2-distilled-gguf",
-   "url": "https://huggingface.co/Ziyaad30/sulphur-2-distilled-gguf",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.22041v1",
-   "at": "2026-12-14T11:41:25Z",
-   "model": "",
-   "title": "New arXiv paper: DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos",
-   "url": "http://arxiv.org/abs/2612.22041v1",
-   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }

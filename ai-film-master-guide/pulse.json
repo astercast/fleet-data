@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-16T17:06:22Z",
+ "generated_at": "2026-12-17T00:01:29Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-16T17:06:22Z",
+ "last_data_change_at": "2026-12-17T00:01:29Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 528,
-   "checked_at": "2026-12-16T17:06:18Z",
-   "last_ok_at": "2026-12-16T17:06:18Z",
+   "checked_at": "2026-12-17T00:00:28Z",
+   "last_ok_at": "2026-12-17T00:00:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-16T17:06:22Z",
-   "last_ok_at": "2026-12-16T17:06:22Z",
+   "checked_at": "2026-12-17T00:01:29Z",
+   "last_ok_at": "2026-12-17T00:01:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-16T17:06:18Z",
-   "last_ok_at": "2026-12-16T17:06:18Z",
+   "checked_at": "2026-12-17T00:00:13Z",
+   "last_ok_at": "2026-12-17T00:00:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-16T17:06:19Z",
-   "last_ok_at": "2026-12-16T17:06:19Z",
+   "checked_at": "2026-12-17T00:01:28Z",
+   "last_ok_at": "2026-12-17T00:01:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,67 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-16T17:06:18Z",
-   "last_ok_at": "2026-12-16T17:06:18Z",
+   "checked_at": "2026-12-17T00:00:13Z",
+   "last_ok_at": "2026-12-17T00:00:13Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Runway Aleph 2.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.therundown.ai/tools/aleph"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Adobe Firefly: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://aitoolblaze.com/blog/elevenlabs-review-2026"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://en.wikipedia.org/wiki/Suno"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://www.topazlabs.com/astra"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "price-signal",
+   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
+   "ref": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction"
+  },
+  {
+   "at": "2026-12-17T00:01:29Z",
+   "kind": "release",
+   "title": "comfyui release: v0.49.2",
+   "ref": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2"
+  },
   {
    "at": "2026-12-16T17:06:22Z",
    "kind": "new-model",
@@ -264,54 +318,6 @@
   },
   {
    "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Runway Aleph 2.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.therundown.ai/tools/aleph"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Adobe Firefly: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://aitoolblaze.com/blog/elevenlabs-review-2026"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://en.wikipedia.org/wiki/Suno"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.topazlabs.com/astra"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "price-signal",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
    "kind": "new-model",
    "title": "New text-to-video model listed on Hugging Face: HFeccff/LTX-2.3-uncensored-v1.4-FP8",
    "ref": "https://huggingface.co/HFeccff/LTX-2.3-uncensored-v1.4-FP8"
@@ -369,36 +375,6 @@
    "kind": "paper",
    "title": "New arXiv paper: Benchmarking Video Reward Models Against Human Preference",
    "ref": "http://arxiv.org/abs/2612.24019v1"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-   "ref": "http://arxiv.org/abs/2612.23913v1"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
-   "ref": "http://arxiv.org/abs/2612.23828v1"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "paper",
-   "title": "New arXiv paper: CineMuse: Learning Cinematic Language from References for Multi-Shot Video Creation",
-   "ref": "http://arxiv.org/abs/2612.23824v1"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "paper",
-   "title": "New arXiv paper: MOSAICache: Heterogeneous Memory for Long-Video Generation",
-   "ref": "http://arxiv.org/abs/2612.23678v1"
-  },
-  {
-   "at": "2026-12-16T05:55:00Z",
-   "kind": "paper",
-   "title": "New arXiv paper: SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
-   "ref": "http://arxiv.org/abs/2612.23533v1"
   }
  ]
 }

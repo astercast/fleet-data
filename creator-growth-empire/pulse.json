@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-16T17:06:25Z",
+ "generated_at": "2026-12-17T00:01:31Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-16T17:06:23Z",
+ "last_data_change_at": "2026-12-17T00:01:31Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-16T17:06:22Z",
-   "last_ok_at": "2026-12-16T17:06:22Z",
+   "checked_at": "2026-12-17T00:01:30Z",
+   "last_ok_at": "2026-12-17T00:01:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-16T17:06:23Z",
-   "last_ok_at": "2026-12-16T17:06:23Z",
+   "checked_at": "2026-12-17T00:01:30Z",
+   "last_ok_at": "2026-12-17T00:01:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-16T17:06:24Z",
-   "last_ok_at": "2026-12-16T17:06:24Z",
+   "checked_at": "2026-12-17T00:01:31Z",
+   "last_ok_at": "2026-12-17T00:01:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-16T17:06:22Z",
-   "last_ok_at": "2026-12-16T17:06:22Z",
+   "checked_at": "2026-12-17T00:01:30Z",
+   "last_ok_at": "2026-12-17T00:01:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-16T17:06:23Z",
-   "last_ok_at": "2026-12-16T17:06:23Z",
+   "checked_at": "2026-12-17T00:01:31Z",
+   "last_ok_at": "2026-12-17T00:01:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-16T17:06:22Z",
+   "checked_at": "2026-12-17T00:01:30Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 139
+   "fails_in_a_row": 140
   },
   {
    "id": "ypp-help",
@@ -79,24 +79,36 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-16T17:06:25Z",
-   "last_ok_at": "2026-12-16T17:06:25Z",
+   "checked_at": "2026-12-17T00:01:31Z",
+   "last_ok_at": "2026-12-17T00:01:31Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
+   "at": "2026-12-17T00:01:31Z",
+   "kind": "change",
+   "title": "Sports betting and social shopping are keeping Gen Z down, Dave Ramsey says",
+   "ref": "https://www.tubefilter.com/2026/12/16/dave-ramsey-gen-z-social-shopping-sports-betting-affecting-gen-z/"
+  },
+  {
+   "at": "2026-12-17T00:01:31Z",
+   "kind": "change",
+   "title": "Meta is putting more pressure on YouTube and TikTok to adopt its “new standards for teens”",
+   "ref": "https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/"
+  },
+  {
+   "at": "2026-12-17T00:01:31Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
+  {
    "at": "2026-12-16T17:06:23Z",
    "kind": "change",
    "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
    "ref": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/"
-  },
-  {
-   "at": "2026-12-16T17:06:25Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-16T05:55:01Z",
@@ -427,18 +439,6 @@
    "kind": "change",
    "title": "TikTok UK publishes live shopping report",
    "ref": "https://www.socialmediatoday.com/news/tiktok-uk-publishes-live-shopping-report/874711/"
-  },
-  {
-   "at": "2026-11-13T10:53:18Z",
-   "kind": "change",
-   "title": "LinkedIn launches CTV ads in the UK",
-   "ref": "https://www.socialmediatoday.com/news/linkedin-launches-ctv-ads-in-the-uk/874581/"
-  },
-  {
-   "at": "2026-11-13T10:53:18Z",
-   "kind": "change",
-   "title": "Pinterest adds holiday shopping tools",
-   "ref": "https://www.socialmediatoday.com/news/pinterest-adds-holiday-shopping-tools/874575/"
   }
  ]
 }

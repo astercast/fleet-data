@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-16T17:09:20Z",
+ "generated_at": "2026-12-17T00:03:49Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-16T05:58:03Z",
+ "last_data_change_at": "2026-12-17T00:03:49Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-16T17:09:19Z",
-   "last_ok_at": "2026-12-16T17:09:19Z",
+   "items": 72,
+   "checked_at": "2026-12-17T00:03:49Z",
+   "last_ok_at": "2026-12-17T00:03:49Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,128 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12485,
-   "checked_at": "2026-12-16T17:09:20Z",
-   "last_ok_at": "2026-12-16T17:09:20Z",
+   "items": 12486,
+   "checked_at": "2026-12-17T00:03:49Z",
+   "last_ok_at": "2026-12-17T00:03:49Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1991 Porsche 911 Carrera 2 Coupe 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1991-porsche-911-carrera-2-coupe-61/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2005 BMW X5 3.0i",
+   "ref": "https://bringatrailer.com/listing/2005-bmw-x5-53/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "6k-Mile 2004 Porsche 911 GT3",
+   "ref": "https://bringatrailer.com/listing/2004-porsche-911-gt3-93-3/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "Modified 14k-Mile 2005 Jeep Wrangler Unlimited Rubicon",
+   "ref": "https://bringatrailer.com/listing/2005-jeep-wrangler-325/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1969 Austin Mini 1000 Countryman",
+   "ref": "https://bringatrailer.com/listing/1969-austin-mini-countryman/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2011 Subaru Outback 3.6R Limited",
+   "ref": "https://bringatrailer.com/listing/2011-subaru-outback-4/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2025 Lamborghini Urus SE",
+   "ref": "https://bringatrailer.com/listing/2025-lamborghini-urus-se-6/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2004 Honda S2000",
+   "ref": "https://bringatrailer.com/listing/2004-honda-s2000-244/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1978 Ford Bronco Ranger XLT",
+   "ref": "https://bringatrailer.com/listing/1978-ford-bronco-184/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2002 Toyota Tacoma SR5 Xtracab V6 4×4",
+   "ref": "https://bringatrailer.com/listing/2002-toyota-tacoma-96/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1993 Saab 900 Turbo Commemorative Edition",
+   "ref": "https://bringatrailer.com/listing/1993-saab-900-turbo-16/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1988 Toyota Land Cruiser FJ62 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1988-toyota-land-cruiser-fj62-265/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1995 Nissan Skyline GT-R V-Spec",
+   "ref": "https://bringatrailer.com/listing/1995-nissan-skyline-gt-r-40/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "Lingenfelter-Modified 2011 Chevrolet Corvette ZR1",
+   "ref": "https://bringatrailer.com/listing/2011-chevrolet-corvette-zr1-58/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "327-Powered 1983 Jeep CJ-5 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1983-jeep-cj-5-12/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "1981 Chevrolet Corvette",
+   "ref": "https://bringatrailer.com/listing/1981-chevrolet-corvette-154/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "46k-Mile 2008 Land Rover Range Rover Sport HSE",
+   "ref": "https://bringatrailer.com/listing/2008-land-rover-range-rover-sport-34/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2013 Porsche Cayenne S",
+   "ref": "https://bringatrailer.com/listing/2013-porsche-cayenne-s-26/"
+  },
+  {
+   "at": "2026-12-17T00:03:49Z",
+   "kind": "sale",
+   "title": "2013 Porsche 911 Carrera Coupe",
+   "ref": "https://bringatrailer.com/listing/2013-porsche-911-carrera-coupe-53/"
+  },
   {
    "at": "2026-12-16T05:58:03Z",
    "kind": "sale",
@@ -276,114 +390,6 @@
    "kind": "sale",
    "title": "10k-Mile 2020 Audi R8 V10 Spyder",
    "ref": "https://bringatrailer.com/listing/2020-audi-r8-v10-spyder-2/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "1987 Jeep Grand Wagoneer",
-   "ref": "https://bringatrailer.com/listing/1987-jeep-grand-wagoneer-152/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "2011 Audi A4 2.0T Premium Plus 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2011-audi-a4-30/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "22k-Mile 2015 Volkswagen Passat 1.8T SE",
-   "ref": "https://bringatrailer.com/listing/2015-volkswagen-passat-5/"
-  },
-  {
-   "at": "2026-12-11T23:21:21Z",
-   "kind": "sale",
-   "title": "Subaru-Powered 1973 Volkswagen Type 2 Westfalia Campmobile",
-   "ref": "https://bringatrailer.com/listing/1973-volkswagen-camper-t2-bay-window-4/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "1994 Toyota Camry LE Coupe",
-   "ref": "https://bringatrailer.com/listing/1994-toyota-camry-12/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "29k-Mile 1992 Mazda MX-5 Miata 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1992-mazda-mx-5-miata-166/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "2017 Porsche Cayenne Platinum Edition",
-   "ref": "https://bringatrailer.com/listing/2017-porsche-cayenne-21/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "69-Mile 2023 Nissan Z Performance 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2023-nissan-z-30/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "1997 BMW M3 Sedan 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1997-bmw-m3-344/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "1972 Toyota Land Cruiser FJ40",
-   "ref": "https://bringatrailer.com/listing/1972-toyota-land-cruiser-fj40-172/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "LS1-Powered 1985 Pontiac Firebird Trans Am KITT Tribute",
-   "ref": "https://bringatrailer.com/listing/1985-pontiac-firebird-trans-am-16/"
-  },
-  {
-   "at": "2026-12-11T05:50:48Z",
-   "kind": "sale",
-   "title": "2021 Land Rover Range Rover Autobiography Fifty P525",
-   "ref": "https://bringatrailer.com/listing/2021-land-rover-range-rover-p525-autobiography-fifty-edition/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "2007 Maserati Quattroporte Sport GT",
-   "ref": "https://bringatrailer.com/listing/2007-maserati-quattroporte-sport-gt-12/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "128-Mile 2024 Chevrolet Corvette E-Ray Convertible 3LZ ZER",
-   "ref": "https://bringatrailer.com/listing/2024-chevrolet-corvette-e-ray-29/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "2013 Land Rover Range Rover Supercharged",
-   "ref": "https://bringatrailer.com/listing/2013-land-rover-range-rover-24/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "2010 Land Rover Range Rover HSE",
-   "ref": "https://bringatrailer.com/listing/2010-land-rover-range-rover-113/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "1993 Porsche 911 RS America",
-   "ref": "https://bringatrailer.com/listing/1993-porsche-911-rs-america-79/"
-  },
-  {
-   "at": "2026-12-10T09:30:13Z",
-   "kind": "sale",
-   "title": "1978 Volkswagen Super Beetle Convertible",
-   "ref": "https://bringatrailer.com/listing/1978-volkswagen-super-beetle-convertible-63/"
   }
  ]
 }
