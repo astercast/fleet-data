@@ -1,6 +1,63 @@
 {
  "changes": [
   {
+   "id": "fb-meta-shares-early-holiday-shopping-data-from-ado-99f9a6",
+   "platform": "facebook",
+   "title": "Meta shares early holiday shopping data from Adobe Analytics",
+   "summary": "<p>For the five-day Black Friday-to-Cyber Monday period, U.S. online spending rose nearly 10%, with a 91% increase in artificial intelligence retail traffic on Cyber Monday.</p> <p>&nbsp;</p>",
+   "detected_at": "2026-12-17T12:55:16Z",
+   "announced_at": "2026-12-17T02:21:08Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/meta-shares-early-holiday-shopping-data-from-adobe-analytics/886127/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "fb-meta-faces-more-fines-and-lawsuits-over-ads-and-9f70b1",
+   "platform": "facebook",
+   "title": "Meta faces more fines and lawsuits over ads and AI",
+   "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/_F9K7808g-egAJKt4BktdI9h92MmalSfxjmoYu3HMRM/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8ySDNZQlJBLmpwZw==.webp\"/></div></figure><p>France and Italy levied fines totaling more than $1 billion over advertising and artificial intelligence abuse, respectively.</p>",
+   "detected_at": "2026-12-17T12:55:16Z",
+   "announced_at": "2026-12-17T02:15:57Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/"
+    }
+   ],
+   "category": "legal",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "fb-meta-implements-teen-restrictions-in-the-u-s-ec2543",
+   "platform": "facebook",
+   "title": "Meta implements teen restrictions in the U.S.",
+   "summary": "<p>The company agreed to limit usage for teens under age 18 as part of a landmark $18 billion lawsuit settlement.</p>",
+   "detected_at": "2026-12-17T12:55:16Z",
+   "announced_at": "2026-12-16T19:44:11Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/meta-implements-teen-restrictions-in-the-us/886121/"
+    }
+   ],
+   "category": "legal",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "yt-sports-betting-and-social-shopping-are-keeping-g-0a0509",
    "platform": "youtube",
    "title": "Sports betting and social shopping are keeping Gen Z down, Dave Ramsey says",
@@ -2836,7 +2893,7 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-17T00:01:30Z",
+ "generated_at": "2026-12-17T12:55:16Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
  "updated": "2026-12-17",
  "version": "1.7.0"
