@@ -1,7 +1,27 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-18T17:43:05Z",
+ "generated_at": "2026-12-18T21:54:44Z",
  "items": [
+  {
+   "id": "hf-jediknight813/Genesis-Preview-1218",
+   "at": "2026-12-18T19:56:06Z",
+   "model": "jediknight813/Genesis-Preview-1218",
+   "title": "New text-to-video model listed on Hugging Face: jediknight813/Genesis-Preview-1218",
+   "url": "https://huggingface.co/jediknight813/Genesis-Preview-1218",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "gh-comfyui-v0.49.3",
+   "at": "2026-12-18T19:03:43Z",
+   "model": "comfyui",
+   "title": "comfyui release: v0.49.3",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
+   "kind": "release",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-ToRealU/MultiLive",
    "at": "2026-12-18T16:20:59Z",
@@ -1478,26 +1498,6 @@
    "model": "Grok Imagine Video 1.5",
    "title": "Grok Imagine Video 1.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://venice.ai/models/grok-imagine-1-5-lite",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Marketing Studio video-2026-12-16",
-   "at": "2026-12-16T05:53:05+00:00",
-   "model": "Marketing Studio video",
-   "title": "Marketing Studio video: source pages changed - queued for human review",
-   "url": "https://higgsfield.ai/pricing",
-   "kind": "source-change",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Pika 2.5-2026-12-16",
-   "at": "2026-12-16T05:53:00+00:00",
-   "model": "Pika 2.5",
-   "title": "Pika 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://alphasignal.ai/news/pika-rebuilds-into-a-full-creative-studio-routing-across-seven-ai-tools",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"

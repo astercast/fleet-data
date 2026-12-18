@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-18T17:43:05Z",
+ "generated_at": "2026-12-18T21:54:44Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-18T17:43:05Z",
+ "last_data_change_at": "2026-12-18T21:54:44Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 560,
-   "checked_at": "2026-12-18T17:43:02Z",
-   "last_ok_at": "2026-12-18T17:43:02Z",
+   "checked_at": "2026-12-18T21:54:42Z",
+   "last_ok_at": "2026-12-18T21:54:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-18T17:43:05Z",
-   "last_ok_at": "2026-12-18T17:43:05Z",
+   "checked_at": "2026-12-18T21:54:44Z",
+   "last_ok_at": "2026-12-18T21:54:44Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-18T17:43:01Z",
-   "last_ok_at": "2026-12-18T17:43:01Z",
+   "checked_at": "2026-12-18T21:54:42Z",
+   "last_ok_at": "2026-12-18T21:54:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-18T17:43:02Z",
-   "last_ok_at": "2026-12-18T17:43:02Z",
+   "checked_at": "2026-12-18T21:54:42Z",
+   "last_ok_at": "2026-12-18T21:54:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,25 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-18T17:43:01Z",
-   "last_ok_at": "2026-12-18T17:43:01Z",
+   "checked_at": "2026-12-18T21:54:41Z",
+   "last_ok_at": "2026-12-18T21:54:41Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-18T21:54:44Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: jediknight813/Genesis-Preview-1218",
+   "ref": "https://huggingface.co/jediknight813/Genesis-Preview-1218"
+  },
+  {
+   "at": "2026-12-18T21:54:44Z",
+   "kind": "release",
+   "title": "comfyui release: v0.49.3",
+   "ref": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3"
+  },
   {
    "at": "2026-12-18T17:43:05Z",
    "kind": "new-model",
@@ -411,18 +423,6 @@
    "kind": "price-signal",
    "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash"
-  },
-  {
-   "at": "2026-12-18T00:27:42Z",
-   "kind": "price-signal",
-   "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
-  },
-  {
-   "at": "2026-12-18T00:27:42Z",
-   "kind": "price-signal",
-   "title": "GPT Image 2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/"
   }
  ]
 }

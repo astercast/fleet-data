@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-18T17:46:16Z",
+ "generated_at": "2026-12-18T21:57:13Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-18T09:30:21Z",
+ "last_data_change_at": "2026-12-18T21:57:13Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-18T17:46:15Z",
-   "last_ok_at": "2026-12-18T17:46:15Z",
+   "items": 108,
+   "checked_at": "2026-12-18T21:57:13Z",
+   "last_ok_at": "2026-12-18T21:57:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,116 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12490,
-   "checked_at": "2026-12-18T17:46:16Z",
-   "last_ok_at": "2026-12-18T17:46:16Z",
+   "items": 12491,
+   "checked_at": "2026-12-18T21:57:13Z",
+   "last_ok_at": "2026-12-18T21:57:13Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "2013 Porsche Cayenne S",
+   "ref": "https://bringatrailer.com/listing/2013-porsche-cayenne-s-27/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "2018 BMW X5 xDrive35d M Sport",
+   "ref": "https://bringatrailer.com/listing/2018-bmw-x5-xdrive35d-14/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "2004 Porsche 911 Carrera 4S Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2004-porsche-911-carrera-4s-coupe-53/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "Fuel-Injected 1971 Volkswagen Type 2 Westfalia",
+   "ref": "https://bringatrailer.com/listing/1971-volkswagen-bus-t2-bay-window-15/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "1991 Toyota Supra Turbo 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1991-toyota-supra-60/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "35k-Mile, Redline Red 2007 Porsche 911 Turbo Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2007-porsche-911-turbo-coupe-236-2/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "8k-Mile 2016 Dodge Viper SRT ACR",
+   "ref": "https://bringatrailer.com/listing/2016-dodge-viper-srt-acr-coupe-17/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "23k-Mile 2002 Porsche 911 GT2",
+   "ref": "https://bringatrailer.com/listing/2002-porsche-911-gt2-54/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "19k-Mile 2014 Chevrolet Corvette Stingray Convertible Z51 2LT",
+   "ref": "https://bringatrailer.com/listing/2014-chevrolet-corvette-stingray-convertible-67/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "Supercharged, 33k-Mile 2004 Chevrolet Corvette Z06",
+   "ref": "https://bringatrailer.com/listing/2004-chevrolet-corvette-z06-221/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "1972 Chevrolet Corvette Coupe 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1972-chevrolet-corvette-coupe-124/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "2000 Dodge Viper RT/10",
+   "ref": "https://bringatrailer.com/listing/2000-dodge-viper-rt-10-35/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "2014 Porsche Cayenne Turbo S",
+   "ref": "https://bringatrailer.com/listing/2014-porsche-cayenne-turbo-s-86/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "1992 Honda Accord LX Sedan",
+   "ref": "https://bringatrailer.com/listing/1992-honda-accord-38/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "2011 Porsche 911 Targa 4S",
+   "ref": "https://bringatrailer.com/listing/2011-porsche-911-targa-4s-5/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "8k-Mile 2010 Dodge Challenger SRT8",
+   "ref": "https://bringatrailer.com/listing/2010-dodge-challenger-srt8-40/"
+  },
+  {
+   "at": "2026-12-18T21:57:13Z",
+   "kind": "sale",
+   "title": "17k-Mile 1991 GMC Syclone",
+   "ref": "https://bringatrailer.com/listing/1991-gmc-syclone-135/"
+  },
   {
    "at": "2026-12-18T09:30:21Z",
    "kind": "sale",
@@ -244,12 +346,6 @@
   {
    "at": "2026-12-17T00:03:49Z",
    "kind": "sale",
-   "title": "2013 Porsche Cayenne S",
-   "ref": "https://bringatrailer.com/listing/2013-porsche-cayenne-s-26/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
    "title": "2013 Porsche 911 Carrera Coupe",
    "ref": "https://bringatrailer.com/listing/2013-porsche-911-carrera-coupe-53/"
   },
@@ -288,108 +384,6 @@
    "kind": "sale",
    "title": "39k-Mile 1990 Chevrolet Corvette Convertible",
    "ref": "https://bringatrailer.com/listing/1990-chevrolet-corvette-convertible-42/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "3,700-Mile 2003 Porsche 911 Carrera 4S Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2003-porsche-911-carrera-4s-coupe-77-2/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "2004 Land Rover Discovery II Westminster",
-   "ref": "https://bringatrailer.com/listing/2004-land-rover-discovery-ii-173/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "2013 Dodge Challenger R/T Classic",
-   "ref": "https://bringatrailer.com/listing/2013-dodge-challenger-r-t-classic-7/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "Single-Family-Owned 1995 Porsche 911 Carrera Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1995-porsche-911-carrera-coupe-162/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "2023 Chevrolet Corvette Stingray Convertible 3LT Z51",
-   "ref": "https://bringatrailer.com/listing/2023-chevrolet-corvette-stingray-convertible-134/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "18k-Mile, Carbon Steel Gray Metallic 2018 Porsche 911 GT3",
-   "ref": "https://bringatrailer.com/listing/2018-porsche-911-gt3-212/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "2001 Honda Accord LX V6 Sedan",
-   "ref": "https://bringatrailer.com/listing/2001-honda-accord-11/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "2014 Cadillac Escalade Premium AWD",
-   "ref": "https://bringatrailer.com/listing/2014-cadillac-escalade-9/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "1961 Austin-Healey Bugeye Sprite Project",
-   "ref": "https://bringatrailer.com/listing/1961-austin-healey-bugeye-sprite-14/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "2026 Tesla Cybertruck Premium AWD",
-   "ref": "https://bringatrailer.com/listing/2026-tesla-cybertruck-awd-2/"
-  },
-  {
-   "at": "2026-12-15T12:05:36Z",
-   "kind": "sale",
-   "title": "1968 MG MGB Roadster",
-   "ref": "https://bringatrailer.com/listing/1968-mg-mgb-roadster-17/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "27-Years-Owned 1998 Porsche 911 Carrera S Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/1998-porsche-911-carrera-s-coupe-111/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "19k-Mile 1981 DeLorean DMC-12 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1981-delorean-dmc-12-208/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "440-Powered 1972 Dodge Challenger Rallye 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1972-dodge-challenger-rallye-4/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "Fuel-Injected 1973 Ford Bronco 302",
-   "ref": "https://bringatrailer.com/listing/1973-ford-bronco-351/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "40k-Mile 2001 Porsche 911 Carrera Cabriolet 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2001-porsche-911-carrera-cabriolet-154/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "46k-Mile 2002 Porsche 911 Carrera 4 Cabriolet 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-4-cabriolet-78/"
   }
  ]
 }
