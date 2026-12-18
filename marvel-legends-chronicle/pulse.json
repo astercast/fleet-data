@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-17T11:14:49Z",
+ "generated_at": "2026-12-18T10:47:02Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-17T11:14:45Z",
+ "last_data_change_at": "2026-12-18T10:46:58Z",
  "sources": [
   {
    "id": "cmdstore",
    "label": "CMDStore catalog",
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
-   "items": 50,
-   "checked_at": "2026-12-17T11:14:45Z",
-   "last_ok_at": "2026-12-17T11:14:45Z",
+   "items": 57,
+   "checked_at": "2026-12-18T10:46:58Z",
+   "last_ok_at": "2026-12-18T10:46:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-17T11:14:49Z",
-   "last_ok_at": "2026-12-17T11:14:49Z",
+   "checked_at": "2026-12-18T10:47:02Z",
+   "last_ok_at": "2026-12-18T10:47:02Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-17T11:14:49Z",
-   "last_ok_at": "2026-12-17T11:14:49Z",
+   "checked_at": "2026-12-18T10:47:02Z",
+   "last_ok_at": "2026-12-18T10:47:02Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,14 +45,110 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 57,
-   "checked_at": "2026-12-17T11:14:49Z",
-   "last_ok_at": "2026-12-17T11:14:49Z",
+   "items": 59,
+   "checked_at": "2026-12-18T10:47:02Z",
+   "last_ok_at": "2026-12-18T10:47:02Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Set of 6 (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-set-of-6-g38615l00"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Hepzibah (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-hepzibah-5010996465122"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Mesmero (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-mesmero-5010996465115"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Exodus (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-exodus-5010996465092"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Storm (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-storm-5010996465108"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Cyclops (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-cyclops-5010996465085"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Retro 6 Inch Action Figure X-Men Wave 3 - Wolverine (Team X) (Pre-Order Ships April 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-retro-x-men-wave-3-wolverine-team-x-5010996465078"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Avengers Doomsday 6 Inch Action Figure 2-Pack Exclusive - Mister Fantastic & H.E.R.B.I.E. (Pre-Order Ships Jan. 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-avengers-doomsday-2-pack-exclusive-mister-fantastic-h-e-r-b-i-e-5010996424990"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Avengers Doomsday 6 Inch Action Figure 2-Pack Exclusive - Invisible Woman & Human Torch (Pre-Order Ships Jan. 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-avengers-doomsday-2-pack-exclusive-invisible-woman-human-torch-5010996428431"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Spider-Man Brand New Day 6 Inch Action Figure Exclusive - Boomerang (Pre-Order Ships Jan. 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-spider-man-brand-new-day-exclusive-boomerang-5010996411150"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Avengers Doomsday 6 Inch Action Figure Deluxe Exclusive - The Thing (Pre-Order Ships Jan. 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-avengers-doomsday-deluxe-exclusive-the-thing-5010996411136"
+  },
+  {
+   "at": "2026-12-18T10:46:58Z",
+   "kind": "catalog",
+   "title": "CMDStore: Marvel Legends Secret Wars 6 Inch Action Figure Exclusive - Doctor Doom (Pre-Order Ships Jan. 2027)",
+   "ref": "https://cmdstore.com/products/marvel-legends-secret-wars-exclusive-doctor-doom-5010996411112"
+  },
+  {
+   "at": "2026-12-18T10:47:02Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends X-Force Rictor, Domino, Cannonball 3 Pack Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-x-force-rictor-domino-cannonball-3-pack-action-figure"
+  },
+  {
+   "at": "2026-12-18T10:47:02Z",
+   "kind": "catalog",
+   "title": "ToyArena: Marvel Legends Astonishing X-Men Cyclops and Wolverine 2 Pack Action Figure",
+   "ref": "https://toyarena.com/products/marvel-legends-astonishing-x-men-cyclops-and-wolverine-2-pack-action-figure"
+  },
+  {
+   "at": "2026-12-18T10:47:02Z",
+   "kind": "story",
+   "title": "New X-Men-themed Marvel Legends Series Retro Cardback releases unveiled by Hasbro - Flickering Myth",
+   "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObGtYaEJDNnEtdGdGcjBCOFBCZlRzRHBZRVRFbjNLcGw1Mm02QU5lVnBwQXNOeGd0Z0poVzFTUVE0R3U0cTh4cDB2emU3SVlQbEtwZ05ZNjJtT1hJcTFXNTVTYW0zM1FhdEFrcTZpa2FsZ2R4ZTRQcHpEdVJGdEVYTU5NN053WlZoTFN0NU9WUWdkcHFObjlsakhyaXgxOHJRS1M1dVNra0NQdVllRGhXNjAtWQ?oc=5"
+  },
+  {
+   "at": "2026-12-18T10:47:02Z",
+   "kind": "story",
+   "title": "Hasbro Unveils New #MarvelLegends Action Figures Based on Marvel Animated Series, Marvel Comics and #SDCC Exclusives - Action Figure Insider",
+   "ref": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeXpVSXAyZGtKalV6QnlmQTVxclBFbGp0VDd5cDBvLWd4ZDUtaFdieFkweXZ3eEE2bi1SbF90R0swRlY0U0xCTFIyX1FuN05YOG05RV9nS2E2RGQ0VGlEeHc3ZEpTbG1vd1lCWGs1WnJySVR1UlppVTB4VW5CdkI1YU9WRmRkTnBIQllXUjUzZkRpeHhSZ2RvZzVFNWVoQUVGZ0txdVNHaERkU0xfTExHRnNyaFZDLWtCbTRDQ0trYlNqRDZ4UWxpd004eGNzN3d6dUZOMTNnc3VSbXlfWDVVbVJRNUk?oc=5"
+  },
   {
    "at": "2026-12-17T11:14:45Z",
    "kind": "catalog",
@@ -316,102 +412,6 @@
    "kind": "story",
    "title": "Dark Phoenix and The Blob Marvel Legends Series figures unveiled by Hasbro - Flickering Myth",
    "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RybDRVU29Sa0ZWMkR0a3JQRllPT0NUemtjMl9PYjBrME11YVZSNnpUS0JUdGFHRi1PaWxfNHY5M1VOUXBtSkhWUURhbmtjMlVpZFRIRkZZRTdwWG1hYWdkeG9adVRYU3l3RFN4QUJHNXRTNUNWNXdaQ3J5V2tOTXN6OWs5VGlCdUt6c21SQVIzejlINTVfdjN2aDFEWGZ5QnlJekZEeThTa2otUmQ3Q3d0MA?oc=5"
-  },
-  {
-   "at": "2026-12-07T16:12:28Z",
-   "kind": "story",
-   "title": "New Transformers, G.I. Joe, Marvel, and Star Wars among Hasbro CCXP Brazil 2026 reveals - Comics Beat",
-   "ref": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IanVEVjB3czh6RGZPVjJITHZHZ1Vka0RNM0pMM05tRjU4QzVPM21Odzh3WFktUUt0TU9MMVNRZ3g0WUxZMHNnNEVCenIzWVBaWWFWM0xTVWduRGRBVkFveE42NE1oOEk?oc=5"
-  },
-  {
-   "at": "2026-12-07T16:12:28Z",
-   "kind": "story",
-   "title": "Marvel Legends Maximum Series SYMBIOTE SPIDER MAN Deluxe Comic Figure Review - YouTube",
-   "ref": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JTTBWRVRVb0RYR0I5alJKWllwMGVLbTNqeWtQb0NhSVVVbVo3SWUwamMwcW5uQ29XSldvWm8zUHdiUQ?oc=5"
-  },
-  {
-   "at": "2026-12-06T13:55:10Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Gamerverse Wolverine Vs. Psylocke Action Figure Set",
-   "ref": "https://toyarena.com/products/marvel-legends-gamerverse-wolverine-vs-psylocke-action-figure-set"
-  },
-  {
-   "at": "2026-12-05T13:43:28Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Vintage Retro Series Smythe Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-vintage-retro-series-smythe-action-figure"
-  },
-  {
-   "at": "2026-12-05T13:43:28Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Comic #12 Micronauts Acroyear Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-comic-12-micronauts-acroyear-action-figure"
-  },
-  {
-   "at": "2026-12-05T13:43:28Z",
-   "kind": "catalog",
-   "title": "ToyArena: Marvel Legends Avengers Doomsday Doctor Doom Action Figure",
-   "ref": "https://toyarena.com/products/marvel-legends-avengers-doomsday-doctor-doom-action-figure"
-  },
-  {
-   "at": "2026-12-05T13:43:29Z",
-   "kind": "story",
-   "title": "X-Men '97 and Wolverine Highlight Hasbro's Newest Marvel Legends Line - Comic Book Resources",
-   "ref": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OWHFxTTdEbC1LVmszQ010RFFTYjM0bDFZbFUtUVVCSHlXOGh5Y2loRVhwN0ktRUNHa1FDUnpOcHJNVHVXSHhsZDFmN3huYW1oTWt6OExOaGRVSFBTcW5kMGljNEo3SHNpenhtYURB?oc=5"
-  },
-  {
-   "at": "2026-12-05T13:43:29Z",
-   "kind": "story",
-   "title": "Check out the Hasbro CCXP 2026 reveals – GI Joe, Marvel Legends and more - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByYllwMEhHZGdnYzhwdWlBLVR1eGNzUS1Wck42d1JKUzBJV19BdVdtdHo2Q0h5YXNaU210d2hqbm9sazNlWk15VjRvN3FiRkRPckZZazJJTzZlSmRWOVdLZG5Mdnc4R3BsM3hSbUJITTB4a2taZEJhZTB3czJ6N0U?oc=5"
-  },
-  {
-   "at": "2026-12-05T13:43:29Z",
-   "kind": "story",
-   "title": "Daredevil Confirmed for 2027 Return in Secret Wars Marvel Legends Series - FandomWire",
-   "ref": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUVJqT1d6WVY3dGwtYXlOa18yX1YtcFBzRFo5Ym12ZURraDFNUEVUUWlSdGxXdGRIeEtGcUVtSHdfNEEtZmNBWFZONlFrVjMydXlKUm53XzJYcjdQcW8zaWJxMlVTSjQ3MEEwcFBjcFZZQmdqT0JUV2ZtRUl3N2NTZ1JPN0pYX1k?oc=5"
-  },
-  {
-   "at": "2026-12-04T05:33:20Z",
-   "kind": "story",
-   "title": "Marvel Legends Professor Hulk review (2026) - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yUlJsT2liaExBc25BbDlVY0tOckZQVWd5dmdMSk1PZU1VdEsxRm5IWXJYSU94UEdvV1ppc0tnYWd4OHU4cXdoSl9pRnJ4SnBjUGxfTjJ4RDZONThJb1A5dGpJY2VEUW5oSlNQQ29ZN0VxTWNTZXBIVGROQ254dDA?oc=5"
-  },
-  {
-   "at": "2026-12-01T23:07:20Z",
-   "kind": "story",
-   "title": "MARVEL LEGENDS: X-Factor Enters the Chat - Comic Watch",
-   "ref": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa3FjMk5HNTc3NUJ1SEoyQndFaTJfRmRCRlF2S0lNbUhLNlh2NFZuZ2cwOGd6UFI4YUVJWTVJQTVTVlNOLWlsWXR3UWpyamkyUl9fMFpMS2hhcjJoY1VfVTFGQmRPYS1PNUF0Qld2ajh6RGEzODlacy1iMXdrbDRmclFR?oc=5"
-  },
-  {
-   "at": "2026-12-01T23:07:20Z",
-   "kind": "story",
-   "title": "Review of the Domino action figure from the Marvel Legends Series by Hasbro - YouTube",
-   "ref": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45Yy1FUGNDd0RUdjFIRFY5Vzl0VWRSenRzUEtxb3JqNmNRRFowOEtwdHB6YjdscmhiWWQ5SnNOOWlORlI5VGM3S2F5Q3FpUW9vZzRuSFU1dHkzSXZM?oc=5"
-  },
-  {
-   "at": "2026-12-01T23:07:20Z",
-   "kind": "story",
-   "title": "Custom Captain America and US Agent Marvel Legends style figure showcase! - YouTube",
-   "ref": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LM0VVUHM1Q3djQUNnOU80WlV0SmZrOHNhRjVVZEJpdmt1VG1Dc0xTVUdrd1FNUllwNW5LSGlDWFVjYUxzWnpOdERoUmV6d1BzMGZ3WnFaVUt4MXFt?oc=5"
-  },
-  {
-   "at": "2026-11-29T13:44:53Z",
-   "kind": "story",
-   "title": "Marvel Legends Series Cyber Monday Deals launch on Amazon - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWhpMWxGTXEyZ3IzLXkzdjhVTlFvRFA0RjdUeFJhXy1MXzQ3aUV1em9QXzZxbzQxbjVNTWRXc1RrS29yd1JMUDlhQzFKbDJvVWduNjR1SkFLZDE5UTd3QmF5RDRzbFp0dWcyVy04c3JWRnZMSlZ4alJHOTNuV0RhQUlhRDM4SEtkMlFTbTBCTlg2TFU?oc=5"
-  },
-  {
-   "at": "2026-11-29T13:44:53Z",
-   "kind": "story",
-   "title": "Avengers, Assemble! These Black Friday Marvel Deals Are Going Fast - Men's Journal",
-   "ref": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQk5VSmJZMWxkOVJ0VS1GTjV4d2w0b2tJcko4RUswcjdLMmtTY1JCeWpDdUtSQXR0Y0FaQU0yejNKRlAtQkgxUDZJQUx5UUlaNGtMY21xanZEd2F5UUxOVXppZlY2cl92ZHhNaXB6YmthTHBUU0RIRHZxVU05UWFWLWJsaUpHSmhMOVlZQnFESQ?oc=5"
-  },
-  {
-   "at": "2026-11-29T13:44:53Z",
-   "kind": "story",
-   "title": "Star Wars: The Black Series Cyber Monday Deals launch on Amazon - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNG9rWk5JbUhJdjJhTl9tbnBIN0ozQ2laOC1YekcwQXZGNm92eFJuOFpoVnhVSGlZOWhFaWl3WVEtOUQxb3VpWHhlQWJ3ckVmUE9xS2dRMUVfRVU5OFpwVVhZdjlhRmRJMWh4eXJwVVk1MGNmWnBwSS1hcTg3clA5VUUwUXY0ZDB2QTJDSThpRG1vWG9wYXlyTkh3?oc=5"
   }
  ]
 }

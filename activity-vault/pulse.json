@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-17T11:15:47Z",
+ "generated_at": "2026-12-18T10:48:00Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-17T11:14:53Z",
+ "last_data_change_at": "2026-12-18T10:47:05Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-17T11:15:47Z",
-   "last_ok_at": "2026-12-17T11:15:47Z",
+   "checked_at": "2026-12-18T10:48:00Z",
+   "last_ok_at": "2026-12-18T10:48:00Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-17T11:14:53Z",
-   "last_ok_at": "2026-12-17T11:14:53Z",
+   "checked_at": "2026-12-18T10:47:07Z",
+   "last_ok_at": "2026-12-18T10:47:07Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-17T11:14:51Z",
-   "last_ok_at": "2026-12-17T11:14:51Z",
+   "checked_at": "2026-12-18T10:47:05Z",
+   "last_ok_at": "2026-12-18T10:47:05Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-17T11:14:53Z",
-   "last_ok_at": "2026-12-17T11:14:53Z",
+   "checked_at": "2026-12-18T10:47:06Z",
+   "last_ok_at": "2026-12-18T10:47:06Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-17T11:14:52Z",
-   "last_ok_at": "2026-12-17T11:14:52Z",
+   "checked_at": "2026-12-18T10:47:05Z",
+   "last_ok_at": "2026-12-18T10:47:05Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-17T11:14:52Z",
-   "last_ok_at": "2026-12-17T11:14:52Z",
+   "checked_at": "2026-12-18T10:47:05Z",
+   "last_ok_at": "2026-12-18T10:47:05Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,49 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-17T11:14:50Z",
-   "last_ok_at": "2026-12-17T11:14:50Z",
+   "checked_at": "2026-12-18T10:47:04Z",
+   "last_ok_at": "2026-12-18T10:47:04Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-18T10:47:05Z",
+   "kind": "post",
+   "title": "Snowman Craft from Tin Cans! Great Winter Craft!",
+   "ref": "https://handsonaswegrow.com/snowman-craft-from-tin-cans/"
+  },
+  {
+   "at": "2026-12-18T10:47:06Z",
+   "kind": "post",
+   "title": "Homemade Candy Cane Slime",
+   "ref": "https://kidsactivitiesblog.com/155776/candy-cane-slime-recipe/"
+  },
+  {
+   "at": "2026-12-18T10:47:06Z",
+   "kind": "post",
+   "title": "Festive Castanets Craft for Kids",
+   "ref": "https://kidsactivitiesblog.com/285650/castanets-craft/"
+  },
+  {
+   "at": "2026-12-18T10:47:06Z",
+   "kind": "post",
+   "title": "Homemade Ranch Dressing Recipe",
+   "ref": "https://kidsactivitiesblog.com/179688/homemade-ranch-dressing-recipe/"
+  },
+  {
+   "at": "2026-12-18T10:47:06Z",
+   "kind": "post",
+   "title": "Printable 3D Paper Star Template",
+   "ref": "https://kidsactivitiesblog.com/281246/3d-paper-star-template/"
+  },
+  {
+   "at": "2026-12-18T10:47:06Z",
+   "kind": "post",
+   "title": "Game Reality Review: Fromage (2024)",
+   "ref": "https://kidsactivitiesblog.com/311160/game-reality-review-fromage-2024/"
+  },
   {
    "at": "2026-12-17T11:14:53Z",
    "kind": "post",
@@ -409,42 +445,6 @@
    "kind": "post",
    "title": "Elf Sized Printable Elf on the Shelf Baking Set Christmas Set",
    "ref": "https://kidsactivitiesblog.com/114560/elf-shelf-baking-set/"
-  },
-  {
-   "at": "2026-12-07T16:12:33Z",
-   "kind": "post",
-   "title": "25 Simple Cookie Recipes (3 Ingredients or Less)",
-   "ref": "https://kidsactivitiesblog.com/79677/3-ingredients-cookies/"
-  },
-  {
-   "at": "2026-12-07T16:12:33Z",
-   "kind": "post",
-   "title": "20+ Easy Christmas Ornament Crafts for Kids to Make",
-   "ref": "https://kidsactivitiesblog.com/21912/easy-ornament-crafts/"
-  },
-  {
-   "at": "2026-12-07T16:12:33Z",
-   "kind": "post",
-   "title": "Jellyfish Activities For Preschoolers",
-   "ref": "https://kidsactivitiesblog.com/212497/jellyfish-activities-for-preschoolers/"
-  },
-  {
-   "at": "2026-12-06T13:55:46Z",
-   "kind": "post",
-   "title": "Build a Snowflake with Marshmallows and Toothpicks: Winter STEM Challenge",
-   "ref": "https://teachbesideme.com/marshmallow-toothpick-snowflakes/"
-  },
-  {
-   "at": "2026-12-05T13:43:33Z",
-   "kind": "post",
-   "title": "Candy Cane Activities for Kids",
-   "ref": "https://littlebinsforlittlehands.com/christmas-candy-stem-challenge-structure/"
-  },
-  {
-   "at": "2026-12-05T13:43:33Z",
-   "kind": "post",
-   "title": "Printable Hanukkah Activities for Kids",
-   "ref": "https://littlebinsforlittlehands.com/hanukkah-activities/"
   }
  ]
 }
