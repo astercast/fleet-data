@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-17T19:47:34Z",
+ "generated_at": "2026-12-18T00:31:54Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "8.5 h old, limit 50 h"
+     "13.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -80,8 +80,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.5,
-   "changed_age_h": 8.5,
+   "data_age_h": 13.3,
+   "changed_age_h": 13.3,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "8.5 h old, limit 50 h"
+     "13.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -136,7 +136,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.5,
+   "data_age_h": 13.3,
    "changed_age_h": null,
    "sources": [
     {
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 143,
+     "fails": 144,
      "items": 0
     },
     {
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 143,
+     "fails": 144,
      "items": 0
     },
     {
@@ -340,19 +340,19 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 143,
+     "fails": 144,
      "items": 0
     },
     {
      "id": "lane-wiki",
      "ok": true,
      "fails": 0,
-     "items": 15
+     "items": 0
     },
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 143,
+     "fails": 144,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "8.5 h old, limit 50 h"
+     "13.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -385,8 +385,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.5,
-   "changed_age_h": 8.5,
+   "data_age_h": 13.3,
+   "changed_age_h": 13.3,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "8.5 h old, limit 50 h"
+     "13.3 h old, limit 50 h"
     ],
     [
      "sources",
@@ -454,7 +454,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.5,
+   "data_age_h": 13.3,
    "changed_age_h": null,
    "sources": [
     {
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 19.7,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "liquipedia",
@@ -595,7 +595,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 37.8,
+   "changed_age_h": 42.6,
    "sources": [
     {
      "id": "store",
