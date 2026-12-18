@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-18T00:30:28Z",
+ "generated_at": "2026-12-18T09:30:21Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-18T00:30:28Z",
+ "last_data_change_at": "2026-12-18T09:30:21Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 72,
-   "checked_at": "2026-12-18T00:30:28Z",
-   "last_ok_at": "2026-12-18T00:30:28Z",
+   "items": 36,
+   "checked_at": "2026-12-18T09:30:21Z",
+   "last_ok_at": "2026-12-18T09:30:21Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,19 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12487,
-   "checked_at": "2026-12-18T00:30:28Z",
-   "last_ok_at": "2026-12-18T00:30:28Z",
+   "checked_at": "2026-12-18T09:30:21Z",
+   "last_ok_at": "2026-12-18T09:30:21Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-18T09:30:21Z",
+   "kind": "sale",
+   "title": "2017 Jeep Wrangler Unlimited Sahara",
+   "ref": "https://bringatrailer.com/listing/2017-jeep-wrangler-unlimited-110/"
+  },
   {
    "at": "2026-12-18T00:30:28Z",
    "kind": "sale",
@@ -384,12 +390,6 @@
    "kind": "sale",
    "title": "46k-Mile 2002 Porsche 911 Carrera 4 Cabriolet 6-Speed",
    "ref": "https://bringatrailer.com/listing/2002-porsche-911-carrera-4-cabriolet-78/"
-  },
-  {
-   "at": "2026-12-14T13:57:12Z",
-   "kind": "sale",
-   "title": "2005 GMC Yukon SLT 4×4",
-   "ref": "https://bringatrailer.com/listing/2005-gmc-yukon-22/"
   }
  ]
 }

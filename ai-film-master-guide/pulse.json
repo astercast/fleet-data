@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-18T00:27:42Z",
+ "generated_at": "2026-12-18T09:28:15Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-18T00:27:42Z",
+ "last_data_change_at": "2026-12-18T09:28:15Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
-   "items": 540,
-   "checked_at": "2026-12-18T00:27:40Z",
-   "last_ok_at": "2026-12-18T00:27:40Z",
+   "items": 560,
+   "checked_at": "2026-12-18T09:28:12Z",
+   "last_ok_at": "2026-12-18T09:28:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-18T00:27:42Z",
-   "last_ok_at": "2026-12-18T00:27:42Z",
+   "checked_at": "2026-12-18T09:28:15Z",
+   "last_ok_at": "2026-12-18T09:28:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-18T00:27:39Z",
-   "last_ok_at": "2026-12-18T00:27:39Z",
+   "checked_at": "2026-12-18T09:28:12Z",
+   "last_ok_at": "2026-12-18T09:28:12Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-18T00:27:40Z",
-   "last_ok_at": "2026-12-18T00:27:40Z",
+   "checked_at": "2026-12-18T09:28:13Z",
+   "last_ok_at": "2026-12-18T09:28:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,157 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-18T00:27:39Z",
-   "last_ok_at": "2026-12-18T00:27:39Z",
+   "checked_at": "2026-12-18T09:28:12Z",
+   "last_ok_at": "2026-12-18T09:28:12Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Florbian/Wan2.2-T2V-A14B-bf16-Diffusers",
+   "ref": "https://huggingface.co/Florbian/Wan2.2-T2V-A14B-bf16-Diffusers"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: vanzl/DiffusionART-HunyuanVideo",
+   "ref": "https://huggingface.co/vanzl/DiffusionART-HunyuanVideo"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: j2eeprashant/bschoolCat-Video",
+   "ref": "https://huggingface.co/j2eeprashant/bschoolCat-Video"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Alex777888555/ltx2-phr00t-nsfw-v62-mlx-universal",
+   "ref": "https://huggingface.co/Alex777888555/ltx2-phr00t-nsfw-v62-mlx-universal"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+   "ref": "http://arxiv.org/abs/2612.29448v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+   "ref": "http://arxiv.org/abs/2612.29445v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models",
+   "ref": "http://arxiv.org/abs/2612.29356v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+   "ref": "http://arxiv.org/abs/2612.29305v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "ref": "http://arxiv.org/abs/2612.29238v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+   "ref": "http://arxiv.org/abs/2612.29191v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+   "ref": "http://arxiv.org/abs/2612.29141v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "ref": "http://arxiv.org/abs/2612.29130v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL",
+   "ref": "http://arxiv.org/abs/2612.28916v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+   "ref": "http://arxiv.org/abs/2612.28870v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Panode: World Exploration via Incremental Panoramic Node Generation",
+   "ref": "http://arxiv.org/abs/2612.28675v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "ref": "http://arxiv.org/abs/2612.28590v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+   "ref": "http://arxiv.org/abs/2612.28461v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models",
+   "ref": "http://arxiv.org/abs/2612.28387v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Rollout Endpoint Supervision for Image and Video Generation with Flow Matching",
+   "ref": "http://arxiv.org/abs/2612.28260v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+   "ref": "http://arxiv.org/abs/2612.28061v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: See as I Move, Move as I See: World Modeling with Human Motion",
+   "ref": "http://arxiv.org/abs/2612.28024v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention",
+   "ref": "http://arxiv.org/abs/2612.27995v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos",
+   "ref": "http://arxiv.org/abs/2612.27918v1"
+  },
+  {
+   "at": "2026-12-18T09:28:15Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Can Video Generators Simulate Strategic Behavior?",
+   "ref": "http://arxiv.org/abs/2612.27842v1"
+  },
   {
    "at": "2026-12-18T00:27:42Z",
    "kind": "price-signal",
@@ -279,42 +423,6 @@
    "kind": "price-signal",
    "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction"
-  },
-  {
-   "at": "2026-12-17T19:44:01Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: PotatoForge/Wan2.2-T2V-A14B-W4A8",
-   "ref": "https://huggingface.co/PotatoForge/Wan2.2-T2V-A14B-W4A8"
-  },
-  {
-   "at": "2026-12-17T19:44:01Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA",
-   "ref": "https://huggingface.co/Sapiensinteticos/Opsint-Anime-Opening-H3-LoRA"
-  },
-  {
-   "at": "2026-12-17T12:55:16Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Jellyman1234/sexgod-ltx-2.3-female-nudity",
-   "ref": "https://huggingface.co/Jellyman1234/sexgod-ltx-2.3-female-nudity"
-  },
-  {
-   "at": "2026-12-17T12:55:16Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Gautam6/Video",
-   "ref": "https://huggingface.co/Gautam6/Video"
-  },
-  {
-   "at": "2026-12-17T12:55:16Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: PotatoForge/wan-2.2-mini-turbo-loras",
-   "ref": "https://huggingface.co/PotatoForge/wan-2.2-mini-turbo-loras"
-  },
-  {
-   "at": "2026-12-17T12:55:16Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Goghor/MiniMax-H3-FITQ",
-   "ref": "https://huggingface.co/Goghor/MiniMax-H3-FITQ"
   }
  ]
 }
