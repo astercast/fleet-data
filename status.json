@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-19T11:58:37Z",
+ "generated_at": "2026-12-19T17:00:56Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -24,7 +24,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 0.0,
+   "changed_age_h": 5.1,
    "sources": [
     {
      "id": "arxiv",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "1.7 h old, limit 50 h"
+     "6.7 h old, limit 50 h"
     ],
     [
      "sources",
@@ -80,8 +80,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.7,
-   "changed_age_h": 1.7,
+   "data_age_h": 6.7,
+   "changed_age_h": 6.7,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "1.7 h old, limit 50 h"
+     "6.7 h old, limit 50 h"
     ],
     [
      "sources",
@@ -136,7 +136,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.7,
+   "data_age_h": 6.7,
    "changed_age_h": null,
    "sources": [
     {
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 149,
+     "fails": 150,
      "items": 0
     },
     {
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 149,
+     "fails": 150,
      "items": 0
     },
     {
@@ -340,7 +340,7 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 149,
+     "fails": 150,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 149,
+     "fails": 150,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "1.7 h old, limit 50 h"
+     "6.7 h old, limit 50 h"
     ],
     [
      "sources",
@@ -385,8 +385,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.7,
-   "changed_age_h": 1.7,
+   "data_age_h": 6.7,
+   "changed_age_h": 6.7,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "1.7 h old, limit 50 h"
+     "6.7 h old, limit 50 h"
     ],
     [
      "sources",
@@ -454,7 +454,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.7,
+   "data_age_h": 6.7,
    "changed_age_h": null,
    "sources": [
     {
@@ -500,7 +500,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 14.0,
+   "changed_age_h": 19.1,
    "sources": [
     {
      "id": "bat",
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 7.0,
+   "changed_age_h": 12.0,
    "sources": [
     {
      "id": "liquipedia",
@@ -595,7 +595,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 7.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "store",
