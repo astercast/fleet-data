@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-18T10:48:00Z",
+ "generated_at": "2026-12-19T10:18:19Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-18T10:47:05Z",
+ "last_data_change_at": "2026-12-19T10:17:26Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 383,
-   "checked_at": "2026-12-18T10:48:00Z",
-   "last_ok_at": "2026-12-18T10:48:00Z",
+   "checked_at": "2026-12-19T10:18:19Z",
+   "last_ok_at": "2026-12-19T10:18:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-18T10:47:07Z",
-   "last_ok_at": "2026-12-18T10:47:07Z",
+   "checked_at": "2026-12-19T10:17:28Z",
+   "last_ok_at": "2026-12-19T10:17:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-18T10:47:05Z",
-   "last_ok_at": "2026-12-18T10:47:05Z",
+   "checked_at": "2026-12-19T10:17:27Z",
+   "last_ok_at": "2026-12-19T10:17:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-18T10:47:06Z",
-   "last_ok_at": "2026-12-18T10:47:06Z",
+   "checked_at": "2026-12-19T10:17:28Z",
+   "last_ok_at": "2026-12-19T10:17:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-18T10:47:05Z",
-   "last_ok_at": "2026-12-18T10:47:05Z",
+   "checked_at": "2026-12-19T10:17:28Z",
+   "last_ok_at": "2026-12-19T10:17:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-18T10:47:05Z",
-   "last_ok_at": "2026-12-18T10:47:05Z",
+   "checked_at": "2026-12-19T10:17:27Z",
+   "last_ok_at": "2026-12-19T10:17:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,37 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-18T10:47:04Z",
-   "last_ok_at": "2026-12-18T10:47:04Z",
+   "checked_at": "2026-12-19T10:17:26Z",
+   "last_ok_at": "2026-12-19T10:17:26Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-19T10:17:26Z",
+   "kind": "post",
+   "title": "40 Black History Month Activities for February and Beyond",
+   "ref": "https://www.weareteachers.com/7-fresh-ideas-for-black-history-month/?utm_source=rss&utm_medium=rss&utm_campaign=7-fresh-ideas-for-black-history-month"
+  },
+  {
+   "at": "2026-12-19T10:17:28Z",
+   "kind": "post",
+   "title": "Christmas Coding Activities for Kids (Free Printable Game)",
+   "ref": "https://littlebinsforlittlehands.com/christmas-coding-stem-activity-game/"
+  },
+  {
+   "at": "2026-12-19T10:17:28Z",
+   "kind": "post",
+   "title": "Binary Code Christmas Ornament",
+   "ref": "https://littlebinsforlittlehands.com/christmas-coding-activity-stem-ornament-binary-alphabet/"
+  },
+  {
+   "at": "2026-12-19T10:17:28Z",
+   "kind": "post",
+   "title": "Family Adventure Journal Printable",
+   "ref": "https://kidsactivitiesblog.com/119974/family-adventure-journal-printable/"
+  },
   {
    "at": "2026-12-18T10:47:05Z",
    "kind": "post",
@@ -421,30 +445,6 @@
    "kind": "post",
    "title": "Winter Weather Science Activities for Kids",
    "ref": "https://littlebinsforlittlehands.com/winter-weather-science/"
-  },
-  {
-   "at": "2026-12-07T16:12:31Z",
-   "kind": "post",
-   "title": "15 Christmastime Activities for Kids",
-   "ref": "https://handsonaswegrow.com/15-christmastime-activities-for-kids/"
-  },
-  {
-   "at": "2026-12-07T16:12:31Z",
-   "kind": "post",
-   "title": "Christmas Would You Rather Questions for Kids- Printable Cards",
-   "ref": "https://teachbesideme.com/christmas-would-you-rather-questions-for-kids/"
-  },
-  {
-   "at": "2026-12-07T16:12:32Z",
-   "kind": "post",
-   "title": "16 STEM Christmas Ornaments for Kids",
-   "ref": "https://littlebinsforlittlehands.com/christmas-science-ornaments-kids-stem/"
-  },
-  {
-   "at": "2026-12-07T16:12:33Z",
-   "kind": "post",
-   "title": "Elf Sized Printable Elf on the Shelf Baking Set Christmas Set",
-   "ref": "https://kidsactivitiesblog.com/114560/elf-shelf-baking-set/"
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-18T10:47:02Z",
+ "generated_at": "2026-12-19T10:17:24Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-18T10:46:58Z",
+ "last_data_change_at": "2026-12-19T10:17:24Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 57,
-   "checked_at": "2026-12-18T10:46:58Z",
-   "last_ok_at": "2026-12-18T10:46:58Z",
+   "checked_at": "2026-12-19T10:17:21Z",
+   "last_ok_at": "2026-12-19T10:17:21Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-18T10:47:02Z",
-   "last_ok_at": "2026-12-18T10:47:02Z",
+   "checked_at": "2026-12-19T10:17:24Z",
+   "last_ok_at": "2026-12-19T10:17:24Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-18T10:47:02Z",
-   "last_ok_at": "2026-12-18T10:47:02Z",
+   "checked_at": "2026-12-19T10:17:24Z",
+   "last_ok_at": "2026-12-19T10:17:24Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,25 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-18T10:47:02Z",
-   "last_ok_at": "2026-12-18T10:47:02Z",
+   "checked_at": "2026-12-19T10:17:24Z",
+   "last_ok_at": "2026-12-19T10:17:24Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-19T10:17:24Z",
+   "kind": "story",
+   "title": "Cyclops Returns to Lead the X-Men with New Retro Marvel Legends - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHoxRzVPZzFpTEdLMEhfNTNFekMzLTdJa0pRc05hOG9KaTJVcFVuY2lHQTVVbUp3ZE5VSDN2TXFTdXpsY3ZQenpsR3J5bVdVeUlCaFVkbVdndnpZTVN4bmpSRmJjNkFkS29URHZXSXoyOEhqWU1pVWlWQ2J6TzVYZ1RQc3gyUllCRTNybGxoYlIwbDRmcEx5YjRvNDhwU3hyVDlneA?oc=5"
+  },
+  {
+   "at": "2026-12-19T10:17:24Z",
+   "kind": "story",
+   "title": "Marvel Legends Takes Wolverine Back to His Classified Team X Days - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUJlZjJBWG4xakpVekR0Unk3akpLLW5PcFl3aDFnNDJndm52LVNiWE1nRkJPMTVacUkyVWpkaUU0SEZ5MzVZaW9abG14cTM0cFdkdFh4SHdxcU5ZcmFhdThIcFhZMW5RMGhNVU5iQ3JKRXkyMzBTZmQxUWZ5Rno2VjFfdlBLSFZzUjNPbzRHN2RPTzU5Sk9lR2JxSWpaTThub0Jrd3Izaw?oc=5"
+  },
   {
    "at": "2026-12-18T10:46:58Z",
    "kind": "catalog",
@@ -400,18 +412,6 @@
    "kind": "story",
    "title": "Hasbro Announces Spring 2027 'Marvel Legends' Releases, Two 'X-Men' Figures - ICv2",
    "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTR1cVdFQThMX3NSZHVyWVc1c0VmZ05ObThjd1RqdUZHY2szSW16cHFGcEkxQ1RwY2pmRENER0U0Q3BwckxFU2ZkS3c2QkRXQXdSdlBBSTBRUktOSVlMQTNYNzhabVREdnllbGpxSFVnUWsyWmVZRlQ5UEF3Rm1tUkJMTEtmcW13WUV3OVNJd3JZR2t6R2xoWUR5clNFR2hlOXJDclFvYTJYWVNKSU5fTl93?oc=5"
-  },
-  {
-   "at": "2026-12-08T15:53:18Z",
-   "kind": "story",
-   "title": "Start the Countdown to Doomsday with this Epic Product Lineup - Disney Parks Blog",
-   "ref": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmppeUhzbzEzZ1hUNzhyWTZVYzl0Q0I0YklGN09rU1dLNFZLd203OG5XaFlRZjBRcy1FTnRUN0JGc28yLUVtZEpVVVc4NGp5S3VDU3I3NkRUUko1Q2FYYmZKdGk1ajJMSE96OGZjRzFONENZTk1mY1hpUDRydDlqWnJYTFc2NW8?oc=5"
-  },
-  {
-   "at": "2026-12-07T16:12:28Z",
-   "kind": "story",
-   "title": "Dark Phoenix and The Blob Marvel Legends Series figures unveiled by Hasbro - Flickering Myth",
-   "ref": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RybDRVU29Sa0ZWMkR0a3JQRllPT0NUemtjMl9PYjBrME11YVZSNnpUS0JUdGFHRi1PaWxfNHY5M1VOUXBtSkhWUURhbmtjMlVpZFRIRkZZRTdwWG1hYWdkeG9adVRYU3l3RFN4QUJHNXRTNUNWNXdaQ3J5V2tOTXN6OWs5VGlCdUt6c21SQVIzejlINTVfdjN2aDFEWGZ5QnlJekZEeThTa2otUmQ3Q3d0MA?oc=5"
   }
  ]
 }
