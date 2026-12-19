@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-19T17:00:18Z",
+ "generated_at": "2026-12-19T21:15:46Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-12-19T17:00:18Z",
+ "last_data_change_at": "2026-12-19T21:15:46Z",
  "sources": [
   {
    "id": "store",
@@ -13,13 +13,19 @@
    "url": "https://sonnyangelusa.com",
    "ok": true,
    "items": 17,
-   "checked_at": "2026-12-19T17:00:18Z",
-   "last_ok_at": "2026-12-19T17:00:18Z",
+   "checked_at": "2026-12-19T21:15:46Z",
+   "last_ok_at": "2026-12-19T21:15:46Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-19T21:15:46Z",
+   "kind": "stock",
+   "title": "Fruit Series: sold out at the official store",
+   "ref": "fruit"
+  },
   {
    "at": "2026-12-19T17:00:18Z",
    "kind": "stock",
@@ -139,12 +145,6 @@
    "kind": "stock",
    "title": "Animal Series Ver. 1: sold out at the official store",
    "ref": "animal-1"
-  },
-  {
-   "at": "2026-12-01T15:59:24Z",
-   "kind": "stock",
-   "title": "Fruit Series: sold out at the official store",
-   "ref": "fruit"
   },
   {
    "at": "2026-11-28T15:30:52Z",
