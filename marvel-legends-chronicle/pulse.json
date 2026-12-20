@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-19T10:17:24Z",
+ "generated_at": "2026-12-20T10:23:40Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-19T10:17:24Z",
+ "last_data_change_at": "2026-12-20T10:23:40Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 57,
-   "checked_at": "2026-12-19T10:17:21Z",
-   "last_ok_at": "2026-12-19T10:17:21Z",
+   "checked_at": "2026-12-20T10:23:36Z",
+   "last_ok_at": "2026-12-20T10:23:36Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-19T10:17:24Z",
-   "last_ok_at": "2026-12-19T10:17:24Z",
+   "checked_at": "2026-12-20T10:23:40Z",
+   "last_ok_at": "2026-12-20T10:23:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-19T10:17:24Z",
-   "last_ok_at": "2026-12-19T10:17:24Z",
+   "checked_at": "2026-12-20T10:23:40Z",
+   "last_ok_at": "2026-12-20T10:23:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,31 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-19T10:17:24Z",
-   "last_ok_at": "2026-12-19T10:17:24Z",
+   "checked_at": "2026-12-20T10:23:40Z",
+   "last_ok_at": "2026-12-20T10:23:40Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-20T10:23:40Z",
+   "kind": "story",
+   "title": "Exodus Joins Hasbro's Retro X-Men Marvel Legends Figure Wave - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWW5YS0RsTGVwMFN5bnMwWHVoNlJuS0lDTGN5YnkwYkpUUmlzRmJ3YnM5NlVPTnFZRkNrcTV5aXhzSVI3ekVuN3JmbzA1TllZXzZrUG1uMnplUUNoOHNNc0VHeTdVT3p6LWFnSXB6VDQ5bF9RTDdfeTNCS1U4WjkxMjJyZ1o0WWg5WmJiQ2Z2bnJqWXNTYm1mTmdHZDJpY1U?oc=5"
+  },
+  {
+   "at": "2026-12-20T10:23:40Z",
+   "kind": "story",
+   "title": "Marvel Legends Storm Brings the Thunder in Retro X-Men Figure Wave - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlNRM2YySG5oUGZEQUJPQzdERWxoaG1taUZLbW9yS1FrYzJINUctSkFqOXYxc3BRT2NRUjBXVlQ5V1NqNUJpVFZIbXhWZUQxNm1pMHd4dGMteGlRaUlHSHNqWWZkTjJ0QTBPQ1NpendvWkVqRHh1d1hMWkJOTjJLajgtcUtmZ0xkRDRpTFhDZ3VXWC1uYS1oSW0xOVlPR1BFaTgwLXJzSGc?oc=5"
+  },
+  {
+   "at": "2026-12-20T10:23:40Z",
+   "kind": "story",
+   "title": "New Marvel Legends Retro X-Men Figure Wave Introduces Hepzibah - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2xZb29Gb2w0N3ItVENfZk1OV1ZGbzZlZl90MnJMenZTRkFVR3NDeTdtV01zYThuNUVnNUpOUG9HTExhNFlyX21IcmVnWDZlV1FXNG1kVmxQZmpRdVE2b3pURGN2bVMtY2RGSFRTYmRibHVGVU1yYWhqMWtXRFZIUUhBaFd1d0dtRFdwUGhEb216c1R6T0pEOTRKYWZwb0wzdjdj?oc=5"
+  },
   {
    "at": "2026-12-19T10:17:24Z",
    "kind": "story",
@@ -394,24 +412,6 @@
    "kind": "story",
    "title": "Hasbro unveils new X-Men and Spidey Marvel Legends action figures - Comics Beat",
    "ref": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORU51Z3hrRkNzMlNXdUl3dVhlN29sRGFBY0l4VDViblYtdXFhenpEV2ViQmRhSWJHdzBBZlpIUzc0WlhIaThUbElsdi1CZ2ozclcteHVjT0drdVFrYnh2WnpTaEtvOXpBNmpvN0RyRlVSVWhHOTNLSmpfYUZJLU1lcTFlcUVEYUlocllHX0FhSFdDUVRUOFE?oc=5"
-  },
-  {
-   "at": "2026-12-08T15:53:18Z",
-   "kind": "story",
-   "title": "Check out the December 2026 Marvel Legends reveals - Lyles Movie Files",
-   "ref": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91cjdMU1BwV1R4SDlhTzY4T1NhbTQ1VFRpREU5RnBBNFJoV0JqakpwbjlkOWxtM1dmTFZDUEtJSWZFa1VGSEpJRl9xaVVwVkFnak0yeEFMTnBJLVhldHFHU2MzZnZnaUdBUUo1YVZ0c3ljRnlJLVNZ?oc=5"
-  },
-  {
-   "at": "2026-12-08T15:53:18Z",
-   "kind": "story",
-   "title": "Final Marvel Legends Fanstream of 2026 Reveals New X-Men and Spider-Man Figures - LaughingPlace.com",
-   "ref": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1Q2bV9DdlFyMlNISDhoMEI2bXdYRmVJMlY3a1laVlhkMHZ1LUowNFAtODdUSjdhc1JCaDlILXN2ZHBUcTZMclRyZXlPRmhwcTFSQUNUNnlPZThNWWhhQU9kUVl5Q09LR3AxbFlwSU1YTkswWlVDbzJRUF9NRGZHMXg0cFZhZmpGSWozNmNhV0YzNlhtbnc?oc=5"
-  },
-  {
-   "at": "2026-12-08T15:53:18Z",
-   "kind": "story",
-   "title": "Hasbro Announces Spring 2027 'Marvel Legends' Releases, Two 'X-Men' Figures - ICv2",
-   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTR1cVdFQThMX3NSZHVyWVc1c0VmZ05ObThjd1RqdUZHY2szSW16cHFGcEkxQ1RwY2pmRENER0U0Q3BwckxFU2ZkS3c2QkRXQXdSdlBBSTBRUktOSVlMQTNYNzhabVREdnllbGpxSFVnUWsyWmVZRlQ5UEF3Rm1tUkJMTEtmcW13WUV3OVNJd3JZR2t6R2xoWUR5clNFR2hlOXJDclFvYTJYWVNKSU5fTl93?oc=5"
   }
  ]
 }
