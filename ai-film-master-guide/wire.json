@@ -1,7 +1,37 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-20T12:00:39Z",
+ "generated_at": "2026-12-20T17:14:08Z",
  "items": [
+  {
+   "id": "hf-36shui6gao/rh-minimax-h3-ref2va-pruned-zs05-int8-convrot.safetensors-unet",
+   "at": "2026-12-20T17:00:39Z",
+   "model": "36shui6gao/rh-minimax-h3-ref2va-pruned-zs05-int8-convrot.safetensors-unet",
+   "title": "New text-to-video model listed on Hugging Face: 36shui6gao/rh-minimax-h3-ref2va-pruned-zs05-int8-convrot.safetensors-unet",
+   "url": "https://huggingface.co/36shui6gao/rh-minimax-h3-ref2va-pruned-zs05-int8-convrot.safetensors-unet",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-nimamashiwdxiaojieba/Video-Companions-GGUF",
+   "at": "2026-12-20T16:04:17Z",
+   "model": "nimamashiwdxiaojieba/Video-Companions-GGUF",
+   "title": "New text-to-video model listed on Hugging Face: nimamashiwdxiaojieba/Video-Companions-GGUF",
+   "url": "https://huggingface.co/nimamashiwdxiaojieba/Video-Companions-GGUF",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-localir/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+   "at": "2026-12-20T15:13:10Z",
+   "model": "localir/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+   "title": "New text-to-video model listed on Hugging Face: localir/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+   "url": "https://huggingface.co/localir/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-beatapi/Kling-4.5-Preview-API",
    "at": "2026-12-20T09:39:45Z",
@@ -1469,36 +1499,6 @@
    "title": "New text-to-video model listed on Hugging Face: Gautam6/Video",
    "url": "https://huggingface.co/Gautam6/Video",
    "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-PotatoForge/wan-2.2-mini-turbo-loras",
-   "at": "2026-12-17T09:41:23Z",
-   "model": "PotatoForge/wan-2.2-mini-turbo-loras",
-   "title": "New text-to-video model listed on Hugging Face: PotatoForge/wan-2.2-mini-turbo-loras",
-   "url": "https://huggingface.co/PotatoForge/wan-2.2-mini-turbo-loras",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.28260v1",
-   "at": "2026-12-17T09:32:50Z",
-   "model": "",
-   "title": "New arXiv paper: Rollout Endpoint Supervision for Image and Video Generation with Flow Matching",
-   "url": "http://arxiv.org/abs/2612.28260v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.28061v1",
-   "at": "2026-12-17T07:08:23Z",
-   "model": "",
-   "title": "New arXiv paper: GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
-   "url": "http://arxiv.org/abs/2612.28061v1",
-   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
