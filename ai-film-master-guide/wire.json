@@ -1,7 +1,67 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-20T04:48:06Z",
+ "generated_at": "2026-12-20T12:00:39Z",
  "items": [
+  {
+   "id": "hf-beatapi/Kling-4.5-Preview-API",
+   "at": "2026-12-20T09:39:45Z",
+   "model": "beatapi/Kling-4.5-Preview-API",
+   "title": "New text-to-video model listed on Hugging Face: beatapi/Kling-4.5-Preview-API",
+   "url": "https://huggingface.co/beatapi/Kling-4.5-Preview-API",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-beatapi/Muse-Video-2-API",
+   "at": "2026-12-20T09:39:28Z",
+   "model": "beatapi/Muse-Video-2-API",
+   "title": "New text-to-video model listed on Hugging Face: beatapi/Muse-Video-2-API",
+   "url": "https://huggingface.co/beatapi/Muse-Video-2-API",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-beatapi/Seedance-2.6-API",
+   "at": "2026-12-20T09:39:12Z",
+   "model": "beatapi/Seedance-2.6-API",
+   "title": "New text-to-video model listed on Hugging Face: beatapi/Seedance-2.6-API",
+   "url": "https://huggingface.co/beatapi/Seedance-2.6-API",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-refkxh/SPAD",
+   "at": "2026-12-20T09:11:36Z",
+   "model": "refkxh/SPAD",
+   "title": "New text-to-video model listed on Hugging Face: refkxh/SPAD",
+   "url": "https://huggingface.co/refkxh/SPAD",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+   "at": "2026-12-20T08:39:24Z",
+   "model": "jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+   "title": "New text-to-video model listed on Hugging Face: jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+   "url": "https://huggingface.co/jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF",
+   "at": "2026-12-20T08:14:02Z",
+   "model": "baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF",
+   "title": "New text-to-video model listed on Hugging Face: baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF",
+   "url": "https://huggingface.co/baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-20",
    "at": "2026-12-20T04:48:01+00:00",
@@ -1439,66 +1499,6 @@
    "title": "New arXiv paper: GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
    "url": "http://arxiv.org/abs/2612.28061v1",
    "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.28024v1",
-   "at": "2026-12-17T06:40:49Z",
-   "model": "",
-   "title": "New arXiv paper: See as I Move, Move as I See: World Modeling with Human Motion",
-   "url": "http://arxiv.org/abs/2612.28024v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Goghor/MiniMax-H3-FITQ",
-   "at": "2026-12-17T06:24:27Z",
-   "model": "Goghor/MiniMax-H3-FITQ",
-   "title": "New text-to-video model listed on Hugging Face: Goghor/MiniMax-H3-FITQ",
-   "url": "https://huggingface.co/Goghor/MiniMax-H3-FITQ",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.27995v1",
-   "at": "2026-12-17T06:14:12Z",
-   "model": "",
-   "title": "New arXiv paper: MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention",
-   "url": "http://arxiv.org/abs/2612.27995v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-GPT Image 2-2026-12-17",
-   "at": "2026-12-17T05:41:53+00:00",
-   "model": "GPT Image 2",
-   "title": "GPT Image 2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-FLUX.2-2026-12-17",
-   "at": "2026-12-17T05:41:51+00:00",
-   "model": "FLUX.2",
-   "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedream 5.0 Pro-2026-12-17",
-   "at": "2026-12-17T05:41:50+00:00",
-   "model": "Seedream 5.0 Pro",
-   "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash",
-   "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
