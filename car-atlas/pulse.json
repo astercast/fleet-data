@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-19T21:15:45Z",
+ "generated_at": "2026-12-20T04:50:16Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-18T21:57:13Z",
+ "last_data_change_at": "2026-12-20T04:50:16Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-19T21:15:45Z",
-   "last_ok_at": "2026-12-19T21:15:45Z",
+   "items": 72,
+   "checked_at": "2026-12-20T04:50:16Z",
+   "last_ok_at": "2026-12-20T04:50:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,55 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12491,
-   "checked_at": "2026-12-19T21:15:45Z",
-   "last_ok_at": "2026-12-19T21:15:45Z",
+   "checked_at": "2026-12-20T04:50:16Z",
+   "last_ok_at": "2026-12-20T04:50:16Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "5k-Mile 2017 Volvo V60 T6 Polestar",
+   "ref": "https://bringatrailer.com/listing/2017-volvo-v60-polestar-8/"
+  },
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "37k-Mile 1994 Porsche 911 Carrera 2 Cabriolet 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1994-porsche-911-carrera-2-cabriolet-15/"
+  },
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "Single-Family-Owned, 12k-Mile 1987 Jaguar XJ-SC V12",
+   "ref": "https://bringatrailer.com/listing/1987-jaguar-xj-sc-v12-19/"
+  },
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "17k-Mile 2006 Toyota Corolla CE 5-Speed",
+   "ref": "https://bringatrailer.com/listing/2006-toyota-corolla-5/"
+  },
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "1996 GMC Yukon SLT 4×4",
+   "ref": "https://bringatrailer.com/listing/1996-gmc-yukon-14/"
+  },
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "38k-Mile 2013 Chevrolet Silverado 1500 LT Z71 Crew Cab 4×4 Black Widow",
+   "ref": "https://bringatrailer.com/listing/2013-chevrolet-silverado-1500-11/"
+  },
+  {
+   "at": "2026-12-20T04:50:16Z",
+   "kind": "sale",
+   "title": "1964 Austin-Healey 3000 BJ8 Mk III",
+   "ref": "https://bringatrailer.com/listing/1964-austin-healey-3000-mk-iii-22/"
+  },
   {
    "at": "2026-12-18T21:57:13Z",
    "kind": "sale",
@@ -348,42 +390,6 @@
    "kind": "sale",
    "title": "2013 Porsche 911 Carrera Coupe",
    "ref": "https://bringatrailer.com/listing/2013-porsche-911-carrera-coupe-53/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "Original-Owner 2009 Chevrolet Corvette Z06 2LZ",
-   "ref": "https://bringatrailer.com/listing/2009-chevrolet-corvette-z06-59/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "1998 BMW M3 Coupe 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1998-bmw-m3-252/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "351-Powered 1995 Jeep Wrangler",
-   "ref": "https://bringatrailer.com/listing/1995-jeep-wrangler-136/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "27k-Mile 2000 Honda Civic EX Coupe",
-   "ref": "https://bringatrailer.com/listing/2000-honda-civic-87-2/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "2012 Porsche Cayenne Turbo",
-   "ref": "https://bringatrailer.com/listing/2012-porsche-cayenne-turbo-43/"
-  },
-  {
-   "at": "2026-12-16T05:58:03Z",
-   "kind": "sale",
-   "title": "39k-Mile 1990 Chevrolet Corvette Convertible",
-   "ref": "https://bringatrailer.com/listing/1990-chevrolet-corvette-convertible-42/"
   }
  ]
 }
