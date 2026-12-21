@@ -1,7 +1,107 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-21T14:59:37Z",
+ "generated_at": "2026-12-21T22:33:35Z",
  "items": [
+  {
+   "id": "hf-CheneyWong/ACL2027-CLIP-Retrieval",
+   "at": "2026-12-21T21:54:55Z",
+   "model": "CheneyWong/ACL2027-CLIP-Retrieval",
+   "title": "New text-to-video model listed on Hugging Face: CheneyWong/ACL2027-CLIP-Retrieval",
+   "url": "https://huggingface.co/CheneyWong/ACL2027-CLIP-Retrieval",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-TianxingWu/WorldFlow",
+   "at": "2026-12-21T21:46:10Z",
+   "model": "TianxingWu/WorldFlow",
+   "title": "New text-to-video model listed on Hugging Face: TianxingWu/WorldFlow",
+   "url": "https://huggingface.co/TianxingWu/WorldFlow",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/FastFrames-L-ReDiverse",
+   "at": "2026-12-21T17:08:20Z",
+   "model": "ReDiverse/FastFrames-L-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/FastFrames-L-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/FastFrames-L-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse",
+   "at": "2026-12-21T17:08:10Z",
+   "model": "ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/CausVid-14B-ReDiverse",
+   "at": "2026-12-21T17:08:02Z",
+   "model": "ReDiverse/CausVid-14B-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/CausVid-14B-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/CausVid-14B-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/Krea-Realtime-14B-ReDiverse",
+   "at": "2026-12-21T17:07:52Z",
+   "model": "ReDiverse/Krea-Realtime-14B-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/Krea-Realtime-14B-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/Krea-Realtime-14B-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse",
+   "at": "2026-12-21T17:07:42Z",
+   "model": "ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/Self-Forcing-1.3B-ReDiverse",
+   "at": "2026-12-21T17:07:36Z",
+   "model": "ReDiverse/Self-Forcing-1.3B-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/Self-Forcing-1.3B-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/Self-Forcing-1.3B-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT8",
+   "at": "2026-12-21T17:06:32Z",
+   "model": "vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT8",
+   "title": "New text-to-video model listed on Hugging Face: vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT8",
+   "url": "https://huggingface.co/vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT8",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT6",
+   "at": "2026-12-21T17:06:29Z",
+   "model": "vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT6",
+   "title": "New text-to-video model listed on Hugging Face: vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT6",
+   "url": "https://huggingface.co/vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT6",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-JiajunRong/open-koma",
    "at": "2026-12-21T11:49:43Z",
@@ -1399,106 +1499,6 @@
    "title": "New text-to-video model listed on Hugging Face: j2eeprashant/bschoolCat-Video",
    "url": "https://huggingface.co/j2eeprashant/bschoolCat-Video",
    "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.29952v1",
-   "at": "2026-12-18T03:13:58Z",
-   "model": "",
-   "title": "New arXiv paper: EnactPhys: Executing Evolving Physical Processes in Video Diffusion",
-   "url": "http://arxiv.org/abs/2612.29952v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Alex777888555/ltx2-phr00t-nsfw-v62-mlx-universal",
-   "at": "2026-12-18T00:48:02Z",
-   "model": "Alex777888555/ltx2-phr00t-nsfw-v62-mlx-universal",
-   "title": "New text-to-video model listed on Hugging Face: Alex777888555/ltx2-phr00t-nsfw-v62-mlx-universal",
-   "url": "https://huggingface.co/Alex777888555/ltx2-phr00t-nsfw-v62-mlx-universal",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-12-18",
-   "at": "2026-12-18T00:27:37+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-12-18",
-   "at": "2026-12-18T00:27:35+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Lyria 3 Pro-2026-12-18",
-   "at": "2026-12-18T00:27:34+00:00",
-   "model": "Lyria 3 Pro",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Suno v5.5-2026-12-18",
-   "at": "2026-12-18T00:27:32+00:00",
-   "model": "Suno v5.5",
-   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Suno",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-ElevenLabs Eleven v3-2026-12-18",
-   "at": "2026-12-18T00:27:30+00:00",
-   "model": "ElevenLabs Eleven v3",
-   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aitoolblaze.com/blog/elevenlabs-review-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Adobe Firefly-2026-12-18",
-   "at": "2026-12-18T00:27:28+00:00",
-   "model": "Adobe Firefly",
-   "title": "Adobe Firefly: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Aleph 2.0-2026-12-18",
-   "at": "2026-12-18T00:27:26+00:00",
-   "model": "Runway Aleph 2.0",
-   "title": "Runway Aleph 2.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.therundown.ai/tools/aleph",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Midjourney V8.2-2026-12-18",
-   "at": "2026-12-18T00:27:25+00:00",
-   "model": "Midjourney V8.2",
-   "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model",
-   "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }

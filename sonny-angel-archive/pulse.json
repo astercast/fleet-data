@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-21T15:03:31Z",
+ "generated_at": "2026-12-21T22:36:35Z",
  "stale_after_h": 30,
  "healthy": true,
  "sources_ok": 1,
  "sources_total": 1,
- "last_data_change_at": "2026-12-19T21:15:46Z",
+ "last_data_change_at": "2026-12-21T22:36:35Z",
  "sources": [
   {
    "id": "store",
@@ -13,13 +13,19 @@
    "url": "https://sonnyangelusa.com",
    "ok": true,
    "items": 17,
-   "checked_at": "2026-12-21T15:03:31Z",
-   "last_ok_at": "2026-12-21T15:03:31Z",
+   "checked_at": "2026-12-21T22:36:35Z",
+   "last_ok_at": "2026-12-21T22:36:35Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-21T22:36:35Z",
+   "kind": "stock",
+   "title": "Snack Series: sold out at the official store",
+   "ref": "snack"
+  },
   {
    "at": "2026-12-19T21:15:46Z",
    "kind": "stock",
@@ -73,12 +79,6 @@
    "kind": "stock",
    "title": "Animal Series Ver. 2: back in stock at the official store",
    "ref": "animal-2"
-  },
-  {
-   "at": "2026-12-15T12:05:37Z",
-   "kind": "stock",
-   "title": "Snack Series: sold out at the official store",
-   "ref": "snack"
   },
   {
    "at": "2026-12-15T12:05:37Z",

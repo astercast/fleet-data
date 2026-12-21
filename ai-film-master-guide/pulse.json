@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-21T14:59:37Z",
+ "generated_at": "2026-12-21T22:33:35Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-21T14:59:37Z",
+ "last_data_change_at": "2026-12-21T22:33:35Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 567,
-   "checked_at": "2026-12-21T14:59:35Z",
-   "last_ok_at": "2026-12-21T14:59:35Z",
+   "checked_at": "2026-12-21T22:33:32Z",
+   "last_ok_at": "2026-12-21T22:33:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-21T14:59:37Z",
-   "last_ok_at": "2026-12-21T14:59:37Z",
+   "checked_at": "2026-12-21T22:33:35Z",
+   "last_ok_at": "2026-12-21T22:33:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-21T14:59:34Z",
-   "last_ok_at": "2026-12-21T14:59:34Z",
+   "checked_at": "2026-12-21T22:33:32Z",
+   "last_ok_at": "2026-12-21T22:33:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-21T14:59:35Z",
-   "last_ok_at": "2026-12-21T14:59:35Z",
+   "checked_at": "2026-12-21T22:33:32Z",
+   "last_ok_at": "2026-12-21T22:33:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,73 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-21T14:59:34Z",
-   "last_ok_at": "2026-12-21T14:59:34Z",
+   "checked_at": "2026-12-21T22:33:32Z",
+   "last_ok_at": "2026-12-21T22:33:32Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: CheneyWong/ACL2027-CLIP-Retrieval",
+   "ref": "https://huggingface.co/CheneyWong/ACL2027-CLIP-Retrieval"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: TianxingWu/WorldFlow",
+   "ref": "https://huggingface.co/TianxingWu/WorldFlow"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/FastFrames-L-ReDiverse",
+   "ref": "https://huggingface.co/ReDiverse/FastFrames-L-ReDiverse"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse",
+   "ref": "https://huggingface.co/ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/CausVid-14B-ReDiverse",
+   "ref": "https://huggingface.co/ReDiverse/CausVid-14B-ReDiverse"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/Krea-Realtime-14B-ReDiverse",
+   "ref": "https://huggingface.co/ReDiverse/Krea-Realtime-14B-ReDiverse"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse",
+   "ref": "https://huggingface.co/ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/Self-Forcing-1.3B-ReDiverse",
+   "ref": "https://huggingface.co/ReDiverse/Self-Forcing-1.3B-ReDiverse"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT8",
+   "ref": "https://huggingface.co/vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT8"
+  },
+  {
+   "at": "2026-12-21T22:33:35Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT6",
+   "ref": "https://huggingface.co/vanch007/FastVideo-FastH3-8-Step-V2-MLX-INT6"
+  },
   {
    "at": "2026-12-21T14:59:37Z",
    "kind": "new-model",
@@ -363,42 +423,6 @@
    "kind": "new-model",
    "title": "New text-to-video model listed on Hugging Face: localir/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
    "ref": "https://huggingface.co/localir/MMH3_Sulphur3Eros_Loras-MLP-energy-patches"
-  },
-  {
-   "at": "2026-12-20T12:00:39Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: beatapi/Kling-4.5-Preview-API",
-   "ref": "https://huggingface.co/beatapi/Kling-4.5-Preview-API"
-  },
-  {
-   "at": "2026-12-20T12:00:39Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: beatapi/Muse-Video-2-API",
-   "ref": "https://huggingface.co/beatapi/Muse-Video-2-API"
-  },
-  {
-   "at": "2026-12-20T12:00:39Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: beatapi/Seedance-2.6-API",
-   "ref": "https://huggingface.co/beatapi/Seedance-2.6-API"
-  },
-  {
-   "at": "2026-12-20T12:00:39Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: refkxh/SPAD",
-   "ref": "https://huggingface.co/refkxh/SPAD"
-  },
-  {
-   "at": "2026-12-20T12:00:39Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
-   "ref": "https://huggingface.co/jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming"
-  },
-  {
-   "at": "2026-12-20T12:00:39Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF",
-   "ref": "https://huggingface.co/baiwuliaolaishishu/Wan2.2-TI2V-5B-GGUF"
   }
  ]
 }
