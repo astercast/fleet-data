@@ -1,7 +1,37 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-21T05:19:29Z",
+ "generated_at": "2026-12-21T14:59:37Z",
  "items": [
+  {
+   "id": "hf-JiajunRong/open-koma",
+   "at": "2026-12-21T11:49:43Z",
+   "model": "JiajunRong/open-koma",
+   "title": "New text-to-video model listed on Hugging Face: JiajunRong/open-koma",
+   "url": "https://huggingface.co/JiajunRong/open-koma",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Wuli-art/Adversarial-Gradient-Forcing",
+   "at": "2026-12-21T08:55:42Z",
+   "model": "Wuli-art/Adversarial-Gradient-Forcing",
+   "title": "New text-to-video model listed on Hugging Face: Wuli-art/Adversarial-Gradient-Forcing",
+   "url": "https://huggingface.co/Wuli-art/Adversarial-Gradient-Forcing",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-muquanta-axel-v17/LTX-2.5-22B-Pareto-W8A16-g128",
+   "at": "2026-12-21T08:12:07Z",
+   "model": "muquanta-axel-v17/LTX-2.5-22B-Pareto-W8A16-g128",
+   "title": "New text-to-video model listed on Hugging Face: muquanta-axel-v17/LTX-2.5-22B-Pareto-W8A16-g128",
+   "url": "https://huggingface.co/muquanta-axel-v17/LTX-2.5-22B-Pareto-W8A16-g128",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-21",
    "at": "2026-12-21T05:19:25+00:00",
@@ -1468,36 +1498,6 @@
    "model": "Midjourney V8.2",
    "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-GPT Image 2-2026-12-18",
-   "at": "2026-12-18T00:27:23+00:00",
-   "model": "GPT Image 2",
-   "title": "GPT Image 2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-FLUX.2-2026-12-18",
-   "at": "2026-12-18T00:27:21+00:00",
-   "model": "FLUX.2",
-   "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedream 5.0 Pro-2026-12-18",
-   "at": "2026-12-18T00:27:19+00:00",
-   "model": "Seedream 5.0 Pro",
-   "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
