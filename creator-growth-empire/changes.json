@@ -1,6 +1,44 @@
 {
  "changes": [
   {
+   "id": "ig-instagram-chief-says-adding-link-in-bio-won-t-im-abc211",
+   "platform": "instagram",
+   "title": "Instagram chief says adding ‘link in bio’ won’t impact reach",
+   "summary": "<p>In a new post, Adam Mosseri told creators that this and other common phrases such as &ldquo;sale&rdquo; won&rsquo;t impact engagement, but posting overly promotional content might.</p>",
+   "detected_at": "2026-12-21T05:19:29Z",
+   "announced_at": "2026-12-20T23:17:11Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "cw-threads-wants-to-improve-the-reach-of-link-posts-eeb804",
+   "platform": "other",
+   "title": "Threads wants to improve the reach of link posts",
+   "summary": "<p>App developers have refined the detection of low-quality links in order to prioritize the sharing of more reliable information.</p>",
+   "detected_at": "2026-12-21T05:19:29Z",
+   "announced_at": "2026-12-20T21:11:33Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "tt-eu-commission-levies-2b-fine-against-tiktok-b379ba",
    "platform": "tiktok",
    "title": "EU Commission levies $2B fine against TikTok",
@@ -2924,25 +2962,6 @@
     "p-read-phase3",
     "g-drill-metrics"
    ]
-  },
-  {
-   "category": "monetization",
-   "confidence": "single-source",
-   "detected_at": "2026-09-20T00:00:00Z",
-   "id": "yt-shopping-affiliate-2026",
-   "platform": "youtube",
-   "sources": [
-    {
-     "name": "AIR Media-Tech, YouTube algorithm in 2026 (month-by-month)",
-     "url": "https://air.io/en/trending/youtube-algorithm-in-2026-month-by-month-changes-that-affect-your-views"
-    }
-   ],
-   "summary": "Announced at Made on YouTube (Sept 2026). Dynamic brand segments can be added to up to 20 long-form videos at once. For product-review niches this is a second revenue line beyond ads, check eligibility in your country before planning around it.",
-   "title": "YouTube Shopping affiliate program to reach 35 countries by end of 2026",
-   "affects": [
-    "c-read-phase5",
-    "c-read-phase6"
-   ]
   }
  ],
  "confidence_legend": {
@@ -2950,8 +2969,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-18T09:28:15Z",
+ "generated_at": "2026-12-21T05:19:29Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "version": "1.7.0"
 }

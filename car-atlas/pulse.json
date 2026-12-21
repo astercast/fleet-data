@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-20T21:32:50Z",
+ "generated_at": "2026-12-21T05:21:35Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-20T21:32:50Z",
+ "last_data_change_at": "2026-12-21T05:21:35Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-20T21:32:49Z",
-   "last_ok_at": "2026-12-20T21:32:49Z",
+   "items": 72,
+   "checked_at": "2026-12-21T05:21:35Z",
+   "last_ok_at": "2026-12-21T05:21:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,55 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12491,
-   "checked_at": "2026-12-20T21:32:50Z",
-   "last_ok_at": "2026-12-20T21:32:50Z",
+   "checked_at": "2026-12-21T05:21:35Z",
+   "last_ok_at": "2026-12-21T05:21:35Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "5k-Mile 2017 Volvo V60 T6 Polestar",
+   "ref": "https://bringatrailer.com/listing/2017-volvo-v60-polestar-8/"
+  },
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "37k-Mile 1994 Porsche 911 Carrera 2 Cabriolet 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1994-porsche-911-carrera-2-cabriolet-15/"
+  },
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "Single-Family-Owned, 12k-Mile 1987 Jaguar XJ-SC V12",
+   "ref": "https://bringatrailer.com/listing/1987-jaguar-xj-sc-v12-19/"
+  },
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "17k-Mile 2006 Toyota Corolla CE 5-Speed",
+   "ref": "https://bringatrailer.com/listing/2006-toyota-corolla-5/"
+  },
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "1996 GMC Yukon SLT 4×4",
+   "ref": "https://bringatrailer.com/listing/1996-gmc-yukon-14/"
+  },
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "38k-Mile 2013 Chevrolet Silverado 1500 LT Z71 Crew Cab 4×4 Black Widow",
+   "ref": "https://bringatrailer.com/listing/2013-chevrolet-silverado-1500-11/"
+  },
+  {
+   "at": "2026-12-21T05:21:35Z",
+   "kind": "sale",
+   "title": "1964 Austin-Healey 3000 BJ8 Mk III",
+   "ref": "https://bringatrailer.com/listing/1964-austin-healey-3000-mk-iii-22/"
+  },
   {
    "at": "2026-12-20T21:32:50Z",
    "kind": "sale",
@@ -66,48 +108,6 @@
    "kind": "sale",
    "title": "892-Mile 2012 Ford Mustang Boss 302 Laguna Seca",
    "ref": "https://bringatrailer.com/listing/2012-ford-mustang-boss-302-laguna-seca-49/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "5k-Mile 2017 Volvo V60 T6 Polestar",
-   "ref": "https://bringatrailer.com/listing/2017-volvo-v60-polestar-8/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "37k-Mile 1994 Porsche 911 Carrera 2 Cabriolet 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1994-porsche-911-carrera-2-cabriolet-15/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "Single-Family-Owned, 12k-Mile 1987 Jaguar XJ-SC V12",
-   "ref": "https://bringatrailer.com/listing/1987-jaguar-xj-sc-v12-19/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "17k-Mile 2006 Toyota Corolla CE 5-Speed",
-   "ref": "https://bringatrailer.com/listing/2006-toyota-corolla-5/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "1996 GMC Yukon SLT 4×4",
-   "ref": "https://bringatrailer.com/listing/1996-gmc-yukon-14/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "38k-Mile 2013 Chevrolet Silverado 1500 LT Z71 Crew Cab 4×4 Black Widow",
-   "ref": "https://bringatrailer.com/listing/2013-chevrolet-silverado-1500-11/"
-  },
-  {
-   "at": "2026-12-20T04:50:16Z",
-   "kind": "sale",
-   "title": "1964 Austin-Healey 3000 BJ8 Mk III",
-   "ref": "https://bringatrailer.com/listing/1964-austin-healey-3000-mk-iii-22/"
   },
   {
    "at": "2026-12-18T21:57:13Z",
@@ -348,48 +348,6 @@
    "kind": "sale",
    "title": "1969 Austin Mini 1000 Countryman",
    "ref": "https://bringatrailer.com/listing/1969-austin-mini-countryman/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "2011 Subaru Outback 3.6R Limited",
-   "ref": "https://bringatrailer.com/listing/2011-subaru-outback-4/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "2025 Lamborghini Urus SE",
-   "ref": "https://bringatrailer.com/listing/2025-lamborghini-urus-se-6/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "2004 Honda S2000",
-   "ref": "https://bringatrailer.com/listing/2004-honda-s2000-244/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "1978 Ford Bronco Ranger XLT",
-   "ref": "https://bringatrailer.com/listing/1978-ford-bronco-184/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "2002 Toyota Tacoma SR5 Xtracab V6 4×4",
-   "ref": "https://bringatrailer.com/listing/2002-toyota-tacoma-96/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "1993 Saab 900 Turbo Commemorative Edition",
-   "ref": "https://bringatrailer.com/listing/1993-saab-900-turbo-16/"
-  },
-  {
-   "at": "2026-12-17T00:03:49Z",
-   "kind": "sale",
-   "title": "1988 Toyota Land Cruiser FJ62 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1988-toyota-land-cruiser-fj62-265/"
   }
  ]
 }
