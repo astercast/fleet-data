@@ -1,7 +1,27 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-22T16:41:57Z",
+ "generated_at": "2026-12-22T22:59:28Z",
  "items": [
+  {
+   "id": "hf-bhakhan/Wan2.2-TI2V-5B",
+   "at": "2026-12-22T17:59:21Z",
+   "model": "bhakhan/Wan2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: bhakhan/Wan2.2-TI2V-5B",
+   "url": "https://huggingface.co/bhakhan/Wan2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-inlineresearch/minimax-h3-pixel-art-lora",
+   "at": "2026-12-22T17:17:00Z",
+   "model": "inlineresearch/minimax-h3-pixel-art-lora",
+   "title": "New text-to-video model listed on Hugging Face: inlineresearch/minimax-h3-pixel-art-lora",
+   "url": "https://huggingface.co/inlineresearch/minimax-h3-pixel-art-lora",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-Maximilian228/Geode-SANA-Video-2.0-5B",
    "at": "2026-12-22T16:35:35Z",
@@ -1478,26 +1498,6 @@
    "model": "Luma App / Ray 3.2",
    "title": "Luma App / Ray 3.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://magichour.ai/blog/kling-vs-pika-vs-luma",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-MiniMax H3-2026-12-20",
-   "at": "2026-12-20T04:45:52+00:00",
-   "model": "MiniMax H3",
-   "title": "MiniMax H3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://pixo.video/blog/what-is-minimax-h3",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Hailuo 02 / 2.3-2026-12-20",
-   "at": "2026-12-20T04:45:46+00:00",
-   "model": "Hailuo 02 / 2.3",
-   "title": "Hailuo 02 / 2.3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://magichour.ai/blog/hailuo-23-pricing",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"

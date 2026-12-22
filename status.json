@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-22T16:45:14Z",
+ "generated_at": "2026-12-22T23:03:01Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "4.7 h old, limit 50 h"
+     "11.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -80,8 +80,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 4.7,
-   "changed_age_h": 4.7,
+   "data_age_h": 11.0,
+   "changed_age_h": 11.0,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "4.7 h old, limit 50 h"
+     "11.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -136,7 +136,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 4.7,
+   "data_age_h": 11.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 160,
+     "fails": 161,
      "items": 0
     },
     {
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 160,
+     "fails": 161,
      "items": 0
     },
     {
@@ -299,7 +299,7 @@
      "id": "lane-netflix",
      "ok": true,
      "fails": 0,
-     "items": 20
+     "items": 0
     },
     {
      "id": "lane-news",
@@ -311,7 +311,7 @@
      "id": "lane-news_search",
      "ok": true,
      "fails": 0,
-     "items": 90
+     "items": 100
     },
     {
      "id": "lane-reddit",
@@ -340,7 +340,7 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 160,
+     "fails": 161,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 160,
+     "fails": 161,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "4.7 h old, limit 50 h"
+     "11.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -385,8 +385,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 4.7,
-   "changed_age_h": 4.7,
+   "data_age_h": 11.0,
+   "changed_age_h": 11.0,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "4.7 h old, limit 50 h"
+     "11.0 h old, limit 50 h"
     ],
     [
      "sources",
@@ -454,7 +454,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 4.7,
+   "data_age_h": 11.0,
    "changed_age_h": null,
    "sources": [
     {
@@ -490,8 +490,8 @@
     ],
     [
      "sources",
-     "ok",
-     "all ok"
+     "warn",
+     "down: nhtsa-vpic"
     ],
     [
      "site",
@@ -500,18 +500,18 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 18.1,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "bat",
      "ok": true,
      "fails": 0,
-     "items": 36
+     "items": 72
     },
     {
      "id": "nhtsa-vpic",
-     "ok": true,
-     "fails": 0,
+     "ok": false,
+     "fails": 1,
      "items": 12493
     }
    ],
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 10.1,
+   "changed_age_h": 16.4,
    "sources": [
     {
      "id": "liquipedia",
@@ -595,7 +595,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 18.1,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "store",
