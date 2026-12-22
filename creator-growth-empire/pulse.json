@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-21T22:33:37Z",
+ "generated_at": "2026-12-22T06:35:33Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-21T22:33:37Z",
+ "last_data_change_at": "2026-12-22T06:35:32Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-21T22:33:36Z",
-   "last_ok_at": "2026-12-21T22:33:36Z",
+   "checked_at": "2026-12-22T06:35:31Z",
+   "last_ok_at": "2026-12-22T06:35:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-21T22:33:36Z",
-   "last_ok_at": "2026-12-21T22:33:36Z",
+   "checked_at": "2026-12-22T06:35:32Z",
+   "last_ok_at": "2026-12-22T06:35:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-21T22:33:37Z",
-   "last_ok_at": "2026-12-21T22:33:37Z",
+   "checked_at": "2026-12-22T06:35:32Z",
+   "last_ok_at": "2026-12-22T06:35:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-21T22:33:36Z",
-   "last_ok_at": "2026-12-21T22:33:36Z",
+   "checked_at": "2026-12-22T06:35:31Z",
+   "last_ok_at": "2026-12-22T06:35:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-21T22:33:36Z",
-   "last_ok_at": "2026-12-21T22:33:36Z",
+   "checked_at": "2026-12-22T06:35:32Z",
+   "last_ok_at": "2026-12-22T06:35:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-21T22:33:35Z",
+   "checked_at": "2026-12-22T06:35:31Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 158
+   "fails_in_a_row": 159
   },
   {
    "id": "ypp-help",
@@ -79,15 +79,39 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-21T22:33:37Z",
-   "last_ok_at": "2026-12-21T22:33:37Z",
+   "checked_at": "2026-12-22T06:35:33Z",
+   "last_ok_at": "2026-12-22T06:35:33Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
-   "at": "2026-12-21T22:33:37Z",
+   "at": "2026-12-22T06:35:32Z",
+   "kind": "change",
+   "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026",
+   "ref": "https://www.tubefilter.com/2026/12/21/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-20-2026/"
+  },
+  {
+   "at": "2026-12-22T06:35:32Z",
+   "kind": "change",
+   "title": "Top 5 Branded Videos of the Week: MrBeast haters, hooligans, and homicide",
+   "ref": "https://www.tubefilter.com/2026/12/21/top-five-branded-mrbeast-gta-mrballen/"
+  },
+  {
+   "at": "2026-12-22T06:35:32Z",
+   "kind": "change",
+   "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/20/2026",
+   "ref": "https://www.tubefilter.com/2026/12/21/top-50-most-viewed-youtube-channels-worldwide-week-of-12-20-2026/"
+  },
+  {
+   "at": "2026-12-22T06:35:32Z",
+   "kind": "change",
+   "title": "Including links in LinkedIn posts limits reach",
+   "ref": "https://www.socialmediatoday.com/news/including-links-in-linkedin-posts-limits-reach/886532/"
+  },
+  {
+   "at": "2026-12-22T06:35:33Z",
    "kind": "source-changed",
    "title": "YouTube Partner Program help page page changed",
    "ref": "https://support.google.com/youtube/answer/72851"
@@ -415,30 +439,6 @@
    "kind": "change",
    "title": "Meta launches shopping platform in Brazil",
    "ref": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-in-brazil/875290/"
-  },
-  {
-   "at": "2026-11-20T02:17:46Z",
-   "kind": "change",
-   "title": "YouTube says it won’t terminate Russell Brand’s channel after rape conviction",
-   "ref": "https://www.tubefilter.com/2026/11/19/youtube-remove-russell-brand-channel-video-laura-gallacher/"
-  },
-  {
-   "at": "2026-11-20T02:17:46Z",
-   "kind": "change",
-   "title": "Meta launches shopping platform Achados in Brazil",
-   "ref": "https://www.socialmediatoday.com/news/meta-launches-shopping-platform-achados-in-brazil/875290/"
-  },
-  {
-   "at": "2026-11-18T20:27:14Z",
-   "kind": "change",
-   "title": "Our Approach to Updating Our Commercial Terms of Service",
-   "ref": "https://about.fb.com/news/2026/11/our-approach-to-updating-our-commercial-terms-of-service/"
-  },
-  {
-   "at": "2026-11-18T20:27:14Z",
-   "kind": "change",
-   "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
-   "ref": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/"
   }
  ]
 }
