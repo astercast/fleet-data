@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-21T12:18:41Z",
+ "generated_at": "2026-12-22T12:03:34Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-21T12:18:41Z",
+ "last_data_change_at": "2026-12-22T12:03:34Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 57,
-   "checked_at": "2026-12-21T12:18:38Z",
-   "last_ok_at": "2026-12-21T12:18:38Z",
+   "checked_at": "2026-12-22T12:03:31Z",
+   "last_ok_at": "2026-12-22T12:03:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-21T12:18:41Z",
-   "last_ok_at": "2026-12-21T12:18:41Z",
+   "checked_at": "2026-12-22T12:03:34Z",
+   "last_ok_at": "2026-12-22T12:03:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-21T12:18:41Z",
-   "last_ok_at": "2026-12-21T12:18:41Z",
+   "checked_at": "2026-12-22T12:03:34Z",
+   "last_ok_at": "2026-12-22T12:03:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,25 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-21T12:18:41Z",
-   "last_ok_at": "2026-12-21T12:18:41Z",
+   "checked_at": "2026-12-22T12:03:34Z",
+   "last_ok_at": "2026-12-22T12:03:34Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-22T12:03:34Z",
+   "kind": "story",
+   "title": "Hasbro Brings Classic X-Men Villain with Marvel Legends Mesmero - Bleeding Cool News",
+   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGFkazhHWFhGZ1JJSW1fUzhTUEFtMnZjMnFObmdzSGtFVTNnTVg3TVVOc1RvTE5XU2NzbDBfVmZ1T24xN0lyUV8xUlJSdkhVQW9OblZFOFVHbl9oUWh4MGRuamxBcmdMRzhRZGlGWDFvYUNQQTZMV1BSX3drUEJGVm1Bb01WSXJJQk51ajk5NzJmRGpsZzg5Ty12Sll5MXlyWWlNbg?oc=5"
+  },
+  {
+   "at": "2026-12-22T12:03:34Z",
+   "kind": "story",
+   "title": "Marvel Legends Secret Wars Absorbing Man review (2026) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDb2wtZnpZTTVQNHZROVp4MWIzUTkzSnpBcW1lRi1ocV9SeldUOFZUUjNXQ1lUZW45VWNSLThQazJoZFBTLTVGSDBuYTQ1dWlZYzcwejNfQ242aktLWlc2MWFQdl9BTXBzc29tbXVmY1BVWklESzNfQkR4dEpQQQ?oc=5"
+  },
   {
    "at": "2026-12-21T12:18:41Z",
    "kind": "story",
@@ -400,18 +412,6 @@
    "kind": "story",
    "title": "Spider-Man Goes Cosmic with New Technarachnid Suit in Marvel Legends - Bleeding Cool News",
    "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmNnNkxOVzh4bVA3RDc5M3FBY21hVDNWcWRQTTd1SHZzRTZtYXN6cE9DNmdhM2RYTUF5NEdxLUd3aFpmQ01vbjd0RWpDc3NFUnZ6TzVfU0UxNlI5NFR0Ym10MFE3NDdUUmo1VWFLQU51R0JIeU1fMHJiNGFXTXRxQ2lnajJuU3hyTmZnZGEyT25ic3BROVUyRi1pd19DSGxzTGh0OGZPMFY4dFE?oc=5"
-  },
-  {
-   "at": "2026-12-09T18:22:44Z",
-   "kind": "story",
-   "title": "Hasbro Marvel Legends X-Men '97 Sabretooth Action Figure Unleashes the Mutant Brute at His Biggest Yet - 玩具人 TOY PEOPLE",
-   "ref": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoZUp3UEZMdUpHWm1Kb0FQdkFQTWFudnlWdXBNTHlNYzNuTjVkNlo3MV8yN1FLcFRFWUthMTNoWjdSY0dDV21GQ3N3TVJMX0E2?oc=5"
-  },
-  {
-   "at": "2026-12-09T18:22:44Z",
-   "kind": "story",
-   "title": "Venom Rises from Ultimate Spider-Man with New Marvel Legends Figure - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY3NwTlBtMV9heWx4ZkNzbUZpUWtvVGl1T2hZSENJSy1NemVKMlR1aTM3c043X2tyOTBEYlYyLS1xUy1VQXh1UE1iY1hWSEhPcGZ3QU5BOVlTVjlxX09WOG9rRWlCbU9xWjMyYUdERDR6Y0FkTXp5em5ReTZINzVXa2lURlhvclFhN05UQUlYbV9mcDU2ZXZxdFNCWi1nUHE3LXg3ZEFUTFdqZw?oc=5"
   }
  ]
 }

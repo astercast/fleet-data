@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-21T12:19:36Z",
+ "generated_at": "2026-12-22T12:04:29Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-21T12:18:46Z",
+ "last_data_change_at": "2026-12-22T12:03:37Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 384,
-   "checked_at": "2026-12-21T12:19:36Z",
-   "last_ok_at": "2026-12-21T12:19:36Z",
+   "checked_at": "2026-12-22T12:04:29Z",
+   "last_ok_at": "2026-12-22T12:04:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-21T12:18:46Z",
-   "last_ok_at": "2026-12-21T12:18:46Z",
+   "checked_at": "2026-12-22T12:03:38Z",
+   "last_ok_at": "2026-12-22T12:03:38Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-21T12:18:44Z",
-   "last_ok_at": "2026-12-21T12:18:44Z",
+   "checked_at": "2026-12-22T12:03:36Z",
+   "last_ok_at": "2026-12-22T12:03:36Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-21T12:18:46Z",
-   "last_ok_at": "2026-12-21T12:18:46Z",
+   "checked_at": "2026-12-22T12:03:38Z",
+   "last_ok_at": "2026-12-22T12:03:38Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-21T12:18:45Z",
-   "last_ok_at": "2026-12-21T12:18:45Z",
+   "checked_at": "2026-12-22T12:03:37Z",
+   "last_ok_at": "2026-12-22T12:03:37Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-21T12:18:44Z",
-   "last_ok_at": "2026-12-21T12:18:44Z",
+   "checked_at": "2026-12-22T12:03:37Z",
+   "last_ok_at": "2026-12-22T12:03:37Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,79 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-21T12:18:43Z",
-   "last_ok_at": "2026-12-21T12:18:43Z",
+   "checked_at": "2026-12-22T12:03:36Z",
+   "last_ok_at": "2026-12-22T12:03:36Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "24 Fun Winter Break Activities for Kids: Free Printable Bingo",
+   "ref": "https://teachbesideme.com/winter-break-activities/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "40 Winter Writing Prompts for Kids & Teens",
+   "ref": "https://teachbesideme.com/winter-writing-prompts/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "25+ Snowflake Crafts and Activities for Kids",
+   "ref": "https://littlebinsforlittlehands.com/snowflake-activities-for-preschool/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "Free Printable Paper Snowflake Templates",
+   "ref": "https://littlebinsforlittlehands.com/snowflake-template/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "Printable Snowflake Coloring Pages",
+   "ref": "https://littlebinsforlittlehands.com/snowflake-coloring-page/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "Free Snowflake Printables for Kids",
+   "ref": "https://littlebinsforlittlehands.com/snowflake-printables/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "How To Draw a Snowflake Step by Step",
+   "ref": "https://littlebinsforlittlehands.com/how-to-draw-a-snowflake/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "Snowflake Zentangle Art (Free Printable Template)",
+   "ref": "https://littlebinsforlittlehands.com/snowflake-zentangle/"
+  },
+  {
+   "at": "2026-12-22T12:03:37Z",
+   "kind": "post",
+   "title": "3D Paper Snowflake (Free Printable Template)",
+   "ref": "https://littlebinsforlittlehands.com/3d-paper-snowflakes/"
+  },
+  {
+   "at": "2026-12-22T12:03:38Z",
+   "kind": "post",
+   "title": "Year in Review Family Activity 2026",
+   "ref": "https://kidsactivitiesblog.com/311280/year-in-review-family-2026/"
+  },
+  {
+   "at": "2026-12-22T12:03:38Z",
+   "kind": "post",
+   "title": "Game Reality Review: Cat in the Box: Deluxe Edition (2022)",
+   "ref": "https://kidsactivitiesblog.com/311201/game-reality-review-cat-in-the-box-deluxe-edition-2022/"
+  },
   {
    "at": "2026-12-21T12:18:46Z",
    "kind": "post",
@@ -379,72 +445,6 @@
    "kind": "post",
    "title": "Pinecone Christmas Tree Craft Idea",
    "ref": "https://kidsactivitiesblog.com/221510/christmas-craft-idea/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "Super Easy Christmas Tree Art for Kids",
-   "ref": "https://kidsactivitiesblog.com/21831/christmas-craft-for-kids/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "Fun & Festive Gingerbread Man Printable Activity Pages for Kids",
-   "ref": "https://kidsactivitiesblog.com/48893/gingerbread-man-printables-kids/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "5 Popsicle Stick Christmas Ornaments Kids Can Make",
-   "ref": "https://kidsactivitiesblog.com/115125/craft-stick-christmas-ornaments/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "Elf on the Shelf Goes to School Christmas Idea",
-   "ref": "https://kidsactivitiesblog.com/114628/elf-shelf-goes-school/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "30 Sparkly & Easy Aluminum Foil Crafts",
-   "ref": "https://kidsactivitiesblog.com/68331/aluminum-foil-crafts/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "Christmas Dough Ornaments – Based on a Coloring Page",
-   "ref": "https://kidsactivitiesblog.com/48728/christmas-dough-ornaments-based-coloring-page/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "35 Indoor Activities For Winter When You’re Stuck Inside – Parent Picks!",
-   "ref": "https://kidsactivitiesblog.com/63623/indoor-activities-winter/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "Printable Slow Cooker to Instant Pot Conversion Chart",
-   "ref": "https://kidsactivitiesblog.com/119008/printable-slow-cooker-instant-pot-conversion-chart/"
-  },
-  {
-   "at": "2026-12-09T18:22:46Z",
-   "kind": "post",
-   "title": "Earth Art Designs for Kids to Make",
-   "ref": "https://handsonaswegrow.com/kids-earth-art/"
-  },
-  {
-   "at": "2026-12-09T18:22:47Z",
-   "kind": "post",
-   "title": "Christmas Story Challenge: A Christmas Bible Activity for Tweens & Teens",
-   "ref": "https://teachbesideme.com/christmas-story-challenge/"
-  },
-  {
-   "at": "2026-12-09T18:22:47Z",
-   "kind": "post",
-   "title": "Free Christmas Worksheets and Printables for Kids",
-   "ref": "https://littlebinsforlittlehands.com/printable-christmas-stem-activities/"
   }
  ]
 }
