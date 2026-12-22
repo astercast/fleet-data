@@ -1,7 +1,37 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-22T06:35:31Z",
+ "generated_at": "2026-12-22T16:41:57Z",
  "items": [
+  {
+   "id": "hf-Maximilian228/Geode-SANA-Video-2.0-5B",
+   "at": "2026-12-22T16:35:35Z",
+   "model": "Maximilian228/Geode-SANA-Video-2.0-5B",
+   "title": "New text-to-video model listed on Hugging Face: Maximilian228/Geode-SANA-Video-2.0-5B",
+   "url": "https://huggingface.co/Maximilian228/Geode-SANA-Video-2.0-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-natalie5/SANA-Video_2.5-Reuploaded",
+   "at": "2026-12-22T13:41:43Z",
+   "model": "natalie5/SANA-Video_2.5-Reuploaded",
+   "title": "New text-to-video model listed on Hugging Face: natalie5/SANA-Video_2.5-Reuploaded",
+   "url": "https://huggingface.co/natalie5/SANA-Video_2.5-Reuploaded",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-kgrujcic-tt/minimax-h3-qb2",
+   "at": "2026-12-22T09:25:46Z",
+   "model": "kgrujcic-tt/minimax-h3-qb2",
+   "title": "New text-to-video model listed on Hugging Face: kgrujcic-tt/minimax-h3-qb2",
+   "url": "https://huggingface.co/kgrujcic-tt/minimax-h3-qb2",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-22",
    "at": "2026-12-22T06:35:26+00:00",
@@ -403,6 +433,46 @@
    "source": "heartbeat"
   },
   {
+   "id": "arxiv-2612.35525v1",
+   "at": "2026-12-21T18:59:53Z",
+   "model": "",
+   "title": "New arXiv paper: TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "url": "http://arxiv.org/abs/2612.35525v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.35523v1",
+   "at": "2026-12-21T18:59:51Z",
+   "model": "",
+   "title": "New arXiv paper: States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "url": "http://arxiv.org/abs/2612.35523v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.35497v1",
+   "at": "2026-12-21T18:55:35Z",
+   "model": "",
+   "title": "New arXiv paper: GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+   "url": "http://arxiv.org/abs/2612.35497v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.35237v1",
+   "at": "2026-12-21T17:09:16Z",
+   "model": "",
+   "title": "New arXiv paper: CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+   "url": "http://arxiv.org/abs/2612.35237v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "hf-ReDiverse/FastFrames-L-ReDiverse",
    "at": "2026-12-21T17:08:20Z",
    "model": "ReDiverse/FastFrames-L-ReDiverse",
@@ -483,6 +553,36 @@
    "source": "heartbeat"
   },
   {
+   "id": "arxiv-2612.35197v1",
+   "at": "2026-12-21T16:52:58Z",
+   "model": "",
+   "title": "New arXiv paper: View4D: Synchronized Multi-View Video Generation in the Open World",
+   "url": "http://arxiv.org/abs/2612.35197v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.34850v1",
+   "at": "2026-12-21T14:10:28Z",
+   "model": "",
+   "title": "New arXiv paper: Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
+   "url": "http://arxiv.org/abs/2612.34850v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.34654v1",
+   "at": "2026-12-21T12:25:12Z",
+   "model": "",
+   "title": "New arXiv paper: Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection",
+   "url": "http://arxiv.org/abs/2612.34654v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "hf-JiajunRong/open-koma",
    "at": "2026-12-21T11:49:43Z",
    "model": "JiajunRong/open-koma",
@@ -493,12 +593,42 @@
    "source": "heartbeat"
   },
   {
+   "id": "arxiv-2612.34562v1",
+   "at": "2026-12-21T11:25:53Z",
+   "model": "",
+   "title": "New arXiv paper: PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport",
+   "url": "http://arxiv.org/abs/2612.34562v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.34419v1",
+   "at": "2026-12-21T09:52:36Z",
+   "model": "",
+   "title": "New arXiv paper: Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
+   "url": "http://arxiv.org/abs/2612.34419v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "hf-Wuli-art/Adversarial-Gradient-Forcing",
    "at": "2026-12-21T08:55:42Z",
    "model": "Wuli-art/Adversarial-Gradient-Forcing",
    "title": "New text-to-video model listed on Hugging Face: Wuli-art/Adversarial-Gradient-Forcing",
    "url": "https://huggingface.co/Wuli-art/Adversarial-Gradient-Forcing",
    "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.34284v1",
+   "at": "2026-12-21T08:31:53Z",
+   "model": "",
+   "title": "New arXiv paper: ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing",
+   "url": "http://arxiv.org/abs/2612.34284v1",
+   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   },
@@ -1368,136 +1498,6 @@
    "model": "Hailuo 02 / 2.3",
    "title": "Hailuo 02 / 2.3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://magichour.ai/blog/hailuo-23-pricing",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Wan 3.0 / 3.0 Prime-2026-12-20",
-   "at": "2026-12-20T04:45:38+00:00",
-   "model": "Wan 3.0 / 3.0 Prime",
-   "title": "Wan 3.0 / 3.0 Prime: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.makeinfluencer.ai/guides/best-ai-video-generators-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Sora 2 / Pro / Max-2026-12-20",
-   "at": "2026-12-20T04:45:31+00:00",
-   "model": "Sora 2 / Pro / Max",
-   "title": "Sora 2 / Pro / Max: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://dev.to/stimlau/sora-vs-runway-openai-killed-sora-now-what-2692",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Veo 3.1 Fast / Veo 3-2026-12-20",
-   "at": "2026-12-20T04:45:27+00:00",
-   "model": "Veo 3.1 Fast / Veo 3",
-   "title": "Veo 3.1 Fast / Veo 3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://mer.vin/2026/09/which-ai-video-models-actually-take-a-first-and-last-frame/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Veo 3.1-2026-12-20",
-   "at": "2026-12-20T04:45:16+00:00",
-   "model": "Veo 3.1",
-   "title": "Veo 3.1: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Kling 3.0-2026-12-20",
-   "at": "2026-12-20T04:45:07+00:00",
-   "model": "Kling 3.0",
-   "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 3.0-2026-12-20",
-   "at": "2026-12-20T04:45:00+00:00",
-   "model": "Seedance 3.0",
-   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 2.5-2026-12-20",
-   "at": "2026-12-20T04:44:54+00:00",
-   "model": "Seedance 2.5",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://cellcog.ai/blog/seedance-2-5-pricing/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.32805v1",
-   "at": "2026-12-20T03:47:39Z",
-   "model": "",
-   "title": "New arXiv paper: GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation",
-   "url": "http://arxiv.org/abs/2612.32805v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Pavelonia/LTX-Video-2B-0.9.8-distilled-QNN",
-   "at": "2026-12-19T23:28:30Z",
-   "model": "Pavelonia/LTX-Video-2B-0.9.8-distilled-QNN",
-   "title": "New text-to-video model listed on Hugging Face: Pavelonia/LTX-Video-2B-0.9.8-distilled-QNN",
-   "url": "https://huggingface.co/Pavelonia/LTX-Video-2B-0.9.8-distilled-QNN",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.32223v1",
-   "at": "2026-12-19T14:35:19Z",
-   "model": "",
-   "title": "New arXiv paper: Act by Drawing: Robot Actions as Pixels for World Action Models",
-   "url": "http://arxiv.org/abs/2612.32223v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-ditmehaha/looptrans_scale",
-   "at": "2026-12-19T11:17:03Z",
-   "model": "ditmehaha/looptrans_scale",
-   "title": "New text-to-video model listed on Hugging Face: ditmehaha/looptrans_scale",
-   "url": "https://huggingface.co/ditmehaha/looptrans_scale",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-12-19",
-   "at": "2026-12-19T04:58:09+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-12-19",
-   "at": "2026-12-19T04:58:08+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"

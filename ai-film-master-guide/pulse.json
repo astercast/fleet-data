@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-22T06:35:31Z",
+ "generated_at": "2026-12-22T16:41:57Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-22T06:35:31Z",
+ "last_data_change_at": "2026-12-22T16:41:57Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
-   "items": 582,
-   "checked_at": "2026-12-22T06:35:29Z",
-   "last_ok_at": "2026-12-22T06:35:29Z",
+   "items": 592,
+   "checked_at": "2026-12-22T16:41:54Z",
+   "last_ok_at": "2026-12-22T16:41:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-22T06:35:31Z",
-   "last_ok_at": "2026-12-22T06:35:31Z",
+   "checked_at": "2026-12-22T16:41:57Z",
+   "last_ok_at": "2026-12-22T16:41:57Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-22T06:35:29Z",
-   "last_ok_at": "2026-12-22T06:35:29Z",
+   "checked_at": "2026-12-22T16:41:54Z",
+   "last_ok_at": "2026-12-22T16:41:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-22T06:35:29Z",
-   "last_ok_at": "2026-12-22T06:35:29Z",
+   "checked_at": "2026-12-22T16:41:55Z",
+   "last_ok_at": "2026-12-22T16:41:55Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,91 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-22T06:35:29Z",
-   "last_ok_at": "2026-12-22T06:35:29Z",
+   "checked_at": "2026-12-22T16:41:54Z",
+   "last_ok_at": "2026-12-22T16:41:54Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Maximilian228/Geode-SANA-Video-2.0-5B",
+   "ref": "https://huggingface.co/Maximilian228/Geode-SANA-Video-2.0-5B"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: natalie5/SANA-Video_2.5-Reuploaded",
+   "ref": "https://huggingface.co/natalie5/SANA-Video_2.5-Reuploaded"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: kgrujcic-tt/minimax-h3-qb2",
+   "ref": "https://huggingface.co/kgrujcic-tt/minimax-h3-qb2"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "ref": "http://arxiv.org/abs/2612.35525v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "ref": "http://arxiv.org/abs/2612.35523v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+   "ref": "http://arxiv.org/abs/2612.35497v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+   "ref": "http://arxiv.org/abs/2612.35237v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: View4D: Synchronized Multi-View Video Generation in the Open World",
+   "ref": "http://arxiv.org/abs/2612.35197v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
+   "ref": "http://arxiv.org/abs/2612.34850v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection",
+   "ref": "http://arxiv.org/abs/2612.34654v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport",
+   "ref": "http://arxiv.org/abs/2612.34562v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
+   "ref": "http://arxiv.org/abs/2612.34419v1"
+  },
+  {
+   "at": "2026-12-22T16:41:57Z",
+   "kind": "paper",
+   "title": "New arXiv paper: ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing",
+   "ref": "http://arxiv.org/abs/2612.34284v1"
+  },
   {
    "at": "2026-12-22T06:35:31Z",
    "kind": "price-signal",
@@ -345,84 +423,6 @@
    "kind": "paper",
    "title": "New arXiv paper: Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering",
    "ref": "http://arxiv.org/abs/2612.33823v1"
-  },
-  {
-   "at": "2026-12-22T06:35:31Z",
-   "kind": "paper",
-   "title": "New arXiv paper: CineDirector: Grounding Narrative Progression in Observation for Multi-Shot Video Generation",
-   "ref": "http://arxiv.org/abs/2612.33548v1"
-  },
-  {
-   "at": "2026-12-22T06:35:31Z",
-   "kind": "paper",
-   "title": "New arXiv paper: FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks",
-   "ref": "http://arxiv.org/abs/2612.33372v1"
-  },
-  {
-   "at": "2026-12-22T06:35:31Z",
-   "kind": "paper",
-   "title": "New arXiv paper: GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation",
-   "ref": "http://arxiv.org/abs/2612.32805v1"
-  },
-  {
-   "at": "2026-12-22T06:35:31Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Act by Drawing: Robot Actions as Pixels for World Action Models",
-   "ref": "http://arxiv.org/abs/2612.32223v1"
-  },
-  {
-   "at": "2026-12-22T06:35:31Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Orlando: One Video Generator for Sign Language Production and Understanding",
-   "ref": "http://arxiv.org/abs/2612.31740v1"
-  },
-  {
-   "at": "2026-12-22T06:35:31Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Video KV Cache Compression via Coverage-Aware Selection",
-   "ref": "http://arxiv.org/abs/2612.31482v1"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: CheneyWong/ACL2027-CLIP-Retrieval",
-   "ref": "https://huggingface.co/CheneyWong/ACL2027-CLIP-Retrieval"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: TianxingWu/WorldFlow",
-   "ref": "https://huggingface.co/TianxingWu/WorldFlow"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ReDiverse/FastFrames-L-ReDiverse",
-   "ref": "https://huggingface.co/ReDiverse/FastFrames-L-ReDiverse"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse",
-   "ref": "https://huggingface.co/ReDiverse/HunyuanVideo-1.5-lightx2v-ReDiverse"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ReDiverse/CausVid-14B-ReDiverse",
-   "ref": "https://huggingface.co/ReDiverse/CausVid-14B-ReDiverse"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ReDiverse/Krea-Realtime-14B-ReDiverse",
-   "ref": "https://huggingface.co/ReDiverse/Krea-Realtime-14B-ReDiverse"
-  },
-  {
-   "at": "2026-12-21T22:33:35Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse",
-   "ref": "https://huggingface.co/ReDiverse/DMAD-Wan2.1-1.3B-ReDiverse"
   }
  ]
 }
