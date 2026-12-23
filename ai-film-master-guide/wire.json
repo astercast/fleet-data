@@ -1,7 +1,27 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-23T13:37:42Z",
+ "generated_at": "2026-12-23T20:37:57Z",
  "items": [
+  {
+   "id": "hf-yebo0216best/DySink",
+   "at": "2026-12-23T18:06:00Z",
+   "model": "yebo0216best/DySink",
+   "title": "New text-to-video model listed on Hugging Face: yebo0216best/DySink",
+   "url": "https://huggingface.co/yebo0216best/DySink",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Rootport/Nz-LTX23-weights",
+   "at": "2026-12-23T13:56:39Z",
+   "model": "Rootport/Nz-LTX23-weights",
+   "title": "New text-to-video model listed on Hugging Face: Rootport/Nz-LTX23-weights",
+   "url": "https://huggingface.co/Rootport/Nz-LTX23-weights",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-kyujinpy/WAN-Alpha-v1.0",
    "at": "2026-12-23T08:46:29Z",
@@ -389,6 +409,16 @@
    "title": "New text-to-video model listed on Hugging Face: Maximilian228/Geode-MiniMax-H3",
    "url": "https://huggingface.co/Maximilian228/Geode-MiniMax-H3",
    "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "gh-comfyui-v0.50.0",
+   "at": "2026-12-22T20:09:13Z",
+   "model": "comfyui",
+   "title": "comfyui release: v0.50.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+   "kind": "release",
    "label": "Unconfirmed",
    "source": "heartbeat"
   },
@@ -1468,36 +1498,6 @@
    "model": "Vidu Q4 Preview",
    "title": "Vidu Q4 Preview: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.vidu.com/pricing",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Gen-4.5-2026-12-21",
-   "at": "2026-12-21T05:18:33+00:00",
-   "model": "Runway Gen-4.5",
-   "title": "Runway Gen-4.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.techtimes.com/articles/326994/20260908/runway-ai-hits-200m-arr-enterprise-video-adoption-triples-existing-spend.htm",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Mirage Tesseract-2026-12-21",
-   "at": "2026-12-21T05:18:30+00:00",
-   "model": "Mirage Tesseract",
-   "title": "Mirage Tesseract: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://mirage.app/tesseract",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Vidu S2-2026-12-21",
-   "at": "2026-12-21T05:18:21+00:00",
-   "model": "Vidu S2",
-   "title": "Vidu S2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.prnewswire.com/news-releases/shengshu-technology-unveils-vidu-s2-bringing-real-time-interaction-and-editing-to-ai-video-302879976.html",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"

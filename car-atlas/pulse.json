@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-23T13:40:04Z",
+ "generated_at": "2026-12-23T20:40:26Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-22T23:02:07Z",
+ "last_data_change_at": "2026-12-23T20:40:26Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-23T13:40:04Z",
-   "last_ok_at": "2026-12-23T13:40:04Z",
+   "items": 57,
+   "checked_at": "2026-12-23T20:40:25Z",
+   "last_ok_at": "2026-12-23T20:40:25Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,62 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12493,
-   "checked_at": "2026-12-23T13:40:04Z",
-   "last_ok_at": "2026-12-23T13:40:04Z",
+   "items": 12496,
+   "checked_at": "2026-12-23T20:40:26Z",
+   "last_ok_at": "2026-12-23T20:40:26Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "18k-Mile 2015 Land Rover Range Rover HSE",
+   "ref": "https://bringatrailer.com/listing/2015-land-rover-range-rover-80/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "2008 Audi A4 2.0T Avant S Line Sport Quattro 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2008-audi-a4-64/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "2017 Audi A4 2.0T Quattro Premium Plus 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2017-audi-a4-12/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "One-Owner 2001 Porsche 911 Turbo Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2001-porsche-911-turbo-coupe-163/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "13k-Mile 2001 Plymouth Prowler w/Trailer",
+   "ref": "https://bringatrailer.com/listing/2001-plymouth-prowler-59/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "5.3L-Powered 1988 Toyota Land Cruiser FJ62",
+   "ref": "https://bringatrailer.com/listing/1988-toyota-land-cruiser-fj62-271/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "2,100-Mile 2024 Ford Bronco Raptor Code Orange",
+   "ref": "https://bringatrailer.com/listing/2024-ford-bronco-raptor-19/"
+  },
+  {
+   "at": "2026-12-23T20:40:26Z",
+   "kind": "sale",
+   "title": "383-Powered 1967 Chevrolet Camaro Convertible",
+   "ref": "https://bringatrailer.com/listing/1967-chevrolet-camaro-569/"
+  },
   {
    "at": "2026-12-22T23:02:07Z",
    "kind": "sale",
@@ -342,54 +390,6 @@
    "kind": "sale",
    "title": "2004 Porsche 911 Carrera 4S Coupe 6-Speed",
    "ref": "https://bringatrailer.com/listing/2004-porsche-911-carrera-4s-coupe-53/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "Fuel-Injected 1971 Volkswagen Type 2 Westfalia",
-   "ref": "https://bringatrailer.com/listing/1971-volkswagen-bus-t2-bay-window-15/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "1991 Toyota Supra Turbo 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1991-toyota-supra-60/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "35k-Mile, Redline Red 2007 Porsche 911 Turbo Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2007-porsche-911-turbo-coupe-236-2/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "8k-Mile 2016 Dodge Viper SRT ACR",
-   "ref": "https://bringatrailer.com/listing/2016-dodge-viper-srt-acr-coupe-17/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "23k-Mile 2002 Porsche 911 GT2",
-   "ref": "https://bringatrailer.com/listing/2002-porsche-911-gt2-54/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "19k-Mile 2014 Chevrolet Corvette Stingray Convertible Z51 2LT",
-   "ref": "https://bringatrailer.com/listing/2014-chevrolet-corvette-stingray-convertible-67/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "Supercharged, 33k-Mile 2004 Chevrolet Corvette Z06",
-   "ref": "https://bringatrailer.com/listing/2004-chevrolet-corvette-z06-221/"
-  },
-  {
-   "at": "2026-12-18T21:57:13Z",
-   "kind": "sale",
-   "title": "1972 Chevrolet Corvette Coupe 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1972-chevrolet-corvette-coupe-124/"
   }
  ]
 }
