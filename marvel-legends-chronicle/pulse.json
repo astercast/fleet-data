@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-22T12:03:34Z",
+ "generated_at": "2026-12-23T11:48:24Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-22T12:03:34Z",
+ "last_data_change_at": "2026-12-23T11:48:24Z",
  "sources": [
   {
    "id": "cmdstore",
    "label": "CMDStore catalog",
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
-   "items": 57,
-   "checked_at": "2026-12-22T12:03:31Z",
-   "last_ok_at": "2026-12-22T12:03:31Z",
+   "items": 53,
+   "checked_at": "2026-12-23T11:48:21Z",
+   "last_ok_at": "2026-12-23T11:48:21Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-22T12:03:34Z",
-   "last_ok_at": "2026-12-22T12:03:34Z",
+   "checked_at": "2026-12-23T11:48:24Z",
+   "last_ok_at": "2026-12-23T11:48:24Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-22T12:03:34Z",
-   "last_ok_at": "2026-12-22T12:03:34Z",
+   "checked_at": "2026-12-23T11:48:24Z",
+   "last_ok_at": "2026-12-23T11:48:24Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,19 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-22T12:03:34Z",
-   "last_ok_at": "2026-12-22T12:03:34Z",
+   "checked_at": "2026-12-23T11:48:24Z",
+   "last_ok_at": "2026-12-23T11:48:24Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-23T11:48:24Z",
+   "kind": "story",
+   "title": "As James Marsden Returns in 'Avengers: Doomsday', Disney Store Unveils Cyclops Visor for 'X-Men '97' Fans - Inside the Magic",
+   "ref": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkJidGZ3VTdWV2FsUkNRaVViaW9Ld3g2RjI5V2toZkwwWHpUNHBHMkRhLUpxcXA0emNMTmNMTkRoQmR3Q2NkbXFEbmdFUnc5UzVfVnRmbE0wM1ltOWZSX3JOTmEyLWRIRXRNTEl0WlVRdElJblk2V001M1VDa0FOcXFPMlZ4QmdWa05jZkdSbmpHaXpENHVYeEZ6eUpIWkJTbEFQMGtLUmdkRy16ei15bXJmLUJPLV9zSy1RMVNPOWJxYl8wbnhuUS1hN3ZrMEQzaXc?oc=5"
+  },
   {
    "at": "2026-12-22T12:03:34Z",
    "kind": "story",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Hasbro Unveils New Transformers, Marvel, and Star Wars Toys at CCXP Brazil - The Movie Blog",
    "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0Q2YVFSTUduOTF1Q3NfMW5udS1Ca08yOTRjWGFmckRzMDZuVTFhT25fZTV6RnNMVDBqQ2RER3d1OXFzREJsZVpVeGp2SWVVdmR4SGxfa3JfZkIzVHhZbjNMMlNDSVNOZVFiVVhDdWhsLURXTlhLanR1c2tQYkh4LUZXcWVZc3pQdkVVd1JjWm85VWhIMDRpZzVfeC16MkpHQ1dzYnFpZjBBaDJMVTh3?oc=5"
-  },
-  {
-   "at": "2026-12-09T18:22:44Z",
-   "kind": "story",
-   "title": "Spider-Man Goes Cosmic with New Technarachnid Suit in Marvel Legends - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcmNnNkxOVzh4bVA3RDc5M3FBY21hVDNWcWRQTTd1SHZzRTZtYXN6cE9DNmdhM2RYTUF5NEdxLUd3aFpmQ01vbjd0RWpDc3NFUnZ6TzVfU0UxNlI5NFR0Ym10MFE3NDdUUmo1VWFLQU51R0JIeU1fMHJiNGFXTXRxQ2lnajJuU3hyTmZnZGEyT25ic3BROVUyRi1pd19DSGxzTGh0OGZPMFY4dFE?oc=5"
   }
  ]
 }
