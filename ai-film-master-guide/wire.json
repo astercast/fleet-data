@@ -1,7 +1,27 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-23T05:52:53Z",
+ "generated_at": "2026-12-23T13:37:42Z",
  "items": [
+  {
+   "id": "hf-kyujinpy/WAN-Alpha-v1.0",
+   "at": "2026-12-23T08:46:29Z",
+   "model": "kyujinpy/WAN-Alpha-v1.0",
+   "title": "New text-to-video model listed on Hugging Face: kyujinpy/WAN-Alpha-v1.0",
+   "url": "https://huggingface.co/kyujinpy/WAN-Alpha-v1.0",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ebartrum/SyncStream",
+   "at": "2026-12-23T08:44:27Z",
+   "model": "ebartrum/SyncStream",
+   "title": "New text-to-video model listed on Hugging Face: ebartrum/SyncStream",
+   "url": "https://huggingface.co/ebartrum/SyncStream",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-23",
    "at": "2026-12-23T05:52:44+00:00",
@@ -1478,26 +1498,6 @@
    "model": "Vidu S2",
    "title": "Vidu S2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.prnewswire.com/news-releases/shengshu-technology-unveils-vidu-s2-bringing-real-time-interaction-and-editing-to-ai-video-302879976.html",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-LTX-2.5-2026-12-21",
-   "at": "2026-12-21T05:18:12+00:00",
-   "model": "LTX-2.5",
-   "title": "LTX-2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://intelligibberish.com/articles/best-local-video-generation-models-by-vram/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Gemini Omni-2026-12-21",
-   "at": "2026-12-21T05:18:04+00:00",
-   "model": "Gemini Omni",
-   "title": "Gemini Omni: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
