@@ -1,132 +1,12 @@
 {
  "format": "price-watch-reported/1",
- "generated_at": "2026-12-22T23:02:07Z",
+ "generated_at": "2026-12-23T05:56:44Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
  },
  "note": "Reported intake from Bring a Trailer completed results, facts only (title, price, date, link). 'certified' here means the row meets the atlas's published-source rule and matched exactly one atlas model; these rows are staged intake and are NOT part of the certified set in price-watch.json, which stays hand-certified. A 'Bid to' result is never a sale and never appears here; bid-to and unmatched results live in atlas-wants.json only.",
  "results": [
-  {
-   "title": "1984 Porsche 911 Carrera Coupe",
-   "url": "https://bringatrailer.com/listing/1984-porsche-911-carrera-coupe-94/",
-   "price": 65000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "porsche",
-   "model": "911",
-   "makeName": "Porsche",
-   "modelName": "911",
-   "classification": "certified"
-  },
-  {
-   "title": "2006 Ford GT Heritage Edition",
-   "url": "https://bringatrailer.com/listing/2006-ford-gt-240/",
-   "price": 796000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "ford",
-   "model": "gt",
-   "makeName": "Ford",
-   "modelName": "GT (GT40 lineage)",
-   "classification": "certified"
-  },
-  {
-   "title": "37k-Mile 2011 Porsche 911 Carrera GTS Cabriolet",
-   "url": "https://bringatrailer.com/listing/2011-porsche-911-carrera-gts-67/",
-   "price": 71000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "porsche",
-   "model": "911",
-   "makeName": "Porsche",
-   "modelName": "911",
-   "classification": "certified"
-  },
-  {
-   "title": "2013 Land Rover Range Rover Sport Supercharged",
-   "url": "https://bringatrailer.com/listing/2013-land-rover-range-rover-sport-125/",
-   "price": 18000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "land-rover",
-   "model": "range-rover",
-   "makeName": "Land Rover",
-   "modelName": "Range Rover",
-   "classification": "certified"
-  },
-  {
-   "title": "1968 Chevrolet Camaro Convertible 327 3-Speed",
-   "url": "https://bringatrailer.com/listing/1968-chevrolet-camaro-474/",
-   "price": 45000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": true,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "chevrolet",
-   "model": "camaro",
-   "makeName": "Chevrolet",
-   "modelName": "Camaro",
-   "classification": "certified"
-  },
-  {
-   "title": "Ultraviolet 2024 Porsche 911 S/T",
-   "url": "https://bringatrailer.com/listing/2024-porsche-911-s-t-34/",
-   "price": 795959,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "porsche",
-   "model": "911",
-   "makeName": "Porsche",
-   "modelName": "911",
-   "classification": "certified"
-  },
-  {
-   "title": "38k-Mile 1997 BMW M3 Coupe 5-Speed",
-   "url": "https://bringatrailer.com/listing/1997-bmw-m3-342/",
-   "price": 51000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "bmw",
-   "model": "m3",
-   "makeName": "BMW",
-   "modelName": "M3",
-   "classification": "certified"
-  },
-  {
-   "title": "1982 DeLorean DMC-12 5-Speed",
-   "url": "https://bringatrailer.com/listing/1982-delorean-dmc-12-56/",
-   "price": 51000,
-   "currency": "USD",
-   "ended": "2026-12-22",
-   "noreserve": false,
-   "house": "Bring a Trailer",
-   "status": "sold",
-   "make": "delorean",
-   "model": "dmc-12",
-   "makeName": "DeLorean",
-   "modelName": "DMC-12",
-   "classification": "certified"
-  },
   {
    "title": "2006 Saab 9-3 Aero Convertible 6-Speed",
    "url": "https://bringatrailer.com/listing/2006-saab-9-3-52/",
@@ -140,7 +20,8 @@
    "model": "9-3",
    "makeName": "Saab",
    "modelName": "9-3",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "2016 Ford Mustang Shelby GT350",
@@ -155,7 +36,8 @@
    "model": "mustang",
    "makeName": "Ford",
    "modelName": "Mustang",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "Original-Owner 2012 Ford Mustang SMS 302 White Label Coupe 6-Speed",
@@ -170,7 +52,8 @@
    "model": "mustang",
    "makeName": "Ford",
    "modelName": "Mustang",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "1966 MG MGB Roadster 5-Speed",
@@ -185,7 +68,8 @@
    "model": "mgb",
    "makeName": "MG",
    "modelName": "MGB",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": false
   },
   {
    "title": "1952 Jaguar XK120 Fixed Head Coupe",
@@ -200,7 +84,8 @@
    "model": "xk120",
    "makeName": "Jaguar",
    "modelName": "XK120",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "22-Years-Owned 1984 Mazda RX-7 GS 5-Speed Project",
@@ -215,7 +100,8 @@
    "model": "rx-7",
    "makeName": "Mazda",
    "modelName": "RX-7",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "1987 Porsche 911 Carrera Targa DP935 I",
@@ -230,7 +116,8 @@
    "model": "911",
    "makeName": "Porsche",
    "modelName": "911",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "1963 Chevrolet Corvette Split-Window Coupe L75 327/300 4-Speed",
@@ -245,7 +132,8 @@
    "model": "corvette",
    "makeName": "Chevrolet",
    "modelName": "Corvette",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "27-Years-Owned 1997 Dodge Viper GTS",
@@ -260,7 +148,8 @@
    "model": "viper",
    "makeName": "Dodge",
    "modelName": "Viper",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "2015 Jeep Wrangler Unlimited Sahara",
@@ -275,7 +164,8 @@
    "model": "wrangler",
    "makeName": "Jeep",
    "modelName": "Wrangler",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   },
   {
    "title": "39k-Mile 2013 Dodge Challenger R/T 6-Speed",
@@ -290,7 +180,8 @@
    "model": "challenger",
    "makeName": "Dodge",
    "modelName": "Challenger",
-   "classification": "certified"
+   "classification": "certified",
+   "vpicMakeKnown": true
   }
  ]
 }

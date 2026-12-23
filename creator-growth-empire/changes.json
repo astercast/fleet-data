@@ -1,6 +1,63 @@
 {
  "changes": [
   {
+   "id": "cw-roblox-is-facing-200-lawsuits-the-ftc-just-filed-e815bd",
+   "platform": "other",
+   "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
+   "summary": "The controversy surrounding Roblox’s child safety practices has hit a boiling point. Today, the Federal Trade Commission announced that it is joining forces with Pennsylvania and Utah to sue Roblox and CEO David Baszucki for allegedly “failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections” […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-23T05:52:53Z",
+   "announced_at": "2026-12-23T00:02:20Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/"
+    }
+   ],
+   "category": "legal",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "tt-gen-z-visits-to-movie-theaters-are-up-35-since-2-f47a6e",
+   "platform": "tiktok",
+   "title": "Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why",
+   "summary": "The increasing accessibility, scale, and youth appeal of digital entertainment experiences have spawned widespread claims that the theatrical moviegoing experience is in decline. Cinema United has other ideas. The trade organization formerly known as the National Organization of Theatre Owners released its Exhibition Impact Report for 2026, and the dispatch delivers plenty of good news for fans […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-23T05:52:53Z",
+   "announced_at": "2026-12-22T23:22:00Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/"
+    }
+   ],
+   "category": "policy",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "fb-meta-will-scan-muse-interactions-for-ad-targetin-9a5d23",
+   "platform": "facebook",
+   "title": "Meta will scan Muse interactions for ad targeting data",
+   "summary": "<p>Axios reported that the artificial intelligence agent will share summary profiles of users&rsquo; interests and shopping to refine ad tracking systems.</p>",
+   "detected_at": "2026-12-23T05:52:53Z",
+   "announced_at": "2026-12-22T19:43:23Z",
+   "effective_at": null,
+   "source_url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/",
+   "sources": [
+    {
+     "name": "Social Media Today",
+     "url": "https://www.socialmediatoday.com/news/meta-will-scan-muse-interactions-for-ad-targeting-data/886651/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "yt-top-50-most-subscribed-youtube-channels-worldwid-d77198",
    "platform": "youtube",
    "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026",
@@ -3045,8 +3102,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-22T06:35:31Z",
+ "generated_at": "2026-12-23T05:52:53Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "version": "1.7.0"
 }

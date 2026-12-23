@@ -1,9 +1,9 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-22T23:02:07Z",
+ "generated_at": "2026-12-23T05:56:44Z",
  "stale_after_h": 26,
- "healthy": false,
- "sources_ok": 1,
+ "healthy": true,
+ "sources_ok": 2,
  "sources_total": 2,
  "last_data_change_at": "2026-12-22T23:02:07Z",
  "sources": [
@@ -12,9 +12,9 @@
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 72,
-   "checked_at": "2026-12-22T23:02:00Z",
-   "last_ok_at": "2026-12-22T23:02:00Z",
+   "items": 36,
+   "checked_at": "2026-12-23T05:56:44Z",
+   "last_ok_at": "2026-12-23T05:56:44Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -22,12 +22,12 @@
    "id": "nhtsa-vpic",
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
-   "ok": false,
+   "ok": true,
    "items": 12493,
-   "checked_at": "2026-12-22T23:02:07Z",
-   "last_ok_at": "2026-12-22T16:44:33Z",
-   "error": "http 503",
-   "fails_in_a_row": 1
+   "checked_at": "2026-12-23T05:56:44Z",
+   "last_ok_at": "2026-12-23T05:56:44Z",
+   "error": null,
+   "fails_in_a_row": 0
   }
  ],
  "changes": [
