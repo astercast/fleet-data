@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-23T20:41:06Z",
+ "generated_at": "2026-12-24T01:26:44Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "8.9 h old, limit 50 h"
+     "13.6 h old, limit 50 h"
     ],
     [
      "sources",
@@ -80,8 +80,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.9,
-   "changed_age_h": 8.9,
+   "data_age_h": 13.6,
+   "changed_age_h": 13.6,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "8.9 h old, limit 50 h"
+     "13.6 h old, limit 50 h"
     ],
     [
      "sources",
@@ -136,7 +136,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.9,
+   "data_age_h": 13.6,
    "changed_age_h": null,
    "sources": [
     {
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 164,
+     "fails": 165,
      "items": 0
     },
     {
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 164,
+     "fails": 165,
      "items": 0
     },
     {
@@ -335,24 +335,24 @@
      "id": "lane-streamers",
      "ok": true,
      "fails": 0,
-     "items": 32
+     "items": 24
     },
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 164,
+     "fails": 165,
      "items": 0
     },
     {
      "id": "lane-wiki",
      "ok": true,
      "fails": 0,
-     "items": 15
+     "items": 0
     },
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 164,
+     "fails": 165,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "8.9 h old, limit 50 h"
+     "13.6 h old, limit 50 h"
     ],
     [
      "sources",
@@ -385,8 +385,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.9,
-   "changed_age_h": 8.9,
+   "data_age_h": 13.6,
+   "changed_age_h": 13.6,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "8.9 h old, limit 50 h"
+     "13.6 h old, limit 50 h"
     ],
     [
      "sources",
@@ -454,7 +454,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 8.9,
+   "data_age_h": 13.6,
    "changed_age_h": null,
    "sources": [
     {
@@ -506,7 +506,7 @@
      "id": "bat",
      "ok": true,
      "fails": 0,
-     "items": 57
+     "items": 78
     },
     {
      "id": "nhtsa-vpic",
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 14.7,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "liquipedia",
@@ -595,7 +595,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 21.6,
+   "changed_age_h": 26.4,
    "sources": [
     {
      "id": "store",

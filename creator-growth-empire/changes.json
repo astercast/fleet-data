@@ -1,6 +1,44 @@
 {
  "changes": [
   {
+   "id": "ki-walmart-is-putting-creators-to-work-for-major-re-4b095a",
+   "platform": "kick",
+   "title": "Walmart is putting creators to work for major retail brands",
+   "summary": "Recent research consistently shows that consumers are more likely to purchase products that are endorsed by creators, so Walmart is bringing those trusted voices to its ad partners. The retail chain has launched Walmart Creator for Advertisers, a pilot program that extends the reach of Walmart’s existing creator network. To kick off its ad pilot, Walmart is […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-24T01:23:42Z",
+   "announced_at": "2026-12-23T23:03:30Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/23/walmart-creator-for-advertisers-retail-network/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/23/walmart-creator-for-advertisers-retail-network/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
+   "id": "tt-the-new-1-a-small-proportion-of-tiktok-live-view-2086ff",
+   "platform": "tiktok",
+   "title": "The new 1%: A small proportion of TikTok Live viewers deliver more than 90% of gift value",
+   "summary": "TikTok Live is projected to reach $77 billion in sales next year, but those earnings are not evenly distributed among the format’s streamers — nor are they doled out by the majority of viewers. According to tracking platform TikMonitor, 1% of TikTok Live gifters since April 2026 were responsible for 92% of all gift volume during that period. […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-24T01:23:42Z",
+   "announced_at": "2026-12-23T21:24:26Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/23/tiktok-live-gift-percentage-tik-monitor/"
+    }
+   ],
+   "category": "algorithm",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "cw-roblox-is-facing-200-lawsuits-the-ftc-just-filed-e815bd",
    "platform": "other",
    "title": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
@@ -3102,8 +3140,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-23T05:52:53Z",
+ "generated_at": "2026-12-24T01:23:42Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "version": "1.7.0"
 }
