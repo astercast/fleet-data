@@ -1,7 +1,17 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-24T01:23:42Z",
+ "generated_at": "2026-12-24T10:09:38Z",
  "items": [
+  {
+   "id": "hf-AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
+   "at": "2026-12-24T08:36:35Z",
+   "model": "AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
+   "title": "New text-to-video model listed on Hugging Face: AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
+   "url": "https://huggingface.co/AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-24",
    "at": "2026-12-24T01:23:25+00:00",
@@ -413,12 +423,52 @@
    "source": "heartbeat"
   },
   {
+   "id": "arxiv-2612.39604v1",
+   "at": "2026-12-23T17:47:33Z",
+   "model": "",
+   "title": "New arXiv paper: Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+   "url": "http://arxiv.org/abs/2612.39604v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.39190v1",
+   "at": "2026-12-23T14:24:44Z",
+   "model": "",
+   "title": "New arXiv paper: CineRef: Cinematic Reference-Guided Video Generation",
+   "url": "http://arxiv.org/abs/2612.39190v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "hf-Rootport/Nz-LTX23-weights",
    "at": "2026-12-23T13:56:39Z",
    "model": "Rootport/Nz-LTX23-weights",
    "title": "New text-to-video model listed on Hugging Face: Rootport/Nz-LTX23-weights",
    "url": "https://huggingface.co/Rootport/Nz-LTX23-weights",
    "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.39026v1",
+   "at": "2026-12-23T12:49:24Z",
+   "model": "",
+   "title": "New arXiv paper: TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+   "url": "http://arxiv.org/abs/2612.39026v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.38631v1",
+   "at": "2026-12-23T09:01:33Z",
+   "model": "",
+   "title": "New arXiv paper: ConvT3: Structured State Kernels for Convolutional State Space Models",
+   "url": "http://arxiv.org/abs/2612.38631v1",
+   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   },
@@ -439,6 +489,16 @@
    "title": "New text-to-video model listed on Hugging Face: ebartrum/SyncStream",
    "url": "https://huggingface.co/ebartrum/SyncStream",
    "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.38532v1",
+   "at": "2026-12-23T08:03:59Z",
+   "model": "",
+   "title": "New arXiv paper: PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation",
+   "url": "http://arxiv.org/abs/2612.38532v1",
+   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   },
@@ -803,6 +863,36 @@
    "source": "heartbeat"
   },
   {
+   "id": "arxiv-2612.38337v1",
+   "at": "2026-12-23T05:03:04Z",
+   "model": "",
+   "title": "New arXiv paper: KDA: Kernel Design Agents",
+   "url": "http://arxiv.org/abs/2612.38337v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.38307v1",
+   "at": "2026-12-23T04:39:37Z",
+   "model": "",
+   "title": "New arXiv paper: MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+   "url": "http://arxiv.org/abs/2612.38307v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.38254v1",
+   "at": "2026-12-23T03:37:58Z",
+   "model": "",
+   "title": "New arXiv paper: Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
+   "url": "http://arxiv.org/abs/2612.38254v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "hf-Maximilian228/Geode-MiniMax-H3",
    "at": "2026-12-23T03:35:22Z",
    "model": "Maximilian228/Geode-MiniMax-H3",
@@ -823,11 +913,31 @@
    "source": "heartbeat"
   },
   {
+   "id": "arxiv-2612.37847v1",
+   "at": "2026-12-22T19:32:55Z",
+   "model": "",
+   "title": "New arXiv paper: PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
+   "url": "http://arxiv.org/abs/2612.37847v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
    "id": "arxiv-2612.37754v1",
    "at": "2026-12-22T18:59:59Z",
    "model": "",
    "title": "New arXiv paper: EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
    "url": "http://arxiv.org/abs/2612.37754v1",
+   "kind": "paper",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "arxiv-2612.37775v1",
+   "at": "2026-12-22T18:59:44Z",
+   "model": "",
+   "title": "New arXiv paper: EverMem: Online Updating and Evolving World States for Long Video Generation",
+   "url": "http://arxiv.org/abs/2612.37775v1",
    "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
@@ -1389,116 +1499,6 @@
    "title": "New text-to-video model listed on Hugging Face: sayakpaul/MiniMax-H3-Residual-Forecast",
    "url": "https://huggingface.co/sayakpaul/MiniMax-H3-Residual-Forecast",
    "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.36132v1",
-   "at": "2026-12-22T02:14:48Z",
-   "model": "",
-   "title": "New arXiv paper: CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping",
-   "url": "http://arxiv.org/abs/2612.36132v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.36125v1",
-   "at": "2026-12-22T02:03:07Z",
-   "model": "",
-   "title": "New arXiv paper: VE-Coder: Harnessing Coding Agents for Video Editing",
-   "url": "http://arxiv.org/abs/2612.36125v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-anyMODE/minimax-h3-fl2va-turbo-8step",
-   "at": "2026-12-21T22:57:50Z",
-   "model": "anyMODE/minimax-h3-fl2va-turbo-8step",
-   "title": "New text-to-video model listed on Hugging Face: anyMODE/minimax-h3-fl2va-turbo-8step",
-   "url": "https://huggingface.co/anyMODE/minimax-h3-fl2va-turbo-8step",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-CheneyWong/ACL2027-CLIP-Retrieval",
-   "at": "2026-12-21T21:54:55Z",
-   "model": "CheneyWong/ACL2027-CLIP-Retrieval",
-   "title": "New text-to-video model listed on Hugging Face: CheneyWong/ACL2027-CLIP-Retrieval",
-   "url": "https://huggingface.co/CheneyWong/ACL2027-CLIP-Retrieval",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-TianxingWu/WorldFlow",
-   "at": "2026-12-21T21:46:10Z",
-   "model": "TianxingWu/WorldFlow",
-   "title": "New text-to-video model listed on Hugging Face: TianxingWu/WorldFlow",
-   "url": "https://huggingface.co/TianxingWu/WorldFlow",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.35777v1",
-   "at": "2026-12-21T20:08:04Z",
-   "model": "",
-   "title": "New arXiv paper: Image-Space Physical Problem Solving",
-   "url": "http://arxiv.org/abs/2612.35777v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.35768v1",
-   "at": "2026-12-21T20:02:37Z",
-   "model": "",
-   "title": "New arXiv paper: Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
-   "url": "http://arxiv.org/abs/2612.35768v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.35704v1",
-   "at": "2026-12-21T19:24:34Z",
-   "model": "",
-   "title": "New arXiv paper: The Pygmalion Problem in Video Generation Models",
-   "url": "http://arxiv.org/abs/2612.35704v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.35525v1",
-   "at": "2026-12-21T18:59:53Z",
-   "model": "",
-   "title": "New arXiv paper: TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-   "url": "http://arxiv.org/abs/2612.35525v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.35523v1",
-   "at": "2026-12-21T18:59:51Z",
-   "model": "",
-   "title": "New arXiv paper: States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-   "url": "http://arxiv.org/abs/2612.35523v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.35497v1",
-   "at": "2026-12-21T18:55:35Z",
-   "model": "",
-   "title": "New arXiv paper: GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
-   "url": "http://arxiv.org/abs/2612.35497v1",
-   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }

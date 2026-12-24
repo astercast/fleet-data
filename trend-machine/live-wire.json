@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T01:25:55.052Z",
- "refresh_at": "2026-12-24T01:24:26.937164+00:00",
+ "generated_at": "2026-12-24T10:11:54.122Z",
+ "refresh_at": "2026-12-24T10:10:29.091531+00:00",
  "method": "Lanes: one row per fetcher wired into pipeline/refresh.sh. The 16 file-writing lanes read pipeline/out/<lane>.json. Hit count is that file's array length, source labels are the hits' own recorded `source` values, and freshness compares the file's newest fetched_at (or, for an empty file, its write time) with data/trends.json's generated_at from the same refresh. TikTok and X write no file and are skip-by-design. Movers: per topic, latest stored velocity vs the latest stored point at or before 1h earlier, over the live velocity store merged with the resolution archive (scripts/resolution-lib.js mergeHistory); only pairs spanning 0.5 to 3h count, and the real span is published per mover. The YouTube (Invidious / direct) lane is retired (2026-10-13, DATAOPS-001): out of the refresh loop, stored file deleted, shown with its reason and no hits.",
  "honesty": "Zero invented data: a lane that recorded nothing says so, a file the latest refresh did not rewrite is labeled stale-skip with its hits excluded from the current total, skip-by-design lanes claim no hits, and movers are computed only from stored snapshot points. A topic with no ~1h pair is not a mover, however hot it looks.",
  "provenance": {
@@ -11,12 +11,12 @@
  },
  "counts": {
   "lanes": 18,
-  "lanes_live": 12,
-  "lanes_degraded": 3,
+  "lanes_live": 13,
+  "lanes_degraded": 2,
   "lanes_stale_skip": 0,
   "lanes_skip_by_design": 2,
   "lanes_retired": 1,
-  "current_hits": 474,
+  "current_hits": 496,
   "stale_hits_excluded": 0,
   "topics_live": 408,
   "movers_with_hour_pair": 0,
@@ -36,8 +36,8 @@
    "sources": [
     "google-trends"
    ],
-   "newest_fetched_at": "2026-12-24T01:23:45.493090+00:00",
-   "file_written_at": "2026-12-24T01:23:45.494Z",
+   "newest_fetched_at": "2026-12-24T10:09:42.004165+00:00",
+   "file_written_at": "2026-12-24T10:09:42.005Z",
    "detail": "Google Trends daily RSS (US)."
   },
   {
@@ -55,8 +55,8 @@
     "gnews-technology",
     "gnews-top"
    ],
-   "newest_fetched_at": "2026-12-24T01:23:46.959016+00:00",
-   "file_written_at": "2026-12-24T01:23:46.959Z",
+   "newest_fetched_at": "2026-12-24T10:09:43.411320+00:00",
+   "file_written_at": "2026-12-24T10:09:43.411Z",
    "detail": "Google News RSS: top / tech / entertainment / sports / AI feeds."
   },
   {
@@ -79,8 +79,8 @@
     "gnews-q:world news",
     "gnews-top"
    ],
-   "newest_fetched_at": "2026-12-24T01:23:59.734592+00:00",
-   "file_written_at": "2026-12-24T01:24:00.735Z",
+   "newest_fetched_at": "2026-12-24T10:09:56.270134+00:00",
+   "file_written_at": "2026-12-24T10:09:57.271Z",
    "detail": "Google News RSS topic searches."
   },
   {
@@ -93,7 +93,7 @@
    "current_hits": 0,
    "sources": [],
    "newest_fetched_at": null,
-   "file_written_at": "2026-12-24T01:24:00.992Z",
+   "file_written_at": "2026-12-24T10:09:57.545Z",
    "detail": "Reddit public JSON (r/popular, r/memes, r/gaming, r/Music, r/tiktok). PIPELINE.md records this lane as often 403 from datacenters, it skips gracefully; an empty rewritten file is the degraded record, never faked."
   },
   {
@@ -106,7 +106,7 @@
    "current_hits": 0,
    "sources": [],
    "newest_fetched_at": null,
-   "file_written_at": "2026-12-24T01:24:01.269Z",
+   "file_written_at": "2026-12-24T10:09:58.225Z",
    "detail": "Reddit subreddit RSS feeds, the lane that carries Reddit when the direct JSON lane is degraded."
   },
   {
@@ -115,13 +115,13 @@
    "fetcher": "pipeline/fetch_hn.py",
    "output_file": "pipeline/out/hn.json",
    "status": "live",
-   "hits": 50,
-   "current_hits": 50,
+   "hits": 49,
+   "current_hits": 49,
    "sources": [
     "hackernews"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:04.987612+00:00",
-   "file_written_at": "2026-12-24T01:24:04.988Z",
+   "newest_fetched_at": "2026-12-24T10:10:05.026539+00:00",
+   "file_written_at": "2026-12-24T10:10:05.026Z",
    "detail": "Hacker News top/best stories (public Firebase API)."
   },
   {
@@ -135,8 +135,8 @@
    "sources": [
     "mastodon-trends"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:05.366635+00:00",
-   "file_written_at": "2026-12-24T01:24:05.367Z",
+   "newest_fetched_at": "2026-12-24T10:10:05.676559+00:00",
+   "file_written_at": "2026-12-24T10:10:05.676Z",
    "detail": "Mastodon fediverse trending hashtags (/api/v1/trends/tags, repaired wave 20)."
   },
   {
@@ -150,8 +150,8 @@
    "sources": [
     "bluesky-trending"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:05.551641+00:00",
-   "file_written_at": "2026-12-24T01:24:05.552Z",
+   "newest_fetched_at": "2026-12-24T10:10:05.992197+00:00",
+   "file_written_at": "2026-12-24T10:10:05.992Z",
    "detail": "Bluesky trending topics (keyless public API)."
   },
   {
@@ -165,8 +165,8 @@
    "sources": [
     "lemmy-hot"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:06.078218+00:00",
-   "file_written_at": "2026-12-24T01:24:06.079Z",
+   "newest_fetched_at": "2026-12-24T10:10:06.579014+00:00",
+   "file_written_at": "2026-12-24T10:10:06.579Z",
    "detail": "Lemmy fediverse hot posts (lemmy.world public API, keyless). Added 2026-10-24 freshness widening: a second fediverse lane alongside Mastodon/Bluesky."
   },
   {
@@ -182,8 +182,8 @@
     "apple-music-chart",
     "apple-podcasts-chart"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:07.373511+00:00",
-   "file_written_at": "2026-12-24T01:24:07.373Z",
+   "newest_fetched_at": "2026-12-24T10:10:07.342364+00:00",
+   "file_written_at": "2026-12-24T10:10:07.343Z",
    "detail": "Completeness build B1 (2026-10-15): the board's first chart lane. Apple Marketing Tools keyless JSON feeds: US most-played songs, top free apps, top podcasts, 10 rows each. Evidence type: makeable (categories music / tech / culture), a chart row is something to make, never straight news. The fetcher saves an empty file on total failure, so the lane reads degraded rather than posing as live."
   },
   {
@@ -191,12 +191,14 @@
    "label": "Wikipedia (most read)",
    "fetcher": "pipeline/fetch_wiki.py",
    "output_file": "pipeline/out/wiki.json",
-   "status": "degraded",
-   "hits": 0,
-   "current_hits": 0,
-   "sources": [],
-   "newest_fetched_at": null,
-   "file_written_at": "2026-12-24T01:24:07.493Z",
+   "status": "live",
+   "hits": 15,
+   "current_hits": 15,
+   "sources": [
+    "wikipedia-most-read"
+   ],
+   "newest_fetched_at": "2026-12-24T10:10:07.593281+00:00",
+   "file_written_at": "2026-12-24T10:10:07.594Z",
    "detail": "Completeness build B2 (2026-10-15): lookup interest, the previous day's most-read English Wikipedia articles with view counts (Wikimedia REST API, keyless, one request). Evidence type: news (category news, listed apart on the board like other straight news). Housekeeping pages are filtered out by the fetcher; on failure it saves an empty file, so the lane reads degraded rather than posing as live."
   },
   {
@@ -210,8 +212,8 @@
    "sources": [
     "netflix-top10"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:07.895029+00:00",
-   "file_written_at": "2026-12-24T01:24:07.897Z",
+   "newest_fetched_at": "2026-12-24T10:10:08.608799+00:00",
+   "file_written_at": "2026-12-24T10:10:08.611Z",
    "detail": "Completeness build B3 (2026-10-15): streaming charts. Netflix's official all-weeks global TSV (903,899 bytes measured 2026-10-15), newest week only, top 5 of each of the four global charts, 20 hits at most. Evidence type: makeable (category entertainment). The fetcher saves an empty file on failure, so the lane reads degraded rather than posing as live."
   },
   {
@@ -247,8 +249,8 @@
     "yt-rss:VEVO",
     "yt-rss:pewdiepie"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:17.363962+00:00",
-   "file_written_at": "2026-12-24T01:24:18.365Z",
+   "newest_fetched_at": "2026-12-24T10:10:19.304066+00:00",
+   "file_written_at": "2026-12-24T10:10:20.305Z",
    "detail": "YouTube channel RSS with channel-page fallback, the lane that carries YouTube."
   },
   {
@@ -257,15 +259,16 @@
    "fetcher": "pipeline/fetch_streamers.py",
    "output_file": "pipeline/out/streamers.json",
    "status": "live",
-   "hits": 24,
-   "current_hits": 24,
+   "hits": 32,
+   "current_hits": 32,
    "sources": [
     "gnews-q:FaZe Clan OR OTK streamer",
     "gnews-q:Kai Cenat",
-    "gnews-q:Twitch streamer"
+    "gnews-q:Twitch streamer",
+    "gnews-q:streamer subathon OR TwitchCon"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:22.138821+00:00",
-   "file_written_at": "2026-12-24T01:24:23.140Z",
+   "newest_fetched_at": "2026-12-24T10:10:25.111038+00:00",
+   "file_written_at": "2026-12-24T10:10:26.111Z",
    "detail": "Wave 29: the Streamer Desk's live lane: Google News RSS searches for the streamer beat (Twitch streamers, the Desk's houses, tentpole events). Headlines only: this lane feeds the beat's news sense, never the Desk's directory facts, those are curated and sourced in data/streamer_desk.json. The fetcher saves an empty file on total failure, so the lane reads degraded rather than posing as live."
   },
   {
@@ -279,8 +282,8 @@
    "sources": [
     "steam"
    ],
-   "newest_fetched_at": "2026-12-24T01:24:26.834293+00:00",
-   "file_written_at": "2026-12-24T01:24:26.834Z",
+   "newest_fetched_at": "2026-12-24T10:10:28.981681+00:00",
+   "file_written_at": "2026-12-24T10:10:28.981Z",
    "detail": "Completeness wave (2026-10-15): Steam's keyless ISteamChartsService weekly rollup, names resolved via the store appdetails endpoint; the player-count lane. The fetcher ran natively on 2026-10-15 and its stored output is that run (25 games, Counter-Strike 2 on top at 1,280,126 peak players; the API rollup and Steam's official most-played chart agree at the top). The lane reads stale-skip only against the board's 2026-10-13 snapshot anchor: real hits, dated, excluded from the current total until the next full refresh."
   },
   {
