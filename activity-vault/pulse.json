@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-23T11:49:22Z",
+ "generated_at": "2026-12-24T11:56:28Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-23T11:48:27Z",
+ "last_data_change_at": "2026-12-24T11:55:32Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 384,
-   "checked_at": "2026-12-23T11:49:22Z",
-   "last_ok_at": "2026-12-23T11:49:22Z",
+   "checked_at": "2026-12-24T11:56:28Z",
+   "last_ok_at": "2026-12-24T11:56:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-23T11:48:29Z",
-   "last_ok_at": "2026-12-23T11:48:29Z",
+   "checked_at": "2026-12-24T11:55:34Z",
+   "last_ok_at": "2026-12-24T11:55:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-23T11:48:27Z",
-   "last_ok_at": "2026-12-23T11:48:27Z",
+   "checked_at": "2026-12-24T11:55:32Z",
+   "last_ok_at": "2026-12-24T11:55:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-23T11:48:28Z",
-   "last_ok_at": "2026-12-23T11:48:28Z",
+   "checked_at": "2026-12-24T11:55:34Z",
+   "last_ok_at": "2026-12-24T11:55:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-23T11:48:27Z",
-   "last_ok_at": "2026-12-23T11:48:27Z",
+   "checked_at": "2026-12-24T11:55:33Z",
+   "last_ok_at": "2026-12-24T11:55:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-23T11:48:27Z",
-   "last_ok_at": "2026-12-23T11:48:27Z",
+   "checked_at": "2026-12-24T11:55:33Z",
+   "last_ok_at": "2026-12-24T11:55:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,19 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-23T11:48:25Z",
-   "last_ok_at": "2026-12-23T11:48:25Z",
+   "checked_at": "2026-12-24T11:55:32Z",
+   "last_ok_at": "2026-12-24T11:55:32Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-24T11:55:32Z",
+   "kind": "post",
+   "title": "Simple Fine Motor Christmas Tree Activity for Kids",
+   "ref": "https://handsonaswegrow.com/fine-motor-christmas-tree-activity/"
+  },
   {
    "at": "2026-12-23T11:48:27Z",
    "kind": "post",
@@ -439,12 +445,6 @@
    "kind": "post",
    "title": "Fun Things to Do Over Winter Break | A Kids Bucket List",
    "ref": "https://handsonaswegrow.com/fun-things-over-winter-break-kids/"
-  },
-  {
-   "at": "2026-12-10T20:09:38Z",
-   "kind": "post",
-   "title": "Gingerbread Man Zip Line STEM Challenge",
-   "ref": "https://littlebinsforlittlehands.com/gingerbread-zip-line-stem-challenge/"
   }
  ]
 }

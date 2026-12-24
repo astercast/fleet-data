@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-23T11:48:24Z",
+ "generated_at": "2026-12-24T11:55:30Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-23T11:48:24Z",
+ "last_data_change_at": "2026-12-24T11:55:30Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-23T11:48:21Z",
-   "last_ok_at": "2026-12-23T11:48:21Z",
+   "checked_at": "2026-12-24T11:55:27Z",
+   "last_ok_at": "2026-12-24T11:55:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-23T11:48:24Z",
-   "last_ok_at": "2026-12-23T11:48:24Z",
+   "checked_at": "2026-12-24T11:55:30Z",
+   "last_ok_at": "2026-12-24T11:55:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-23T11:48:24Z",
-   "last_ok_at": "2026-12-23T11:48:24Z",
+   "checked_at": "2026-12-24T11:55:30Z",
+   "last_ok_at": "2026-12-24T11:55:30Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,31 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-23T11:48:24Z",
-   "last_ok_at": "2026-12-23T11:48:24Z",
+   "checked_at": "2026-12-24T11:55:30Z",
+   "last_ok_at": "2026-12-24T11:55:30Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-24T11:55:30Z",
+   "kind": "story",
+   "title": "Slideshow: Marvel Legends Series Spider-Man Electronic Expressive Mask - Image Gallery - IGN Nordic",
+   "ref": "https://news.google.com/rss/articles/CBMickFVX3lxTE92ajdBbl9lUHIzNW83QVlzelFQVXZVT0IyMmEzOGNPMEVsaS1fN1ZTVXhyWlRFYXZtUjF4R0NQS2ZHa2ZZbHMtZUJROUxyWm91ZWFDV1dMVTlPdXBKNTdUNU91aHZRMWdra1FzZUV0UGY4UQ?oc=5"
+  },
+  {
+   "at": "2026-12-24T11:55:30Z",
+   "kind": "story",
+   "title": "Marvel Legends Elsa Bloodstone Review - YouTube",
+   "ref": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1vSnNIb29xWFJTejIzYjZvVDYtQl9ZTXl5elFNb2lGUU9mRTdqSzk3ejZzaTUzZDhyRFBoUmthMmFwdw?oc=5"
+  },
+  {
+   "at": "2026-12-24T11:55:30Z",
+   "kind": "story",
+   "title": "@Hasbro Reveals New #MarvelLegends Series Figures During Hasbro Pulse Fanstream - Action Figure Insider",
+   "ref": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdmZ0ZGpGby03SE9hSnFkSnVESWQ3aVBtNkFYV1R3R1diLTA4X1RVSDF6Zkkycm5XalNlaHJsVDRONGtOcFR3cUpLbVNhU2R6RWk5eHJUNDBwaFRJaWVBUnBTdWFxNWpTRkxObUxsbFo0d1RRZ3pWZlB2SnNSR3FoNHhEVkpDQzUtV3FhcFE0S2VENDhFa3hCMnZ3cGZZbWZ0M3ctVEU4X1hrMG1ta0pObEZwOEM?oc=5"
+  },
   {
    "at": "2026-12-23T11:48:24Z",
    "kind": "story",
@@ -394,24 +412,6 @@
    "kind": "story",
    "title": "Spider-Man and Black Cat Team Up for New Marvel Legends Two-Pack - Bleeding Cool News",
    "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVJ3R3hyaTBGLXdmbm1ZRmpMWWY0VEFQWTN1Y1phc2ZZLUxORk1TRWU3cTA2cFNKYUdnNTNXU3FJVUwyeGE1M3owUmdNNWVFMnFob1pQWHNqa2F5MkhlRmQtY3lsZm5oLVo2QXJRaTJpYU04Y1dwNkIxa0E0MVlHSGFwUG9FUWRFZXpQc3EzVFpDVWRTQnU5T0NSQ3dMYy1rWU91cE9vTzlBbGxvaGVZ?oc=5"
-  },
-  {
-   "at": "2026-12-10T20:09:34Z",
-   "kind": "story",
-   "title": "Marvel Legends Brings the Buzz with Spider-Man's Villain: Swarm - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGhjOGRVUEFyMHlPYTZ3Vml0ZEVqSWZsZnFTTlNtSW4tbTZBbEJVdTZBX0tiNzNmd2tnTno3aDlTUlptbmE3Z0Y3MEdyNzlUWjFFTDlTZGJxX0VsdVEweUZyaGtnYVF2b2tzZ0ZXWklyWTE4Sl9KWHJVdklpTDc0UjhKX1N4LWVJbkRuWjdmY0ZVSkNVVDhMck9tWHZ1WUJGWFE?oc=5"
-  },
-  {
-   "at": "2026-12-10T20:09:34Z",
-   "kind": "story",
-   "title": "Wakanda Meets Brooklyn with New Spider-Man Marvel Legends Figure - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzUzV29ObGNTTGkzaVNfMUJQNmJMTllPaVZJWUx3NWtBYjFKUnJ5UE9JUnc3cEFmVUU0enc0YnE4VWFCT3RaTVZVZmJvUEdPME9TQ1RIUUtXQTJGN0Nua0lfTE1sel9oOUY3S29UNFJlaWZIQ2dQNDZhUkRucjEzT2dOTll4UUlSeDk5YzZpUDZYbHR2bXNyeHlfNnVPc1J4Vm5mdVZ3?oc=5"
-  },
-  {
-   "at": "2026-12-10T20:09:34Z",
-   "kind": "story",
-   "title": "Hasbro Unveils New Transformers, Marvel, and Star Wars Toys at CCXP Brazil - The Movie Blog",
-   "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0Q2YVFSTUduOTF1Q3NfMW5udS1Ca08yOTRjWGFmckRzMDZuVTFhT25fZTV6RnNMVDBqQ2RER3d1OXFzREJsZVpVeGp2SWVVdmR4SGxfa3JfZkIzVHhZbjNMMlNDSVNOZVFiVVhDdWhsLURXTlhLanR1c2tQYkh4LUZXcWVZc3pQdkVVd1JjWm85VWhIMDRpZzVfeC16MkpHQ1dzYnFpZjBBaDJMVTh3?oc=5"
   }
  ]
 }
