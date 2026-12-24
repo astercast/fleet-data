@@ -1,7 +1,47 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-24T10:09:38Z",
+ "generated_at": "2026-12-24T18:42:05Z",
  "items": [
+  {
+   "id": "hf-1CocoLoco4/LTX-Video-2B-0.9.8-distilled-QNN",
+   "at": "2026-12-24T16:47:55Z",
+   "model": "1CocoLoco4/LTX-Video-2B-0.9.8-distilled-QNN",
+   "title": "New text-to-video model listed on Hugging Face: 1CocoLoco4/LTX-Video-2B-0.9.8-distilled-QNN",
+   "url": "https://huggingface.co/1CocoLoco4/LTX-Video-2B-0.9.8-distilled-QNN",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-AmaLS367/MiniMax-H3-AmaFloat",
+   "at": "2026-12-24T12:52:20Z",
+   "model": "AmaLS367/MiniMax-H3-AmaFloat",
+   "title": "New text-to-video model listed on Hugging Face: AmaLS367/MiniMax-H3-AmaFloat",
+   "url": "https://huggingface.co/AmaLS367/MiniMax-H3-AmaFloat",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-thisisisheanesu/sakuga",
+   "at": "2026-12-24T12:20:41Z",
+   "model": "thisisisheanesu/sakuga",
+   "title": "New text-to-video model listed on Hugging Face: thisisisheanesu/sakuga",
+   "url": "https://huggingface.co/thisisisheanesu/sakuga",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Jashanb/CogVideoX-2b",
+   "at": "2026-12-24T11:11:08Z",
+   "model": "Jashanb/CogVideoX-2b",
+   "title": "New text-to-video model listed on Hugging Face: Jashanb/CogVideoX-2b",
+   "url": "https://huggingface.co/Jashanb/CogVideoX-2b",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
    "at": "2026-12-24T08:36:35Z",
@@ -1459,46 +1499,6 @@
    "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm",
    "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 3.0-2026-12-22",
-   "at": "2026-12-22T06:32:20+00:00",
-   "model": "Seedance 3.0",
-   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 2.5-2026-12-22",
-   "at": "2026-12-22T06:32:15+00:00",
-   "model": "Seedance 2.5",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://cellcog.ai/blog/seedance-2-5-pricing/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.36366v1",
-   "at": "2026-12-22T06:18:20Z",
-   "model": "",
-   "title": "New arXiv paper: Code as Memory: Succinct World Modeling for Long-Horizon Video Generation",
-   "url": "http://arxiv.org/abs/2612.36366v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-sayakpaul/MiniMax-H3-Residual-Forecast",
-   "at": "2026-12-22T05:14:41Z",
-   "model": "sayakpaul/MiniMax-H3-Residual-Forecast",
-   "title": "New text-to-video model listed on Hugging Face: sayakpaul/MiniMax-H3-Residual-Forecast",
-   "url": "https://huggingface.co/sayakpaul/MiniMax-H3-Residual-Forecast",
-   "kind": "new-model",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }

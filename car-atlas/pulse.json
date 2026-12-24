@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-24T10:12:01Z",
+ "generated_at": "2026-12-24T18:44:28Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-24T01:26:05Z",
+ "last_data_change_at": "2026-12-24T18:44:28Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-24T10:12:00Z",
-   "last_ok_at": "2026-12-24T10:12:00Z",
+   "items": 67,
+   "checked_at": "2026-12-24T18:44:27Z",
+   "last_ok_at": "2026-12-24T18:44:27Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,55 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12496,
-   "checked_at": "2026-12-24T10:12:01Z",
-   "last_ok_at": "2026-12-24T10:12:01Z",
+   "checked_at": "2026-12-24T18:44:28Z",
+   "last_ok_at": "2026-12-24T18:44:28Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "21k-Mile 2015 Bentley Continental GT V8 S Convertible",
+   "ref": "https://bringatrailer.com/listing/2015-bentley-continental-gt-v8-s-convertible-9/"
+  },
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "Canadian-Market 23k-Mile 2011 Porsche 911 Turbo Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2011-porsche-911-turbo-coupe-31/"
+  },
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "1999 Toyota Land Cruiser UZJ100",
+   "ref": "https://bringatrailer.com/listing/1999-toyota-land-cruiser-159/"
+  },
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "Original-Owner 1987 Porsche 911 Carrera Cabriolet G50",
+   "ref": "https://bringatrailer.com/listing/1987-porsche-911-carrera-cabriolet-162/"
+  },
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "GT500KR-Style, Fuel-Injected 428-Powered 1968 Ford Mustang Convertible 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1968-ford-1968-mustang-convertible-gt500kr-tribute/"
+  },
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "19k-Mile 2009 Jeep Wrangler Unlimited X",
+   "ref": "https://bringatrailer.com/listing/2009-jeep-wrangler-unlimited-20/"
+  },
+  {
+   "at": "2026-12-24T18:44:28Z",
+   "kind": "sale",
+   "title": "40k-Mile 1997 Land Rover Defender 90 NAS",
+   "ref": "https://bringatrailer.com/listing/1997-land-rover-defender-90-285/"
+  },
   {
    "at": "2026-12-24T01:26:05Z",
    "kind": "sale",
