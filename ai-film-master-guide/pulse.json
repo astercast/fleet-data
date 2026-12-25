@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-25T01:17:01Z",
+ "generated_at": "2026-12-25T10:17:18Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-25T01:17:01Z",
+ "last_data_change_at": "2026-12-25T10:17:18Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
-   "items": 622,
-   "checked_at": "2026-12-25T01:16:59Z",
-   "last_ok_at": "2026-12-25T01:16:59Z",
+   "items": 633,
+   "checked_at": "2026-12-25T10:17:16Z",
+   "last_ok_at": "2026-12-25T10:17:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-25T01:17:01Z",
-   "last_ok_at": "2026-12-25T01:17:01Z",
+   "checked_at": "2026-12-25T10:17:18Z",
+   "last_ok_at": "2026-12-25T10:17:18Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-25T01:16:52Z",
-   "last_ok_at": "2026-12-25T01:16:52Z",
+   "checked_at": "2026-12-25T10:17:15Z",
+   "last_ok_at": "2026-12-25T10:17:15Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-25T01:16:59Z",
-   "last_ok_at": "2026-12-25T01:16:59Z",
+   "checked_at": "2026-12-25T10:17:16Z",
+   "last_ok_at": "2026-12-25T10:17:16Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,127 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-25T01:16:52Z",
-   "last_ok_at": "2026-12-25T01:16:52Z",
+   "checked_at": "2026-12-25T10:17:15Z",
+   "last_ok_at": "2026-12-25T10:17:15Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: DewTechAI/CogVideoX-5b",
+   "ref": "https://huggingface.co/DewTechAI/CogVideoX-5b"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: DewTechAI/HunyuanVideo-1.5",
+   "ref": "https://huggingface.co/DewTechAI/HunyuanVideo-1.5"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: DewTechAI/HunyuanVideo",
+   "ref": "https://huggingface.co/DewTechAI/HunyuanVideo"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: DewTechAI/Wan2.1-T2V-14B",
+   "ref": "https://huggingface.co/DewTechAI/Wan2.1-T2V-14B"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AkaneTendo25/wan.asm",
+   "ref": "https://huggingface.co/AkaneTendo25/wan.asm"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: aheeshaman/H3_Acting_Natural_Crisp_Slider",
+   "ref": "https://huggingface.co/aheeshaman/H3_Acting_Natural_Crisp_Slider"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AmaLS367/Sulphur-3-AmaFloat",
+   "ref": "https://huggingface.co/AmaLS367/Sulphur-3-AmaFloat"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: saideep77811/Softbox-1.3B",
+   "ref": "https://huggingface.co/saideep77811/Softbox-1.3B"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Strongly Language-Centric Causal World Models",
+   "ref": "http://arxiv.org/abs/2612.41447v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+   "ref": "http://arxiv.org/abs/2612.41416v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+   "ref": "http://arxiv.org/abs/2612.41283v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: EcoVideo++: Characterizing and Exploiting Tri-dimensional Capability Boundaries for Collaborative Video Diffusion",
+   "ref": "http://arxiv.org/abs/2612.41193v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "ref": "http://arxiv.org/abs/2612.41084v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+   "ref": "http://arxiv.org/abs/2612.41068v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+   "ref": "http://arxiv.org/abs/2612.40984v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: MoRA-World: A World Robots Can Practice In",
+   "ref": "http://arxiv.org/abs/2612.40964v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+   "ref": "http://arxiv.org/abs/2612.40652v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "ref": "http://arxiv.org/abs/2612.40471v1"
+  },
+  {
+   "at": "2026-12-25T10:17:18Z",
+   "kind": "paper",
+   "title": "New arXiv paper: CineRef: Cinematic Reference-Guided Video Generation",
+   "ref": "http://arxiv.org/abs/2612.39190v2"
+  },
   {
    "at": "2026-12-25T01:17:01Z",
    "kind": "price-signal",
@@ -309,84 +423,6 @@
    "kind": "new-model",
    "title": "New text-to-video model listed on Hugging Face: AmaLS367/MiniMax-H3-AmaFloat",
    "ref": "https://huggingface.co/AmaLS367/MiniMax-H3-AmaFloat"
-  },
-  {
-   "at": "2026-12-24T18:42:05Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: thisisisheanesu/sakuga",
-   "ref": "https://huggingface.co/thisisisheanesu/sakuga"
-  },
-  {
-   "at": "2026-12-24T18:42:05Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Jashanb/CogVideoX-2b",
-   "ref": "https://huggingface.co/Jashanb/CogVideoX-2b"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
-   "ref": "https://huggingface.co/AmaLS367/Wan2.1-T2V-1.3B-AmaFloat"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
-   "ref": "http://arxiv.org/abs/2612.39604v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: CineRef: Cinematic Reference-Guided Video Generation",
-   "ref": "http://arxiv.org/abs/2612.39190v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
-   "ref": "http://arxiv.org/abs/2612.39026v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: ConvT3: Structured State Kernels for Convolutional State Space Models",
-   "ref": "http://arxiv.org/abs/2612.38631v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation",
-   "ref": "http://arxiv.org/abs/2612.38532v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: KDA: Kernel Design Agents",
-   "ref": "http://arxiv.org/abs/2612.38337v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
-   "ref": "http://arxiv.org/abs/2612.38307v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
-   "ref": "http://arxiv.org/abs/2612.38254v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
-   "ref": "http://arxiv.org/abs/2612.37847v1"
-  },
-  {
-   "at": "2026-12-24T10:09:38Z",
-   "kind": "paper",
-   "title": "New arXiv paper: EverMem: Online Updating and Evolving World States for Long Video Generation",
-   "ref": "http://arxiv.org/abs/2612.37775v1"
   }
  ]
 }

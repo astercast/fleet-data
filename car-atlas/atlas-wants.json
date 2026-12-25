@@ -1,6 +1,6 @@
 {
  "format": "atlas-wants/1",
- "generated_at": "2026-12-25T01:19:18Z",
+ "generated_at": "2026-12-25T10:20:13Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
@@ -49,8 +49,8 @@
   },
   {
    "key": "Ineos Grenadier",
-   "sold": 0,
-   "bidTo": 1
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "International Scout",
@@ -322,7 +322,7 @@
    "ended": "2026-12-24",
    "noreserve": false,
    "house": "Bring a Trailer",
-   "status": "bid-to",
+   "status": "sold",
    "matched": false,
    "wantsKey": "Ineos Grenadier"
   },
