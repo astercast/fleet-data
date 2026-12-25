@@ -1,7 +1,57 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-25T10:17:18Z",
+ "generated_at": "2026-12-25T18:42:26Z",
  "items": [
+  {
+   "id": "hf-hex-community/wan2.2-t2v-a14b",
+   "at": "2026-12-25T17:33:00Z",
+   "model": "hex-community/wan2.2-t2v-a14b",
+   "title": "New text-to-video model listed on Hugging Face: hex-community/wan2.2-t2v-a14b",
+   "url": "https://huggingface.co/hex-community/wan2.2-t2v-a14b",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-NidAll/FastWan2.2-TI2V-5B-INT8-ConvRot",
+   "at": "2026-12-25T17:19:31Z",
+   "model": "NidAll/FastWan2.2-TI2V-5B-INT8-ConvRot",
+   "title": "New text-to-video model listed on Hugging Face: NidAll/FastWan2.2-TI2V-5B-INT8-ConvRot",
+   "url": "https://huggingface.co/NidAll/FastWan2.2-TI2V-5B-INT8-ConvRot",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "at": "2026-12-25T14:59:40Z",
+   "model": "AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "title": "New text-to-video model listed on Hugging Face: AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "url": "https://huggingface.co/AmaLS367/MiniMax-H3-Pruned-AmaFloat",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-leinops/MiniMax-H3-Uncensored-Q4_K_M",
+   "at": "2026-12-25T13:04:12Z",
+   "model": "leinops/MiniMax-H3-Uncensored-Q4_K_M",
+   "title": "New text-to-video model listed on Hugging Face: leinops/MiniMax-H3-Uncensored-Q4_K_M",
+   "url": "https://huggingface.co/leinops/MiniMax-H3-Uncensored-Q4_K_M",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-leinops/LTX-2.5-uncensored-v1.1-FP8",
+   "at": "2026-12-25T13:03:56Z",
+   "model": "leinops/LTX-2.5-uncensored-v1.1-FP8",
+   "title": "New text-to-video model listed on Hugging Face: leinops/LTX-2.5-uncensored-v1.1-FP8",
+   "url": "https://huggingface.co/leinops/LTX-2.5-uncensored-v1.1-FP8",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-DewTechAI/CogVideoX-5b",
    "at": "2026-12-25T09:45:11Z",
@@ -1449,56 +1499,6 @@
    "title": "Veo 3.1: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/",
    "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Kling 3.0-2026-12-23",
-   "at": "2026-12-23T05:49:12+00:00",
-   "model": "Kling 3.0",
-   "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 3.0-2026-12-23",
-   "at": "2026-12-23T05:49:06+00:00",
-   "model": "Seedance 3.0",
-   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 2.5-2026-12-23",
-   "at": "2026-12-23T05:49:00+00:00",
-   "model": "Seedance 2.5",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://cellcog.ai/blog/seedance-2-5-pricing/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.38337v1",
-   "at": "2026-12-23T05:03:04Z",
-   "model": "",
-   "title": "New arXiv paper: KDA: Kernel Design Agents",
-   "url": "http://arxiv.org/abs/2612.38337v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.38307v1",
-   "at": "2026-12-23T04:39:37Z",
-   "model": "",
-   "title": "New arXiv paper: MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
-   "url": "http://arxiv.org/abs/2612.38307v1",
-   "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
