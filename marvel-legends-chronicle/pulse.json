@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-25T11:46:54Z",
+ "generated_at": "2026-12-26T11:15:13Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-24T11:55:30Z",
+ "last_data_change_at": "2026-12-26T11:15:13Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-25T11:46:51Z",
-   "last_ok_at": "2026-12-25T11:46:51Z",
+   "checked_at": "2026-12-26T11:15:08Z",
+   "last_ok_at": "2026-12-26T11:15:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-25T11:46:54Z",
-   "last_ok_at": "2026-12-25T11:46:54Z",
+   "checked_at": "2026-12-26T11:15:13Z",
+   "last_ok_at": "2026-12-26T11:15:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-25T11:46:54Z",
-   "last_ok_at": "2026-12-25T11:46:54Z",
+   "checked_at": "2026-12-26T11:15:13Z",
+   "last_ok_at": "2026-12-26T11:15:13Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,19 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-25T11:46:54Z",
-   "last_ok_at": "2026-12-25T11:46:54Z",
+   "checked_at": "2026-12-26T11:15:13Z",
+   "last_ok_at": "2026-12-26T11:15:13Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-26T11:15:13Z",
+   "kind": "story",
+   "title": "Marvel Legends Black Widow figure review (2026) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqZjBUY0N3dEdMM1pVNS1nR2dwTllTb05fZGM5S0lSaVJtYTlSR1IxbUFqbElYbnJrOGFNdDRIT1lkVnhBc0xEWUNfMEJHZDktQ29sUllfNHpxamxybVYzMlpQaGlvYlZrYXJGeHNTM3lfMWM2Q0lETEVYcw?oc=5"
+  },
   {
    "at": "2026-12-24T11:55:30Z",
    "kind": "story",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Marvel Legends Hellhunters Ghost Rider and X Factor Cyclops with Jean Grey Preorders - Toy Habits",
    "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmFBT09ud1EtdkkzVzJ4WEQycEQ2YnE2ZVl3cDEyTFhGaExyQUpINHU1WDR0S19HeDlqTzk3Y1Jlc2prNlA3bXh3eThKTW93R2ljOEFDaEFLNzJqNGRsNFlEQ3R6WTVCTHVhRWpZWldTMWVCTmhYVUdDbkpfRDZpZFdEY0NJdHBKZWZXR1puNTFwU0I2TnJ2UG13WWZOcHh6aUptajVpYmdqcU0?oc=5"
-  },
-  {
-   "at": "2026-12-10T20:09:34Z",
-   "kind": "story",
-   "title": "Spider-Man and Black Cat Team Up for New Marvel Legends Two-Pack - Bleeding Cool News",
-   "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVJ3R3hyaTBGLXdmbm1ZRmpMWWY0VEFQWTN1Y1phc2ZZLUxORk1TRWU3cTA2cFNKYUdnNTNXU3FJVUwyeGE1M3owUmdNNWVFMnFob1pQWHNqa2F5MkhlRmQtY3lsZm5oLVo2QXJRaTJpYU04Y1dwNkIxa0E0MVlHSGFwUG9FUWRFZXpQc3EzVFpDVWRTQnU5T0NSQ3dMYy1rWU91cE9vTzlBbGxvaGVZ?oc=5"
   }
  ]
 }
