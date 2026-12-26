@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-26T01:06:25Z",
+ "generated_at": "2026-12-26T09:46:31Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-26T01:06:25Z",
+ "last_data_change_at": "2026-12-26T09:46:31Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 633,
-   "checked_at": "2026-12-26T01:06:22Z",
-   "last_ok_at": "2026-12-26T01:06:22Z",
+   "checked_at": "2026-12-26T09:46:29Z",
+   "last_ok_at": "2026-12-26T09:46:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-26T01:06:25Z",
-   "last_ok_at": "2026-12-26T01:06:25Z",
+   "checked_at": "2026-12-26T09:46:31Z",
+   "last_ok_at": "2026-12-26T09:46:31Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-26T01:06:22Z",
-   "last_ok_at": "2026-12-26T01:06:22Z",
+   "checked_at": "2026-12-26T09:46:28Z",
+   "last_ok_at": "2026-12-26T09:46:28Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-26T01:06:23Z",
-   "last_ok_at": "2026-12-26T01:06:23Z",
+   "checked_at": "2026-12-26T09:46:29Z",
+   "last_ok_at": "2026-12-26T09:46:29Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,19 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-26T01:06:22Z",
-   "last_ok_at": "2026-12-26T01:06:22Z",
+   "checked_at": "2026-12-26T09:46:28Z",
+   "last_ok_at": "2026-12-26T09:46:28Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-26T09:46:31Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: hlleng/MiniMax-H3-AX8860",
+   "ref": "https://huggingface.co/hlleng/MiniMax-H3-AX8860"
+  },
   {
    "at": "2026-12-26T01:06:25Z",
    "kind": "price-signal",
@@ -417,12 +423,6 @@
    "kind": "paper",
    "title": "New arXiv paper: MoRA-World: A World Robots Can Practice In",
    "ref": "http://arxiv.org/abs/2612.40964v1"
-  },
-  {
-   "at": "2026-12-25T10:17:18Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
-   "ref": "http://arxiv.org/abs/2612.40652v1"
   }
  ]
 }

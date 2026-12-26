@@ -1,7 +1,17 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-26T01:06:25Z",
+ "generated_at": "2026-12-26T09:46:31Z",
  "items": [
+  {
+   "id": "hf-hlleng/MiniMax-H3-AX8860",
+   "at": "2026-12-26T06:49:08Z",
+   "model": "hlleng/MiniMax-H3-AX8860",
+   "title": "New text-to-video model listed on Hugging Face: hlleng/MiniMax-H3-AX8860",
+   "url": "https://huggingface.co/hlleng/MiniMax-H3-AX8860",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-26",
    "at": "2026-12-26T01:06:19+00:00",
@@ -1489,16 +1499,6 @@
    "title": "New arXiv paper: CineRef: Cinematic Reference-Guided Video Generation",
    "url": "http://arxiv.org/abs/2612.39190v1",
    "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Rootport/Nz-LTX23-weights",
-   "at": "2026-12-23T13:56:39Z",
-   "model": "Rootport/Nz-LTX23-weights",
-   "title": "New text-to-video model listed on Hugging Face: Rootport/Nz-LTX23-weights",
-   "url": "https://huggingface.co/Rootport/Nz-LTX23-weights",
-   "kind": "new-model",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
