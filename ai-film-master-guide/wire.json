@@ -1,7 +1,17 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-26T09:46:31Z",
+ "generated_at": "2026-12-26T21:43:49Z",
  "items": [
+  {
+   "id": "hf-MagnificentKevin/Wan2.2-TI2V-5B-GGUF",
+   "at": "2026-12-26T21:39:07Z",
+   "model": "MagnificentKevin/Wan2.2-TI2V-5B-GGUF",
+   "title": "New text-to-video model listed on Hugging Face: MagnificentKevin/Wan2.2-TI2V-5B-GGUF",
+   "url": "https://huggingface.co/MagnificentKevin/Wan2.2-TI2V-5B-GGUF",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-hlleng/MiniMax-H3-AX8860",
    "at": "2026-12-26T06:49:08Z",
@@ -1488,16 +1498,6 @@
    "model": "",
    "title": "New arXiv paper: CineRef: Cinematic Reference-Guided Video Generation",
    "url": "http://arxiv.org/abs/2612.39190v2",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.39190v1",
-   "at": "2026-12-23T14:24:44Z",
-   "model": "",
-   "title": "New arXiv paper: CineRef: Cinematic Reference-Guided Video Generation",
-   "url": "http://arxiv.org/abs/2612.39190v1",
    "kind": "paper",
    "label": "Unconfirmed",
    "source": "heartbeat"
