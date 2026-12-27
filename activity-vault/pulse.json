@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-26T11:16:05Z",
+ "generated_at": "2026-12-27T11:26:34Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-25T11:46:57Z",
+ "last_data_change_at": "2026-12-27T11:25:38Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 384,
-   "checked_at": "2026-12-26T11:16:05Z",
-   "last_ok_at": "2026-12-26T11:16:05Z",
+   "checked_at": "2026-12-27T11:26:34Z",
+   "last_ok_at": "2026-12-27T11:26:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-26T11:15:18Z",
-   "last_ok_at": "2026-12-26T11:15:18Z",
+   "checked_at": "2026-12-27T11:25:40Z",
+   "last_ok_at": "2026-12-27T11:25:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-26T11:15:16Z",
-   "last_ok_at": "2026-12-26T11:15:16Z",
+   "checked_at": "2026-12-27T11:25:38Z",
+   "last_ok_at": "2026-12-27T11:25:38Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-26T11:15:18Z",
-   "last_ok_at": "2026-12-26T11:15:18Z",
+   "checked_at": "2026-12-27T11:25:40Z",
+   "last_ok_at": "2026-12-27T11:25:40Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-26T11:15:17Z",
-   "last_ok_at": "2026-12-26T11:15:17Z",
+   "checked_at": "2026-12-27T11:25:39Z",
+   "last_ok_at": "2026-12-27T11:25:39Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-26T11:15:16Z",
-   "last_ok_at": "2026-12-26T11:15:16Z",
+   "checked_at": "2026-12-27T11:25:38Z",
+   "last_ok_at": "2026-12-27T11:25:38Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,19 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-26T11:15:15Z",
-   "last_ok_at": "2026-12-26T11:15:15Z",
+   "checked_at": "2026-12-27T11:25:37Z",
+   "last_ok_at": "2026-12-27T11:25:37Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-27T11:25:38Z",
+   "kind": "post",
+   "title": "Printable Winter Nature Scavenger Hunt for Kids",
+   "ref": "https://teachbesideme.com/winter-nature-scavenger-hunt/"
+  },
   {
    "at": "2026-12-25T11:46:57Z",
    "kind": "post",
@@ -439,12 +445,6 @@
    "kind": "post",
    "title": "60 Powerful Black History Month Poems for Students (Plus Free Printables)",
    "ref": "https://www.weareteachers.com/black-history-month-poems/?utm_source=rss&utm_medium=rss&utm_campaign=black-history-month-poems"
-  },
-  {
-   "at": "2026-12-10T20:09:36Z",
-   "kind": "post",
-   "title": "75 Interesting 6th Grade Science Fair Projects and Activities",
-   "ref": "https://www.weareteachers.com/6th-grade-science-projects/?utm_source=rss&utm_medium=rss&utm_campaign=6th-grade-science-projects"
   }
  ]
 }
