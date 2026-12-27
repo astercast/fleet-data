@@ -1,7 +1,47 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-27T05:33:03Z",
+ "generated_at": "2026-12-27T13:03:49Z",
  "items": [
+  {
+   "id": "hf-Frankiemallun/Wan2.2-I2V-A14B-Lightning-Diffusers",
+   "at": "2026-12-27T12:55:46Z",
+   "model": "Frankiemallun/Wan2.2-I2V-A14B-Lightning-Diffusers",
+   "title": "New text-to-video model listed on Hugging Face: Frankiemallun/Wan2.2-I2V-A14B-Lightning-Diffusers",
+   "url": "https://huggingface.co/Frankiemallun/Wan2.2-I2V-A14B-Lightning-Diffusers",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-StarpowerTechnology/WVY-Director-v2",
+   "at": "2026-12-27T12:47:06Z",
+   "model": "StarpowerTechnology/WVY-Director-v2",
+   "title": "New text-to-video model listed on Hugging Face: StarpowerTechnology/WVY-Director-v2",
+   "url": "https://huggingface.co/StarpowerTechnology/WVY-Director-v2",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-StarpowerTechnology/WVY-Director-v1",
+   "at": "2026-12-27T11:27:55Z",
+   "model": "StarpowerTechnology/WVY-Director-v1",
+   "title": "New text-to-video model listed on Hugging Face: StarpowerTechnology/WVY-Director-v1",
+   "url": "https://huggingface.co/StarpowerTechnology/WVY-Director-v1",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-yunfengWu/See-Attn",
+   "at": "2026-12-27T11:24:35Z",
+   "model": "yunfengWu/See-Attn",
+   "title": "New text-to-video model listed on Hugging Face: yunfengWu/See-Attn",
+   "url": "https://huggingface.co/yunfengWu/See-Attn",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2026-12-27",
    "at": "2026-12-27T05:32:56+00:00",
@@ -1459,46 +1499,6 @@
    "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.topazlabs.com/astra",
    "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Lyria 3 Pro-2026-12-24",
-   "at": "2026-12-24T01:23:23+00:00",
-   "model": "Lyria 3 Pro",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Suno v5.5-2026-12-24",
-   "at": "2026-12-24T01:23:21+00:00",
-   "model": "Suno v5.5",
-   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Suno",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-ElevenLabs Eleven v3-2026-12-24",
-   "at": "2026-12-24T01:23:19+00:00",
-   "model": "ElevenLabs Eleven v3",
-   "title": "ElevenLabs Eleven v3: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aitoolblaze.com/blog/elevenlabs-review-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Adobe Firefly-2026-12-24",
-   "at": "2026-12-24T01:23:18+00:00",
-   "model": "Adobe Firefly",
-   "title": "Adobe Firefly: source pages changed - queued for human review",
-   "url": "https://news.adobe.com/news/2026/04/adobe-new-creative-agent",
-   "kind": "source-change",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
