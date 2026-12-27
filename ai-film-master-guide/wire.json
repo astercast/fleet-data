@@ -1,7 +1,37 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-27T13:03:49Z",
+ "generated_at": "2026-12-27T19:41:08Z",
  "items": [
+  {
+   "id": "hf-Sakura7758/Wan2.2-TI2V-5B",
+   "at": "2026-12-27T19:03:43Z",
+   "model": "Sakura7758/Wan2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: Sakura7758/Wan2.2-TI2V-5B",
+   "url": "https://huggingface.co/Sakura7758/Wan2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-StarpowerTechnology/WVY-Director-v4",
+   "at": "2026-12-27T15:28:08Z",
+   "model": "StarpowerTechnology/WVY-Director-v4",
+   "title": "New text-to-video model listed on Hugging Face: StarpowerTechnology/WVY-Director-v4",
+   "url": "https://huggingface.co/StarpowerTechnology/WVY-Director-v4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-StarpowerTechnology/WVY-Director-v3",
+   "at": "2026-12-27T13:33:58Z",
+   "model": "StarpowerTechnology/WVY-Director-v3",
+   "title": "New text-to-video model listed on Hugging Face: StarpowerTechnology/WVY-Director-v3",
+   "url": "https://huggingface.co/StarpowerTechnology/WVY-Director-v3",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-Frankiemallun/Wan2.2-I2V-A14B-Lightning-Diffusers",
    "at": "2026-12-27T12:55:46Z",
@@ -1469,36 +1499,6 @@
    "title": "New text-to-video model listed on Hugging Face: AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
    "url": "https://huggingface.co/AmaLS367/Wan2.1-T2V-1.3B-AmaFloat",
    "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.40471v1",
-   "at": "2026-12-24T07:21:20Z",
-   "model": "",
-   "title": "New arXiv paper: HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
-   "url": "http://arxiv.org/abs/2612.40471v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-12-24",
-   "at": "2026-12-24T01:23:25+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-12-24",
-   "at": "2026-12-24T01:23:24+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
-   "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
