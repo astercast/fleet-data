@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-28T00:58:46Z",
+ "generated_at": "2026-12-28T11:13:56Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-28T00:58:46Z",
+ "last_data_change_at": "2026-12-28T11:13:56Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 633,
-   "checked_at": "2026-12-28T00:58:41Z",
-   "last_ok_at": "2026-12-28T00:58:41Z",
+   "checked_at": "2026-12-28T11:13:54Z",
+   "last_ok_at": "2026-12-28T11:13:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-28T00:58:46Z",
-   "last_ok_at": "2026-12-28T00:58:46Z",
+   "checked_at": "2026-12-28T11:13:56Z",
+   "last_ok_at": "2026-12-28T11:13:56Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-28T00:58:40Z",
-   "last_ok_at": "2026-12-28T00:58:40Z",
+   "checked_at": "2026-12-28T11:13:53Z",
+   "last_ok_at": "2026-12-28T11:13:53Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-28T00:58:45Z",
-   "last_ok_at": "2026-12-28T00:58:45Z",
+   "checked_at": "2026-12-28T11:13:54Z",
+   "last_ok_at": "2026-12-28T11:13:54Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,79 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-28T00:58:39Z",
-   "last_ok_at": "2026-12-28T00:58:39Z",
+   "checked_at": "2026-12-28T11:13:53Z",
+   "last_ok_at": "2026-12-28T11:13:53Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: rootonchair/pi-H3-nunchaku-lite-nvfp4",
+   "ref": "https://huggingface.co/rootonchair/pi-H3-nunchaku-lite-nvfp4"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: rezuca/kinesis-1.0-anime",
+   "ref": "https://huggingface.co/rezuca/kinesis-1.0-anime"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: rezuca/kinesis-1.0",
+   "ref": "https://huggingface.co/rezuca/kinesis-1.0"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: MelloModels/Mellos_Gopro_Fisheye_Lens_Minimax_H3",
+   "ref": "https://huggingface.co/MelloModels/Mellos_Gopro_Fisheye_Lens_Minimax_H3"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: SpurX-ai/Wan2.1-T2V-1.3B-PDMD-4step",
+   "ref": "https://huggingface.co/SpurX-ai/Wan2.1-T2V-1.3B-PDMD-4step"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA",
+   "ref": "https://huggingface.co/Sapiensinteticos/INBT-Anime-Cel-Style-H3-LoRA"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: DewarAI/floe",
+   "ref": "https://huggingface.co/DewarAI/floe"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: LINs-lab/NextGAN-Models",
+   "ref": "https://huggingface.co/LINs-lab/NextGAN-Models"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: alexever/Litho-Qwen4-H3",
+   "ref": "https://huggingface.co/alexever/Litho-Qwen4-H3"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: rootonchair/pi-H3-nunchaku-lite-int4",
+   "ref": "https://huggingface.co/rootonchair/pi-H3-nunchaku-lite-int4"
+  },
+  {
+   "at": "2026-12-28T11:13:56Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: off-grid-ai/Video-Companions-GGUF",
+   "ref": "https://huggingface.co/off-grid-ai/Video-Companions-GGUF"
+  },
   {
    "at": "2026-12-28T00:58:46Z",
    "kind": "price-signal",
