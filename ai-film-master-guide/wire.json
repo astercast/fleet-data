@@ -1,7 +1,127 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-28T11:13:56Z",
+ "generated_at": "2026-12-28T22:21:52Z",
  "items": [
+  {
+   "id": "hf-Alissonerdx/MAGI-2-ComfyUI",
+   "at": "2026-12-28T22:19:53Z",
+   "model": "Alissonerdx/MAGI-2-ComfyUI",
+   "title": "New text-to-video model listed on Hugging Face: Alissonerdx/MAGI-2-ComfyUI",
+   "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-FrugalSDCPP/LTX-2.3-Distilled-INT8-INT4",
+   "at": "2026-12-28T22:06:04Z",
+   "model": "FrugalSDCPP/LTX-2.3-Distilled-INT8-INT4",
+   "title": "New text-to-video model listed on Hugging Face: FrugalSDCPP/LTX-2.3-Distilled-INT8-INT4",
+   "url": "https://huggingface.co/FrugalSDCPP/LTX-2.3-Distilled-INT8-INT4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-INT8-ConvRot",
+   "at": "2026-12-28T22:01:18Z",
+   "model": "mesmertech/MAGI-2-INT8-ConvRot",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-INT8-ConvRot",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-INT8-ConvRot",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-NVFP4",
+   "at": "2026-12-28T22:01:18Z",
+   "model": "mesmertech/MAGI-2-NVFP4",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-NVFP4",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-NVFP4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-INT4-ConvRot",
+   "at": "2026-12-28T22:01:18Z",
+   "model": "mesmertech/MAGI-2-INT4-ConvRot",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-INT4-ConvRot",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-INT4-ConvRot",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-W4A8-ConvRot",
+   "at": "2026-12-28T22:01:18Z",
+   "model": "mesmertech/MAGI-2-W4A8-ConvRot",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-W4A8-ConvRot",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-W4A8-ConvRot",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Sapiensinteticos/Batkin-H3-LoRA",
+   "at": "2026-12-28T17:54:54Z",
+   "model": "Sapiensinteticos/Batkin-H3-LoRA",
+   "title": "New text-to-video model listed on Hugging Face: Sapiensinteticos/Batkin-H3-LoRA",
+   "url": "https://huggingface.co/Sapiensinteticos/Batkin-H3-LoRA",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Nekodeus/cosmos3-edge-openvino",
+   "at": "2026-12-28T17:44:11Z",
+   "model": "Nekodeus/cosmos3-edge-openvino",
+   "title": "New text-to-video model listed on Hugging Face: Nekodeus/cosmos3-edge-openvino",
+   "url": "https://huggingface.co/Nekodeus/cosmos3-edge-openvino",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ml-resources/MAGI-2",
+   "at": "2026-12-28T17:01:06Z",
+   "model": "ml-resources/MAGI-2",
+   "title": "New text-to-video model listed on Hugging Face: ml-resources/MAGI-2",
+   "url": "https://huggingface.co/ml-resources/MAGI-2",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-sand-ai/MAGI-2",
+   "at": "2026-12-28T15:57:01Z",
+   "model": "sand-ai/MAGI-2",
+   "title": "New text-to-video model listed on Hugging Face: sand-ai/MAGI-2",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/MiniMax-H3-PDD-ReDiverse",
+   "at": "2026-12-28T13:53:53Z",
+   "model": "ReDiverse/MiniMax-H3-PDD-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/MiniMax-H3-PDD-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/MiniMax-H3-PDD-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ReDiverse/Kandinsky-6.0-FastGen-PDD-ReDiverse",
+   "at": "2026-12-28T13:47:16Z",
+   "model": "ReDiverse/Kandinsky-6.0-FastGen-PDD-ReDiverse",
+   "title": "New text-to-video model listed on Hugging Face: ReDiverse/Kandinsky-6.0-FastGen-PDD-ReDiverse",
+   "url": "https://huggingface.co/ReDiverse/Kandinsky-6.0-FastGen-PDD-ReDiverse",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-rootonchair/pi-H3-nunchaku-lite-nvfp4",
    "at": "2026-12-28T10:12:06Z",
@@ -1379,126 +1499,6 @@
    "title": "New text-to-video model listed on Hugging Face: leinops/LTX-2.5-uncensored-v1.1-FP8",
    "url": "https://huggingface.co/leinops/LTX-2.5-uncensored-v1.1-FP8",
    "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-DewTechAI/CogVideoX-5b",
-   "at": "2026-12-25T09:45:11Z",
-   "model": "DewTechAI/CogVideoX-5b",
-   "title": "New text-to-video model listed on Hugging Face: DewTechAI/CogVideoX-5b",
-   "url": "https://huggingface.co/DewTechAI/CogVideoX-5b",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-DewTechAI/HunyuanVideo-1.5",
-   "at": "2026-12-25T09:45:08Z",
-   "model": "DewTechAI/HunyuanVideo-1.5",
-   "title": "New text-to-video model listed on Hugging Face: DewTechAI/HunyuanVideo-1.5",
-   "url": "https://huggingface.co/DewTechAI/HunyuanVideo-1.5",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-DewTechAI/HunyuanVideo",
-   "at": "2026-12-25T09:45:07Z",
-   "model": "DewTechAI/HunyuanVideo",
-   "title": "New text-to-video model listed on Hugging Face: DewTechAI/HunyuanVideo",
-   "url": "https://huggingface.co/DewTechAI/HunyuanVideo",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-DewTechAI/Wan2.1-T2V-14B",
-   "at": "2026-12-25T09:45:03Z",
-   "model": "DewTechAI/Wan2.1-T2V-14B",
-   "title": "New text-to-video model listed on Hugging Face: DewTechAI/Wan2.1-T2V-14B",
-   "url": "https://huggingface.co/DewTechAI/Wan2.1-T2V-14B",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-AkaneTendo25/wan.asm",
-   "at": "2026-12-25T09:29:07Z",
-   "model": "AkaneTendo25/wan.asm",
-   "title": "New text-to-video model listed on Hugging Face: AkaneTendo25/wan.asm",
-   "url": "https://huggingface.co/AkaneTendo25/wan.asm",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-aheeshaman/H3_Acting_Natural_Crisp_Slider",
-   "at": "2026-12-25T06:30:30Z",
-   "model": "aheeshaman/H3_Acting_Natural_Crisp_Slider",
-   "title": "New text-to-video model listed on Hugging Face: aheeshaman/H3_Acting_Natural_Crisp_Slider",
-   "url": "https://huggingface.co/aheeshaman/H3_Acting_Natural_Crisp_Slider",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-AmaLS367/Sulphur-3-AmaFloat",
-   "at": "2026-12-25T05:58:19Z",
-   "model": "AmaLS367/Sulphur-3-AmaFloat",
-   "title": "New text-to-video model listed on Hugging Face: AmaLS367/Sulphur-3-AmaFloat",
-   "url": "https://huggingface.co/AmaLS367/Sulphur-3-AmaFloat",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-saideep77811/Softbox-1.3B",
-   "at": "2026-12-25T04:07:39Z",
-   "model": "saideep77811/Softbox-1.3B",
-   "title": "New text-to-video model listed on Hugging Face: saideep77811/Softbox-1.3B",
-   "url": "https://huggingface.co/saideep77811/Softbox-1.3B",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Act-Two-2026-12-25",
-   "at": "2026-12-25T01:16:50+00:00",
-   "model": "Runway Act-Two",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Topaz Astra-2026-12-25",
-   "at": "2026-12-25T01:16:49+00:00",
-   "model": "Topaz Astra",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.topazlabs.com/astra",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Lyria 3 Pro-2026-12-25",
-   "at": "2026-12-25T01:16:47+00:00",
-   "model": "Lyria 3 Pro",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Suno v5.5-2026-12-25",
-   "at": "2026-12-25T01:16:46+00:00",
-   "model": "Suno v5.5",
-   "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Suno",
-   "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
