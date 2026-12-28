@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-27T11:26:34Z",
+ "generated_at": "2026-12-28T13:40:53Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 7,
  "sources_total": 7,
- "last_data_change_at": "2026-12-27T11:25:38Z",
+ "last_data_change_at": "2026-12-28T13:39:57Z",
  "sources": [
   {
    "id": "commons-photo-scout",
@@ -13,8 +13,8 @@
    "url": "https://commons.wikimedia.org/w/api.php",
    "ok": true,
    "items": 384,
-   "checked_at": "2026-12-27T11:26:34Z",
-   "last_ok_at": "2026-12-27T11:26:34Z",
+   "checked_at": "2026-12-28T13:40:53Z",
+   "last_ok_at": "2026-12-28T13:40:53Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://buggyandbuddy.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-27T11:25:40Z",
-   "last_ok_at": "2026-12-27T11:25:40Z",
+   "checked_at": "2026-12-28T13:40:00Z",
+   "last_ok_at": "2026-12-28T13:40:00Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://handsonaswegrow.com/feed/",
    "ok": true,
    "items": 7,
-   "checked_at": "2026-12-27T11:25:38Z",
-   "last_ok_at": "2026-12-27T11:25:38Z",
+   "checked_at": "2026-12-28T13:39:57Z",
+   "last_ok_at": "2026-12-28T13:39:57Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://kidsactivitiesblog.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-27T11:25:40Z",
-   "last_ok_at": "2026-12-27T11:25:40Z",
+   "checked_at": "2026-12-28T13:39:59Z",
+   "last_ok_at": "2026-12-28T13:39:59Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://littlebinsforlittlehands.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-27T11:25:39Z",
-   "last_ok_at": "2026-12-27T11:25:39Z",
+   "checked_at": "2026-12-28T13:39:58Z",
+   "last_ok_at": "2026-12-28T13:39:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,8 +68,8 @@
    "url": "https://teachbesideme.com/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-27T11:25:38Z",
-   "last_ok_at": "2026-12-27T11:25:38Z",
+   "checked_at": "2026-12-28T13:39:58Z",
+   "last_ok_at": "2026-12-28T13:39:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -79,13 +79,37 @@
    "url": "https://www.weareteachers.com/feed/",
    "ok": true,
    "items": 16,
-   "checked_at": "2026-12-27T11:25:37Z",
-   "last_ok_at": "2026-12-27T11:25:37Z",
+   "checked_at": "2026-12-28T13:39:56Z",
+   "last_ok_at": "2026-12-28T13:39:56Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-28T13:39:57Z",
+   "kind": "post",
+   "title": "50 Simple & Fun Alphabet Activities for Preschoolers",
+   "ref": "https://handsonaswegrow.com/50-alphabet-activities/"
+  },
+  {
+   "at": "2026-12-28T13:39:58Z",
+   "kind": "post",
+   "title": "New Years Craft For Kids",
+   "ref": "https://littlebinsforlittlehands.com/new-years-craft/"
+  },
+  {
+   "at": "2026-12-28T13:39:58Z",
+   "kind": "post",
+   "title": "Fun New Year’s Eve Activities for Kids",
+   "ref": "https://littlebinsforlittlehands.com/new-years-eve-party-play-kids/"
+  },
+  {
+   "at": "2026-12-28T13:39:58Z",
+   "kind": "post",
+   "title": "18 New Year’s Eve Minute to Win It Games",
+   "ref": "https://littlebinsforlittlehands.com/new-years-eve-minute-to-win-it-games/"
+  },
   {
    "at": "2026-12-27T11:25:38Z",
    "kind": "post",
@@ -421,30 +445,6 @@
    "kind": "post",
    "title": "50 Monster Crafts for Kids for Any Time of Year!",
    "ref": "https://kidsactivitiesblog.com/59068/50-monster-crafts-for-kids-for-any-time-of-year/"
-  },
-  {
-   "at": "2026-12-11T21:23:13Z",
-   "kind": "post",
-   "title": "Vintage Christmas Coloring Pages",
-   "ref": "https://kidsactivitiesblog.com/176973/vintage-christmas-coloring-pages/"
-  },
-  {
-   "at": "2026-12-11T21:23:13Z",
-   "kind": "post",
-   "title": "4 Festive and Fun Christmas Wreath Craft",
-   "ref": "https://kidsactivitiesblog.com/221552/christmas-wreath-crafts/"
-  },
-  {
-   "at": "2026-12-11T21:23:13Z",
-   "kind": "post",
-   "title": "Free Printable Pretend Play: Santa’s Workshop",
-   "ref": "https://kidsactivitiesblog.com/308878/free-printable-pretend-play-santas-workshop/"
-  },
-  {
-   "at": "2026-12-10T20:09:36Z",
-   "kind": "post",
-   "title": "60 Powerful Black History Month Poems for Students (Plus Free Printables)",
-   "ref": "https://www.weareteachers.com/black-history-month-poems/?utm_source=rss&utm_medium=rss&utm_campaign=black-history-month-poems"
   }
  ]
 }
