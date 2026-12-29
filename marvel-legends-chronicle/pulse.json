@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-28T13:39:54Z",
+ "generated_at": "2026-12-29T13:01:56Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-26T11:15:13Z",
+ "last_data_change_at": "2026-12-29T13:01:56Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-28T13:39:51Z",
-   "last_ok_at": "2026-12-28T13:39:51Z",
+   "checked_at": "2026-12-29T13:01:52Z",
+   "last_ok_at": "2026-12-29T13:01:52Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-28T13:39:54Z",
-   "last_ok_at": "2026-12-28T13:39:54Z",
+   "checked_at": "2026-12-29T13:01:56Z",
+   "last_ok_at": "2026-12-29T13:01:56Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-28T13:39:54Z",
-   "last_ok_at": "2026-12-28T13:39:54Z",
+   "checked_at": "2026-12-29T13:01:56Z",
+   "last_ok_at": "2026-12-29T13:01:56Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,19 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 59,
-   "checked_at": "2026-12-28T13:39:54Z",
-   "last_ok_at": "2026-12-28T13:39:54Z",
+   "checked_at": "2026-12-29T13:01:55Z",
+   "last_ok_at": "2026-12-29T13:01:55Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-29T13:01:56Z",
+   "kind": "story",
+   "title": "Marvel Legends Mole Man and Moloids review (2026) - Lyles Movie Files",
+   "ref": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTG5FLXF2U3hyTGZqZmJaUjk1b0EwRjlrZng3X0dDcjVrcWtYU3hRSEYxZHBrejJWOFhadXRiWkgweTVhMkxfemY1NmhrMUZrNGpzN3h3dzlVMzByMl9jUGpFaHFTNmRVbVhDcGlSYmtaVXVvUnZCcXpqMU9hdGwtVQ?oc=5"
+  },
   {
    "at": "2026-12-26T11:15:13Z",
    "kind": "story",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Hasbro Reveals New Marvel Legends Series Figures Inspired by The Spider-Man Universe - Future of the Force",
    "ref": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWFc1cGlicVZGQy1TRTVUYTh3Y2VRNlRuYmx4dWl0U1ltd0JQTDdwdUh6TDBHYzFiMldiVS0yTUotOGlLTnZSaWlTUDlRWHpZaXdXSzFDNXAtOG5QdWxvdXVjWl9FdURKNFFfaHpfSGlpQWVIci1PZ2FQMmhiZ3FwZURrY3dlcXhJZ0xlN0NOc2kyWlVWY1JyU25EcWZ0Y0EwdC1TNGFpYklIY3BmWGNFb21DVjBPMWRHWmlBSThIUk5NekJpSEU00gHMAUFVX3lxTE0tQXBfcnR0UGdjczc1dmdIblB6WUk2UUhUZV81MUhyUkpWOTZIWUt5TmJSNENPRnFzWGRUT016QWF5Z3dwNGRBaXc4OG44XzRadDlyZmpsRlB1UllUc3NwazlqNjFYVGpNTm5GQjQ3ZlNsdmtxaUxxRk9PSE4xOEFnQThfQTJ2azJHcEFyOUp6M0k1SmZsMFNPMTNlVjFYT0c5REpIamtNZnQybTAyQjl3WmU2enZVbUFUejlVNldSdzhIM0JlZTZNNTZhQg?oc=5"
-  },
-  {
-   "at": "2026-12-10T20:09:34Z",
-   "kind": "story",
-   "title": "Marvel Legends Hellhunters Ghost Rider and X Factor Cyclops with Jean Grey Preorders - Toy Habits",
-   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmFBT09ud1EtdkkzVzJ4WEQycEQ2YnE2ZVl3cDEyTFhGaExyQUpINHU1WDR0S19HeDlqTzk3Y1Jlc2prNlA3bXh3eThKTW93R2ljOEFDaEFLNzJqNGRsNFlEQ3R6WTVCTHVhRWpZWldTMWVCTmhYVUdDbkpfRDZpZFdEY0NJdHBKZWZXR1puNTFwU0I2TnJ2UG13WWZOcHh6aUptajVpYmdqcU0?oc=5"
   }
  ]
 }
