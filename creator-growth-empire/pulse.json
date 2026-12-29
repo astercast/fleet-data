@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-29T07:00:37Z",
+ "generated_at": "2026-12-29T17:10:09Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-29T07:00:36Z",
+ "last_data_change_at": "2026-12-29T17:10:09Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-29T07:00:35Z",
-   "last_ok_at": "2026-12-29T07:00:35Z",
+   "checked_at": "2026-12-29T17:10:08Z",
+   "last_ok_at": "2026-12-29T17:10:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-29T07:00:36Z",
-   "last_ok_at": "2026-12-29T07:00:36Z",
+   "checked_at": "2026-12-29T17:10:08Z",
+   "last_ok_at": "2026-12-29T17:10:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-29T07:00:37Z",
-   "last_ok_at": "2026-12-29T07:00:37Z",
+   "checked_at": "2026-12-29T17:10:09Z",
+   "last_ok_at": "2026-12-29T17:10:09Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-29T07:00:35Z",
-   "last_ok_at": "2026-12-29T07:00:35Z",
+   "checked_at": "2026-12-29T17:10:08Z",
+   "last_ok_at": "2026-12-29T17:10:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-29T07:00:36Z",
-   "last_ok_at": "2026-12-29T07:00:36Z",
+   "checked_at": "2026-12-29T17:10:08Z",
+   "last_ok_at": "2026-12-29T17:10:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-29T07:00:35Z",
+   "checked_at": "2026-12-29T17:10:08Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 181
+   "fails_in_a_row": 182
   },
   {
    "id": "ypp-help",
@@ -79,24 +79,24 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-29T07:00:37Z",
-   "last_ok_at": "2026-12-29T07:00:37Z",
+   "checked_at": "2026-12-29T17:10:09Z",
+   "last_ok_at": "2026-12-29T17:10:09Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
+   "at": "2026-12-29T17:10:09Z",
+   "kind": "source-changed",
+   "title": "YouTube Partner Program help page page changed",
+   "ref": "https://support.google.com/youtube/answer/72851"
+  },
+  {
    "at": "2026-12-29T07:00:36Z",
    "kind": "change",
    "title": "MrBeast’s Squid Game video earned him $3.70 per 1,000 views",
    "ref": "https://www.tubefilter.com/2026/12/28/mrbeast-squid-game-video-rpm-profit/"
-  },
-  {
-   "at": "2026-12-29T07:00:37Z",
-   "kind": "source-changed",
-   "title": "YouTube Partner Program help page page changed",
-   "ref": "https://support.google.com/youtube/answer/72851"
   },
   {
    "at": "2026-12-24T01:23:44Z",
