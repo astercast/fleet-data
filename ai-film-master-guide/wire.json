@@ -1,7 +1,77 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-29T17:10:07Z",
+ "generated_at": "2026-12-29T23:32:34Z",
  "items": [
+  {
+   "id": "hf-IHaBiS/MAGI-2-FITQ",
+   "at": "2026-12-29T22:57:47Z",
+   "model": "IHaBiS/MAGI-2-FITQ",
+   "title": "New text-to-video model listed on Hugging Face: IHaBiS/MAGI-2-FITQ",
+   "url": "https://huggingface.co/IHaBiS/MAGI-2-FITQ",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-AbusedCookies/MAGI-2-MLX-mxfp4",
+   "at": "2026-12-29T22:47:49Z",
+   "model": "AbusedCookies/MAGI-2-MLX-mxfp4",
+   "title": "New text-to-video model listed on Hugging Face: AbusedCookies/MAGI-2-MLX-mxfp4",
+   "url": "https://huggingface.co/AbusedCookies/MAGI-2-MLX-mxfp4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-AtomicChat/MAGI-2-W4A8",
+   "at": "2026-12-29T22:01:30Z",
+   "model": "AtomicChat/MAGI-2-W4A8",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-W4A8",
+   "url": "https://huggingface.co/AtomicChat/MAGI-2-W4A8",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-AtomicChat/MAGI-2-W3A8",
+   "at": "2026-12-29T22:01:30Z",
+   "model": "AtomicChat/MAGI-2-W3A8",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-W3A8",
+   "url": "https://huggingface.co/AtomicChat/MAGI-2-W3A8",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-AtomicChat/MAGI-2-E8P-2bit",
+   "at": "2026-12-29T22:01:30Z",
+   "model": "AtomicChat/MAGI-2-E8P-2bit",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-E8P-2bit",
+   "url": "https://huggingface.co/AtomicChat/MAGI-2-E8P-2bit",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-hletrd/MAGI-2-NVFP4",
+   "at": "2026-12-29T20:27:03Z",
+   "model": "hletrd/MAGI-2-NVFP4",
+   "title": "New text-to-video model listed on Hugging Face: hletrd/MAGI-2-NVFP4",
+   "url": "https://huggingface.co/hletrd/MAGI-2-NVFP4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Lmoore78/MAGI-2",
+   "at": "2026-12-29T18:43:16Z",
+   "model": "Lmoore78/MAGI-2",
+   "title": "New text-to-video model listed on Hugging Face: Lmoore78/MAGI-2",
+   "url": "https://huggingface.co/Lmoore78/MAGI-2",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-Huage001/MAGI-2-INT4-G64",
    "at": "2026-12-29T17:01:59Z",
@@ -1428,76 +1498,6 @@
    "model": "GPT Image 2",
    "title": "GPT Image 2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-FLUX.2-2026-12-27",
-   "at": "2026-12-27T05:32:40+00:00",
-   "model": "FLUX.2",
-   "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedream 5.0 Pro-2026-12-27",
-   "at": "2026-12-27T05:32:38+00:00",
-   "model": "Seedream 5.0 Pro",
-   "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Nano Banana 2 and Pro-2026-12-27",
-   "at": "2026-12-27T05:32:36+00:00",
-   "model": "Nano Banana 2 and Pro",
-   "title": "Nano Banana 2 and Pro: source pages changed - queued for human review",
-   "url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/",
-   "kind": "source-change",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Wan 2.7-2026-12-27",
-   "at": "2026-12-27T05:32:32+00:00",
-   "model": "Wan 2.7",
-   "title": "Wan 2.7: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://poyo.ai/models/wan-2-7-video",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-PixVerse V6-2026-12-27",
-   "at": "2026-12-27T05:32:28+00:00",
-   "model": "PixVerse V6",
-   "title": "PixVerse V6: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.yottalabs.ai/post/pixverse-v6-vs-c1-differences-api-2026",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-FLUX 3 Video-2026-12-27",
-   "at": "2026-12-27T05:32:14+00:00",
-   "model": "FLUX 3 Video",
-   "title": "FLUX 3 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.marktechpost.com/2026/07/26/black-forest-labs-releases-flux-3-a-multimodal-flow-model-for-image-video-audio-and-robot-action-prediction/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Vidu Q4 Preview-2026-12-27",
-   "at": "2026-12-27T05:32:06+00:00",
-   "model": "Vidu Q4 Preview",
-   "title": "Vidu Q4 Preview: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.vidu.com/pricing",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"

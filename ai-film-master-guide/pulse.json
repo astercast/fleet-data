@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-29T17:10:07Z",
+ "generated_at": "2026-12-29T23:32:34Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2026-12-29T17:10:07Z",
+ "last_data_change_at": "2026-12-29T23:32:34Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 653,
-   "checked_at": "2026-12-29T17:10:05Z",
-   "last_ok_at": "2026-12-29T17:10:05Z",
+   "checked_at": "2026-12-29T23:32:33Z",
+   "last_ok_at": "2026-12-29T23:32:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-29T17:10:07Z",
-   "last_ok_at": "2026-12-29T17:10:07Z",
+   "checked_at": "2026-12-29T23:32:34Z",
+   "last_ok_at": "2026-12-29T23:32:34Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-29T17:10:04Z",
-   "last_ok_at": "2026-12-29T17:10:04Z",
+   "checked_at": "2026-12-29T23:32:32Z",
+   "last_ok_at": "2026-12-29T23:32:32Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-29T17:10:06Z",
-   "last_ok_at": "2026-12-29T17:10:06Z",
+   "checked_at": "2026-12-29T23:32:33Z",
+   "last_ok_at": "2026-12-29T23:32:33Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,55 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-29T17:10:04Z",
-   "last_ok_at": "2026-12-29T17:10:04Z",
+   "checked_at": "2026-12-29T23:32:32Z",
+   "last_ok_at": "2026-12-29T23:32:32Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: IHaBiS/MAGI-2-FITQ",
+   "ref": "https://huggingface.co/IHaBiS/MAGI-2-FITQ"
+  },
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AbusedCookies/MAGI-2-MLX-mxfp4",
+   "ref": "https://huggingface.co/AbusedCookies/MAGI-2-MLX-mxfp4"
+  },
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-W4A8",
+   "ref": "https://huggingface.co/AtomicChat/MAGI-2-W4A8"
+  },
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-W3A8",
+   "ref": "https://huggingface.co/AtomicChat/MAGI-2-W3A8"
+  },
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-E8P-2bit",
+   "ref": "https://huggingface.co/AtomicChat/MAGI-2-E8P-2bit"
+  },
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: hletrd/MAGI-2-NVFP4",
+   "ref": "https://huggingface.co/hletrd/MAGI-2-NVFP4"
+  },
+  {
+   "at": "2026-12-29T23:32:34Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Lmoore78/MAGI-2",
+   "ref": "https://huggingface.co/Lmoore78/MAGI-2"
+  },
   {
    "at": "2026-12-29T17:10:07Z",
    "kind": "new-model",
@@ -381,48 +423,6 @@
    "kind": "price-signal",
    "title": "FLUX 3 Video: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://www.marktechpost.com/2026/07/26/black-forest-labs-releases-flux-3-a-multimodal-flow-model-for-image-video-audio-and-robot-action-prediction/"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "price-signal",
-   "title": "PixVerse V6: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.yottalabs.ai/post/pixverse-v6-vs-c1-differences-api-2026"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "price-signal",
-   "title": "Wan 2.7: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://poyo.ai/models/wan-2-7-video"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "source-change",
-   "title": "Nano Banana 2 and Pro: source pages changed - queued for human review",
-   "ref": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "price-signal",
-   "title": "Seedream 5.0 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://openrouter.ai/bytedance-seed/seedream-5-0-flash"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "price-signal",
-   "title": "FLUX.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "price-signal",
-   "title": "GPT Image 2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://memeburn.com/chatgpt-images-2-0-launches-with-better-text/"
-  },
-  {
-   "at": "2026-12-29T07:00:35Z",
-   "kind": "price-signal",
-   "title": "Midjourney V8.2: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://powerdrill.ai/blog/midjourney-v8-2-edit-model"
   }
  ]
 }

@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-29T17:12:27Z",
+ "generated_at": "2026-12-29T23:36:44Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-29T07:04:05Z",
+ "last_data_change_at": "2026-12-29T23:36:44Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-29T17:12:26Z",
-   "last_ok_at": "2026-12-29T17:12:26Z",
+   "items": 72,
+   "checked_at": "2026-12-29T23:36:43Z",
+   "last_ok_at": "2026-12-29T23:36:43Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -23,14 +23,68 @@
    "label": "NHTSA vPIC make names",
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
-   "items": 12496,
-   "checked_at": "2026-12-29T17:12:27Z",
-   "last_ok_at": "2026-12-29T17:12:27Z",
+   "items": 12497,
+   "checked_at": "2026-12-29T23:36:44Z",
+   "last_ok_at": "2026-12-29T23:36:44Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "2,800-Mile 2010 Tesla Roadster Sport R80 3.0",
+   "ref": "https://bringatrailer.com/listing/2010-tesla-roadster-sport-15/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "GT500E-Style, 302-Powered 1967 Ford Mustang Fastback 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1967-ford-mustang-559/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "30k-Mile 2000 Honda Civic Si",
+   "ref": "https://bringatrailer.com/listing/2000-honda-civic-si-444/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "1941 Packard Super Eight One-Sixty Deluxe Convertible Coupe",
+   "ref": "https://bringatrailer.com/listing/1941-packard-super-eight-3/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "2016 Porsche Cayenne Diesel",
+   "ref": "https://bringatrailer.com/listing/2016-porsche-cayenne-diesel-111/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "1971 Pontiac GTO 400 Convertible 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1971-pontiac-gto-38/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "2008 Bentley Continental GTC",
+   "ref": "https://bringatrailer.com/listing/2008-bentley-continental-gtc-78/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "42k-Mile 2006 Porsche 911 Carrera S Cabriolet 6-Speed",
+   "ref": "https://bringatrailer.com/listing/2006-porsche-911-carrera-s-cabriolet-150/"
+  },
+  {
+   "at": "2026-12-29T23:36:44Z",
+   "kind": "sale",
+   "title": "2016 Bentley Continental GT V8 S Convertible",
+   "ref": "https://bringatrailer.com/listing/2016-bentley-continental-gt-v8-s-convertible-12/"
+  },
   {
    "at": "2026-12-29T07:04:05Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "2006 Porsche Cayenne S",
    "ref": "https://bringatrailer.com/listing/2006-porsche-cayenne-s-66/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "2006 Saab 9-3 Aero Convertible 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2006-saab-9-3-52/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "2016 Ford Mustang Shelby GT350",
-   "ref": "https://bringatrailer.com/listing/2016-ford-mustang-shelby-gt350-93/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "Original-Owner 2012 Ford Mustang SMS 302 White Label Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2012-saleen-mustang-sms-302/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "1966 MG MGB Roadster 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1966-mg-mgb-roadster-130/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "1952 Jaguar XK120 Fixed Head Coupe",
-   "ref": "https://bringatrailer.com/listing/1952-jaguar-xk120-23/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "22-Years-Owned 1984 Mazda RX-7 GS 5-Speed Project",
-   "ref": "https://bringatrailer.com/listing/1984-mazda-rx-7-57/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "1987 Porsche 911 Carrera Targa DP935 I",
-   "ref": "https://bringatrailer.com/listing/1987-porsche-911-carrera-targa-145-2/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "1963 Chevrolet Corvette Split-Window Coupe L75 327/300 4-Speed",
-   "ref": "https://bringatrailer.com/listing/1963-chevrolet-corvette-coupe-292/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "27-Years-Owned 1997 Dodge Viper GTS",
-   "ref": "https://bringatrailer.com/listing/1997-dodge-viper-gts-79/"
   }
  ]
 }
