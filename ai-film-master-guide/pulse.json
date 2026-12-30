@@ -1,22 +1,22 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-30T06:03:42Z",
+ "generated_at": "2026-12-30T14:06:02Z",
  "stale_after_h": 26,
- "healthy": true,
- "sources_ok": 5,
+ "healthy": false,
+ "sources_ok": 4,
  "sources_total": 5,
- "last_data_change_at": "2026-12-30T06:03:42Z",
+ "last_data_change_at": "2026-12-30T14:06:02Z",
  "sources": [
   {
    "id": "arxiv",
    "label": "arXiv video generation",
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
-   "ok": true,
+   "ok": false,
    "items": 668,
-   "checked_at": "2026-12-30T06:03:30Z",
+   "checked_at": "2026-12-30T14:05:58Z",
    "last_ok_at": "2026-12-30T06:03:30Z",
-   "error": null,
-   "fails_in_a_row": 0
+   "error": "http 429",
+   "fails_in_a_row": 1
   },
   {
    "id": "github",
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-30T06:03:42Z",
-   "last_ok_at": "2026-12-30T06:03:42Z",
+   "checked_at": "2026-12-30T14:06:02Z",
+   "last_ok_at": "2026-12-30T14:06:02Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2026-12-30T06:02:48Z",
-   "last_ok_at": "2026-12-30T06:02:48Z",
+   "checked_at": "2026-12-30T14:05:35Z",
+   "last_ok_at": "2026-12-30T14:05:35Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2026-12-30T06:03:39Z",
-   "last_ok_at": "2026-12-30T06:03:39Z",
+   "checked_at": "2026-12-30T14:05:59Z",
+   "last_ok_at": "2026-12-30T14:05:59Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,175 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2026-12-30T06:02:48Z",
-   "last_ok_at": "2026-12-30T06:02:48Z",
+   "checked_at": "2026-12-30T14:05:35Z",
+   "last_ok_at": "2026-12-30T14:05:35Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Huage001/Economic-MAGI-2",
+   "ref": "https://huggingface.co/Huage001/Economic-MAGI-2"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Avesed/MAGI-2-PerExpert-2.2bit",
+   "ref": "https://huggingface.co/Avesed/MAGI-2-PerExpert-2.2bit"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-2.5-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-2.5-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Magi-2.5-API",
+   "ref": "https://huggingface.co/Muapi/Magi-2.5-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: gikyapi-ai/flow-ai-api",
+   "ref": "https://huggingface.co/gikyapi-ai/flow-ai-api"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: ayam11112/MAGI-2",
+   "ref": "https://huggingface.co/ayam11112/MAGI-2"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-2-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-2-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Kling-Video-API",
+   "ref": "https://huggingface.co/Muapi/Kling-Video-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/MiniMax-Media-API",
+   "ref": "https://huggingface.co/Muapi/MiniMax-Media-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Google-Gemini-Media-API",
+   "ref": "https://huggingface.co/Muapi/Google-Gemini-Media-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Muse-Video-API",
+   "ref": "https://huggingface.co/Muapi/Muse-Video-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/AI-Video-API",
+   "ref": "https://huggingface.co/Muapi/AI-Video-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/MiniMax-H4-API",
+   "ref": "https://huggingface.co/Muapi/MiniMax-H4-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Wan-4-API",
+   "ref": "https://huggingface.co/Muapi/Wan-4-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Kling-5-API",
+   "ref": "https://huggingface.co/Muapi/Kling-5-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Magi-3-API",
+   "ref": "https://huggingface.co/Muapi/Magi-3-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-3-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-3-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-3-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-3-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-2.6-Flash-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-2.6-Flash-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-2.6-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-2.6-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Magi-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/Magi-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Vidu-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/Vidu-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/HappyWan-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/HappyWan-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/AI-Spicy-Video-Generator-API",
+   "ref": "https://huggingface.co/Muapi/AI-Spicy-Video-Generator-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Muapi/Seedance-2.5-Spicy-API",
+   "ref": "https://huggingface.co/Muapi/Seedance-2.5-Spicy-API"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: hletrd/MAGI-2-Tenstorrent-Tensix",
+   "ref": "https://huggingface.co/hletrd/MAGI-2-Tenstorrent-Tensix"
+  },
+  {
+   "at": "2026-12-30T14:06:02Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: gikyapi-ai/minimax-h3-api",
+   "ref": "https://huggingface.co/gikyapi-ai/minimax-h3-api"
+  },
   {
    "at": "2026-12-30T06:03:42Z",
    "kind": "price-signal",
@@ -261,168 +423,6 @@
    "kind": "price-signal",
    "title": "Suno v5.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "ref": "https://en.wikipedia.org/wiki/Suno"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "price-signal",
-   "title": "Lyria 3 Pro: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "price-signal",
-   "title": "Topaz Astra: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://www.topazlabs.com/astra"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "price-signal",
-   "title": "Runway Act-Two: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "ref": "https://aivideos.eu/blog/runway-act-one-vs-heygen-ai-actor-direction"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: rootonchair/SANA-Video_2.5-nunchaku-lite-int4",
-   "ref": "https://huggingface.co/rootonchair/SANA-Video_2.5-nunchaku-lite-int4"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: rootonchair/SANA-Video_2.5-nunchaku-lite-nvfp4",
-   "ref": "https://huggingface.co/rootonchair/SANA-Video_2.5-nunchaku-lite-nvfp4"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: hletrd/MAGI-2-W4A8",
-   "ref": "https://huggingface.co/hletrd/MAGI-2-W4A8"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: yujiepan/magi-2-tiny-random",
-   "ref": "https://huggingface.co/yujiepan/magi-2-tiny-random"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: hletrd/MAGI-2-W3A8",
-   "ref": "https://huggingface.co/hletrd/MAGI-2-W3A8"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: tiny-random/magi-2",
-   "ref": "https://huggingface.co/tiny-random/magi-2"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: voyager-so/browser-video-toy",
-   "ref": "https://huggingface.co/voyager-so/browser-video-toy"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: unNyx/minimax-h3-video-atomicunsloth-uncensored-gguf",
-   "ref": "https://huggingface.co/unNyx/minimax-h3-video-atomicunsloth-uncensored-gguf"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: beatapi/MAGI-2.5-API",
-   "ref": "https://huggingface.co/beatapi/MAGI-2.5-API"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: beatapi/HappyWan-API",
-   "ref": "https://huggingface.co/beatapi/HappyWan-API"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: beatapi/MAGI-2-API",
-   "ref": "https://huggingface.co/beatapi/MAGI-2-API"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-SwiGLU-535",
-   "ref": "https://huggingface.co/mesmertech/MAGI-2-SwiGLU-535"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: acronjob/MAGI-2-NVFP4-TP4-FLARE",
-   "ref": "https://huggingface.co/acronjob/MAGI-2-NVFP4-TP4-FLARE"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: ZefanCai/LastKV-H3",
-   "ref": "https://huggingface.co/ZefanCai/LastKV-H3"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-   "ref": "http://arxiv.org/abs/2612.47147v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-   "ref": "http://arxiv.org/abs/2612.47118v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
-   "ref": "http://arxiv.org/abs/2612.46997v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
-   "ref": "http://arxiv.org/abs/2612.46967v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: CompWorld: Compositional Action Control for Video World Models",
-   "ref": "http://arxiv.org/abs/2612.46951v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
-   "ref": "http://arxiv.org/abs/2612.46912v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: BlockFit: Fitting Block Summaries for Sparse Video Attention",
-   "ref": "http://arxiv.org/abs/2612.46412v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: GuideStar: Architecture-Native Spatial Guidance for Space-Time Autoregression Video Generation",
-   "ref": "http://arxiv.org/abs/2612.46257v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: LumiField: Light Videos Like CG - Video Relighting with Surface-Aligned Irradiance Fields",
-   "ref": "http://arxiv.org/abs/2612.46125v1"
-  },
-  {
-   "at": "2026-12-30T06:03:42Z",
-   "kind": "paper",
-   "title": "New arXiv paper: Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation",
-   "ref": "http://arxiv.org/abs/2612.46015v1"
   }
  ]
 }

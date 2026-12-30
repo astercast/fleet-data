@@ -1,6 +1,25 @@
 {
  "changes": [
   {
+   "id": "yt-some-twitch-streamers-are-running-24-7-broadcast-be55f9",
+   "platform": "youtube",
+   "title": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?",
+   "summary": "When a creator uploads a long-form video to YouTube, it lives there forever. New–or returning–viewers can rack up watch time for days, months, years, even decades after its original posting date. And if they’re in the Partner Program, all those views translate into a tidy chunk of passive income. But when a creator streams for […] Visit Tubefilter for more great stories.",
+   "detected_at": "2026-12-30T14:06:02Z",
+   "announced_at": "2026-12-30T07:31:49Z",
+   "effective_at": null,
+   "source_url": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/",
+   "sources": [
+    {
+     "name": "Tubefilter",
+     "url": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/"
+    }
+   ],
+   "category": "monetization",
+   "confidence": "single-source",
+   "affects": []
+  },
+  {
    "id": "yt-mrbeast-s-squid-game-video-earned-him-3-70-per-1-25a98b",
    "platform": "youtube",
    "title": "MrBeast’s Squid Game video earned him $3.70 per 1,000 views",
@@ -3159,8 +3178,8 @@
   "verified": "Corroborated by 2+ independent sources or the platform itself."
  },
  "disclaimer": "Planning aid, not financial/legal/tax advice. RPM/CPM figures are creator-reported ranges, never promises. Verify platform figures live before acting on them.",
- "generated_at": "2026-12-29T07:00:35Z",
+ "generated_at": "2026-12-30T14:06:02Z",
  "note": "Algorithm Watch feed: platform algorithm, policy, and monetization changes with source URLs and confidence flags. Coverage: YouTube, TikTok, Instagram, Facebook, X, Twitch, and Kick have their own slots; Spotify and industry-wide changes are logged under Other. Updated by the daily /api/cron/algorithm-watch job (retention: 90 days).",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "version": "1.7.0"
 }

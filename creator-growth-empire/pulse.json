@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-30T06:03:44Z",
+ "generated_at": "2026-12-30T14:06:04Z",
  "stale_after_h": 26,
  "healthy": false,
  "sources_ok": 6,
  "sources_total": 7,
- "last_data_change_at": "2026-12-30T06:03:44Z",
+ "last_data_change_at": "2026-12-30T14:06:03Z",
  "sources": [
   {
    "id": "meta-newsroom",
@@ -13,8 +13,8 @@
    "url": "https://about.fb.com/news/feed/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-30T06:03:42Z",
-   "last_ok_at": "2026-12-30T06:03:42Z",
+   "checked_at": "2026-12-30T14:06:02Z",
+   "last_ok_at": "2026-12-30T14:06:02Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://www.socialmediatoday.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "checked_at": "2026-12-30T06:03:42Z",
-   "last_ok_at": "2026-12-30T06:03:42Z",
+   "checked_at": "2026-12-30T14:06:03Z",
+   "last_ok_at": "2026-12-30T14:06:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://newsroom.tiktok.com/en-us/",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-30T06:03:43Z",
-   "last_ok_at": "2026-12-30T06:03:43Z",
+   "checked_at": "2026-12-30T14:06:04Z",
+   "last_ok_at": "2026-12-30T14:06:04Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://www.tubefilter.com/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-30T06:03:42Z",
-   "last_ok_at": "2026-12-30T06:03:42Z",
+   "checked_at": "2026-12-30T14:06:03Z",
+   "last_ok_at": "2026-12-30T14:06:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,8 +57,8 @@
    "url": "https://www.tubefilter.com/tag/twitch/feed/",
    "ok": true,
    "items": 12,
-   "checked_at": "2026-12-30T06:03:43Z",
-   "last_ok_at": "2026-12-30T06:03:43Z",
+   "checked_at": "2026-12-30T14:06:03Z",
+   "last_ok_at": "2026-12-30T14:06:03Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -68,10 +68,10 @@
    "url": "https://blog.youtube/feed/",
    "ok": false,
    "items": 0,
-   "checked_at": "2026-12-30T06:03:42Z",
+   "checked_at": "2026-12-30T14:06:02Z",
    "last_ok_at": null,
    "error": "response was not a feed (HTML?)",
-   "fails_in_a_row": 184
+   "fails_in_a_row": 185
   },
   {
    "id": "ypp-help",
@@ -79,15 +79,21 @@
    "url": "https://support.google.com/youtube/answer/72851",
    "ok": true,
    "items": 1,
-   "checked_at": "2026-12-30T06:03:44Z",
-   "last_ok_at": "2026-12-30T06:03:44Z",
+   "checked_at": "2026-12-30T14:06:04Z",
+   "last_ok_at": "2026-12-30T14:06:04Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
   {
-   "at": "2026-12-30T06:03:44Z",
+   "at": "2026-12-30T14:06:03Z",
+   "kind": "change",
+   "title": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?",
+   "ref": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/"
+  },
+  {
+   "at": "2026-12-30T14:06:04Z",
    "kind": "source-changed",
    "title": "YouTube Partner Program help page page changed",
    "ref": "https://support.google.com/youtube/answer/72851"
@@ -433,12 +439,6 @@
    "kind": "change",
    "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 11/22/2026",
    "ref": "https://www.tubefilter.com/2026/11/25/top-50-most-viewed-youtube-channels-worldwide-week-of-11-22-2026/"
-  },
-  {
-   "at": "2026-11-25T19:11:50Z",
-   "kind": "change",
-   "title": "Meta says social media is key driver for holiday discovery",
-   "ref": "https://www.socialmediatoday.com/news/meta-says-social-media-is-key-driver-for-holiday-discovery/875523/"
   }
  ]
 }
