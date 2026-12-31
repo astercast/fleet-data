@@ -1,6 +1,6 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-30T12:14:21Z",
+ "generated_at": "2026-12-31T12:42:11Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2026-12-30T12:14:18Z",
-   "last_ok_at": "2026-12-30T12:14:18Z",
+   "checked_at": "2026-12-31T12:42:08Z",
+   "last_ok_at": "2026-12-31T12:42:08Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2026-12-30T12:14:21Z",
-   "last_ok_at": "2026-12-30T12:14:21Z",
+   "checked_at": "2026-12-31T12:42:11Z",
+   "last_ok_at": "2026-12-31T12:42:11Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2026-12-30T12:14:21Z",
-   "last_ok_at": "2026-12-30T12:14:21Z",
+   "checked_at": "2026-12-31T12:42:11Z",
+   "last_ok_at": "2026-12-31T12:42:11Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -45,9 +45,9 @@
    "label": "ToyArena catalog",
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
-   "items": 59,
-   "checked_at": "2026-12-30T12:14:21Z",
-   "last_ok_at": "2026-12-30T12:14:21Z",
+   "items": 56,
+   "checked_at": "2026-12-31T12:42:11Z",
+   "last_ok_at": "2026-12-31T12:42:11Z",
    "error": null,
    "fails_in_a_row": 0
   }
