@@ -1,6 +1,6 @@
 {
  "format": "fleet-status/1",
- "generated_at": "2026-12-30T14:09:09Z",
+ "generated_at": "2026-12-31T00:01:23Z",
  "sites": [
   {
    "site": "ai-film-master-guide",
@@ -14,8 +14,8 @@
     ],
     [
      "sources",
-     "warn",
-     "down: arxiv"
+     "ok",
+     "all ok"
     ],
     [
      "site",
@@ -28,8 +28,8 @@
    "sources": [
     {
      "id": "arxiv",
-     "ok": false,
-     "fails": 1,
+     "ok": true,
+     "fails": 0,
      "items": 668
     },
     {
@@ -67,7 +67,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "11.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -80,8 +80,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.9,
-   "changed_age_h": 25.1,
+   "data_age_h": 11.8,
+   "changed_age_h": 35.0,
    "sources": [
     {
      "id": "cmdstore",
@@ -118,7 +118,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "11.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -136,7 +136,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.9,
+   "data_age_h": 11.8,
    "changed_age_h": null,
    "sources": [
     {
@@ -217,7 +217,7 @@
     {
      "id": "youtube-blog",
      "ok": false,
-     "fails": 185,
+     "fails": 186,
      "items": 0
     },
     {
@@ -256,7 +256,7 @@
     {
      "id": "board",
      "ok": false,
-     "fails": 185,
+     "fails": 186,
      "items": 0
     },
     {
@@ -311,7 +311,7 @@
      "id": "lane-news_search",
      "ok": true,
      "fails": 0,
-     "items": 70
+     "items": 100
     },
     {
      "id": "lane-reddit",
@@ -340,7 +340,7 @@
     {
      "id": "lane-tiktok",
      "ok": false,
-     "fails": 185,
+     "fails": 186,
      "items": 0
     },
     {
@@ -352,7 +352,7 @@
     {
      "id": "lane-x",
      "ok": false,
-     "fails": 185,
+     "fails": 186,
      "items": 0
     },
     {
@@ -372,7 +372,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "11.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -385,8 +385,8 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.9,
-   "changed_age_h": 1.9,
+   "data_age_h": 11.8,
+   "changed_age_h": 11.8,
    "sources": [
     {
      "id": "commons-photo-scout",
@@ -441,7 +441,7 @@
     [
      "freshness",
      "ok",
-     "1.9 h old, limit 50 h"
+     "11.8 h old, limit 50 h"
     ],
     [
      "sources",
@@ -454,7 +454,7 @@
      "http 503"
     ]
    ],
-   "data_age_h": 1.9,
+   "data_age_h": 11.8,
    "changed_age_h": null,
    "sources": [
     {
@@ -500,7 +500,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 14.5,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "bat",
@@ -557,7 +557,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 8.0,
+   "changed_age_h": 0.0,
    "sources": [
     {
      "id": "liquipedia",
@@ -595,7 +595,7 @@
     ]
    ],
    "data_age_h": 0.0,
-   "changed_age_h": 80.6,
+   "changed_age_h": 90.4,
    "sources": [
     {
      "id": "store",

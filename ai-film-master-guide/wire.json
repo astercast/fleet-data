@@ -1,7 +1,127 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-30T14:06:02Z",
+ "generated_at": "2026-12-30T23:58:23Z",
  "items": [
+  {
+   "id": "hf-HyunsooCha/MAGI-2-EXL3-3.25bpw-2x-DGX-Spark",
+   "at": "2026-12-30T23:54:48Z",
+   "model": "HyunsooCha/MAGI-2-EXL3-3.25bpw-2x-DGX-Spark",
+   "title": "New text-to-video model listed on Hugging Face: HyunsooCha/MAGI-2-EXL3-3.25bpw-2x-DGX-Spark",
+   "url": "https://huggingface.co/HyunsooCha/MAGI-2-EXL3-3.25bpw-2x-DGX-Spark",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-borderlessint/Stillroom-H3-LoRA",
+   "at": "2026-12-30T23:41:21Z",
+   "model": "borderlessint/Stillroom-H3-LoRA",
+   "title": "New text-to-video model listed on Hugging Face: borderlessint/Stillroom-H3-LoRA",
+   "url": "https://huggingface.co/borderlessint/Stillroom-H3-LoRA",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-sandpies/ComfyUI-MAGI2-Tied-Experts",
+   "at": "2026-12-30T22:30:45Z",
+   "model": "sandpies/ComfyUI-MAGI2-Tied-Experts",
+   "title": "New text-to-video model listed on Hugging Face: sandpies/ComfyUI-MAGI2-Tied-Experts",
+   "url": "https://huggingface.co/sandpies/ComfyUI-MAGI2-Tied-Experts",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ddalcu/MiniMax-H3-FL2VA-MLX-Serve-8bit",
+   "at": "2026-12-30T22:30:34Z",
+   "model": "ddalcu/MiniMax-H3-FL2VA-MLX-Serve-8bit",
+   "title": "New text-to-video model listed on Hugging Face: ddalcu/MiniMax-H3-FL2VA-MLX-Serve-8bit",
+   "url": "https://huggingface.co/ddalcu/MiniMax-H3-FL2VA-MLX-Serve-8bit",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-ddalcu/MiniMax-H3-FL2VA-MLX-Serve-4bit",
+   "at": "2026-12-30T22:30:33Z",
+   "model": "ddalcu/MiniMax-H3-FL2VA-MLX-Serve-4bit",
+   "title": "New text-to-video model listed on Hugging Face: ddalcu/MiniMax-H3-FL2VA-MLX-Serve-4bit",
+   "url": "https://huggingface.co/ddalcu/MiniMax-H3-FL2VA-MLX-Serve-4bit",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Erzeledon/Wan2.2-TI2V-5B",
+   "at": "2026-12-30T19:37:47Z",
+   "model": "Erzeledon/Wan2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: Erzeledon/Wan2.2-TI2V-5B",
+   "url": "https://huggingface.co/Erzeledon/Wan2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-Susan2019/Wan2.1-T2V-1.3B",
+   "at": "2026-12-30T19:10:07Z",
+   "model": "Susan2019/Wan2.1-T2V-1.3B",
+   "title": "New text-to-video model listed on Hugging Face: Susan2019/Wan2.1-T2V-1.3B",
+   "url": "https://huggingface.co/Susan2019/Wan2.1-T2V-1.3B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-SN-QTIP-LDLQ-258",
+   "at": "2026-12-30T16:26:45Z",
+   "model": "mesmertech/MAGI-2-SN-QTIP-LDLQ-258",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-SN-QTIP-LDLQ-258",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-SN-QTIP-LDLQ-258",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-SN-QTIP-282",
+   "at": "2026-12-30T16:26:41Z",
+   "model": "mesmertech/MAGI-2-SN-QTIP-282",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-SN-QTIP-282",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-SN-QTIP-282",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-mesmertech/MAGI-2-SN-LM-367",
+   "at": "2026-12-30T16:26:38Z",
+   "model": "mesmertech/MAGI-2-SN-LM-367",
+   "title": "New text-to-video model listed on Hugging Face: mesmertech/MAGI-2-SN-LM-367",
+   "url": "https://huggingface.co/mesmertech/MAGI-2-SN-LM-367",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-onevfall/CineLong",
+   "at": "2026-12-30T16:11:33Z",
+   "model": "onevfall/CineLong",
+   "title": "New text-to-video model listed on Hugging Face: onevfall/CineLong",
+   "url": "https://huggingface.co/onevfall/CineLong",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-kg-09/magi2-single-gpu",
+   "at": "2026-12-30T14:20:08Z",
+   "model": "kg-09/magi2-single-gpu",
+   "title": "New text-to-video model listed on Hugging Face: kg-09/magi2-single-gpu",
+   "url": "https://huggingface.co/kg-09/magi2-single-gpu",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-Huage001/Economic-MAGI-2",
    "at": "2026-12-30T14:04:58Z",
@@ -1379,126 +1499,6 @@
    "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm",
    "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 3.0-2026-12-29",
-   "at": "2026-12-29T06:55:59+00:00",
-   "model": "Seedance 3.0",
-   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 2.5-2026-12-29",
-   "at": "2026-12-29T06:55:54+00:00",
-   "model": "Seedance 2.5",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://cellcog.ai/blog/seedance-2-5-pricing/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.46015v1",
-   "at": "2026-12-29T06:16:23Z",
-   "model": "",
-   "title": "New arXiv paper: Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation",
-   "url": "http://arxiv.org/abs/2612.46015v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "gh-diffusers-v0.44.0",
-   "at": "2026-12-29T05:29:41Z",
-   "model": "diffusers",
-   "title": "diffusers release: Diffusers 0.44.0: Ideogram 4.6 dev, diffusers serve, quantization, and hybrid parallelism",
-   "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
-   "kind": "release",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-ELEZIOR/MAGI-2-Omega-V1-INT8",
-   "at": "2026-12-29T05:03:14Z",
-   "model": "ELEZIOR/MAGI-2-Omega-V1-INT8",
-   "title": "New text-to-video model listed on Hugging Face: ELEZIOR/MAGI-2-Omega-V1-INT8",
-   "url": "https://huggingface.co/ELEZIOR/MAGI-2-Omega-V1-INT8",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.45908v1",
-   "at": "2026-12-29T04:24:46Z",
-   "model": "",
-   "title": "New arXiv paper: ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
-   "url": "http://arxiv.org/abs/2612.45908v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.45857v1",
-   "at": "2026-12-29T03:27:51Z",
-   "model": "",
-   "title": "New arXiv paper: ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
-   "url": "http://arxiv.org/abs/2612.45857v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.45812v1",
-   "at": "2026-12-29T02:46:40Z",
-   "model": "",
-   "title": "New arXiv paper: Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy",
-   "url": "http://arxiv.org/abs/2612.45812v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Mamad8/MAGI-2-experts-1-2-4-bit",
-   "at": "2026-12-29T02:39:22Z",
-   "model": "Mamad8/MAGI-2-experts-1-2-4-bit",
-   "title": "New text-to-video model listed on Hugging Face: Mamad8/MAGI-2-experts-1-2-4-bit",
-   "url": "https://huggingface.co/Mamad8/MAGI-2-experts-1-2-4-bit",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-FreeVideoAI/FreeVideo-MiniMax-H3-INT8",
-   "at": "2026-12-29T02:00:17Z",
-   "model": "FreeVideoAI/FreeVideo-MiniMax-H3-INT8",
-   "title": "New text-to-video model listed on Hugging Face: FreeVideoAI/FreeVideo-MiniMax-H3-INT8",
-   "url": "https://huggingface.co/FreeVideoAI/FreeVideo-MiniMax-H3-INT8",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-DAGroup-PKU/RBA-MAGI-2-NVFP4",
-   "at": "2026-12-28T23:58:48Z",
-   "model": "DAGroup-PKU/RBA-MAGI-2-NVFP4",
-   "title": "New text-to-video model listed on Hugging Face: DAGroup-PKU/RBA-MAGI-2-NVFP4",
-   "url": "https://huggingface.co/DAGroup-PKU/RBA-MAGI-2-NVFP4",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-Alissonerdx/MAGI-2-ComfyUI",
-   "at": "2026-12-28T22:19:53Z",
-   "model": "Alissonerdx/MAGI-2-ComfyUI",
-   "title": "New text-to-video model listed on Hugging Face: Alissonerdx/MAGI-2-ComfyUI",
-   "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
-   "kind": "new-model",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }

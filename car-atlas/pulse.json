@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-30T14:08:29Z",
+ "generated_at": "2026-12-31T00:00:44Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-29T23:36:44Z",
+ "last_data_change_at": "2026-12-31T00:00:44Z",
  "sources": [
   {
    "id": "bat",
@@ -13,8 +13,8 @@
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
    "items": 36,
-   "checked_at": "2026-12-30T14:08:27Z",
-   "last_ok_at": "2026-12-30T14:08:27Z",
+   "checked_at": "2026-12-31T00:00:44Z",
+   "last_ok_at": "2026-12-31T00:00:44Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,49 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12497,
-   "checked_at": "2026-12-30T14:08:29Z",
-   "last_ok_at": "2026-12-30T14:08:29Z",
+   "checked_at": "2026-12-31T00:00:44Z",
+   "last_ok_at": "2026-12-31T00:00:44Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-31T00:00:44Z",
+   "kind": "sale",
+   "title": "40k-Mile 1997 Porsche 911 Carrera S Coupe 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1997-porsche-911-carrera-s-coupe-77/"
+  },
+  {
+   "at": "2026-12-31T00:00:44Z",
+   "kind": "sale",
+   "title": "4,600-Mile 2022 Ford Bronco Wildtrak 2-Door",
+   "ref": "https://bringatrailer.com/listing/2022-ford-bronco-2-door-177/"
+  },
+  {
+   "at": "2026-12-31T00:00:44Z",
+   "kind": "sale",
+   "title": "SEMA-Exhibited 2014 Jeep Wrangler Unlimited Sport",
+   "ref": "https://bringatrailer.com/listing/2014-jeep-wrangler-87/"
+  },
+  {
+   "at": "2026-12-31T00:00:44Z",
+   "kind": "sale",
+   "title": "2006 Toyota Land Cruiser UZJ100",
+   "ref": "https://bringatrailer.com/listing/2006-toyota-land-cruiser-120/"
+  },
+  {
+   "at": "2026-12-31T00:00:44Z",
+   "kind": "sale",
+   "title": "1995 Land Rover Range Rover County Classic LWB",
+   "ref": "https://bringatrailer.com/listing/1995-land-rover-range-rover-county-classic-lwb-65/"
+  },
+  {
+   "at": "2026-12-31T00:00:44Z",
+   "kind": "sale",
+   "title": "1997 Toyota Land Cruiser FZJ80",
+   "ref": "https://bringatrailer.com/listing/1997-toyota-land-cruiser-fzj80-315/"
+  },
   {
    "at": "2026-12-29T23:36:44Z",
    "kind": "sale",
@@ -354,42 +390,6 @@
    "kind": "sale",
    "title": "RoW 1991 Porsche 911 Carrera 2 Coupe",
    "ref": "https://bringatrailer.com/listing/1991-porsche-911-carrera-2-coupe-58/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "2023 Land Rover Defender 90 SE",
-   "ref": "https://bringatrailer.com/listing/2023-land-rover-defender-90-31/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "18k-Mile 2010 Maserati GranTurismo Convertible",
-   "ref": "https://bringatrailer.com/listing/2010-maserati-granturismo-convertible-10/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "1939 Packard Twelve 1708 7-Passenger Touring Sedan",
-   "ref": "https://bringatrailer.com/listing/1939-packard-twelve-2/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "Lingenfelter-Modified 1993 Chevrolet Corvette Coupe 6-Speed w/ Callaway Aerobody",
-   "ref": "https://bringatrailer.com/listing/1993-chevrolet-corvette-coupe-73/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "32k-Mile 1997 Chevrolet Corvette Coupe",
-   "ref": "https://bringatrailer.com/listing/1997-chevrolet-corvette-coupe-32/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "2006 Porsche Cayenne S",
-   "ref": "https://bringatrailer.com/listing/2006-porsche-cayenne-s-66/"
   }
  ]
 }
