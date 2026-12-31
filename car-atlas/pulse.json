@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-31T14:24:41Z",
+ "generated_at": "2026-12-31T21:25:19Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-31T00:00:44Z",
+ "last_data_change_at": "2026-12-31T21:25:19Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2026-12-31T14:24:41Z",
-   "last_ok_at": "2026-12-31T14:24:41Z",
+   "items": 72,
+   "checked_at": "2026-12-31T21:25:19Z",
+   "last_ok_at": "2026-12-31T21:25:19Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,37 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12497,
-   "checked_at": "2026-12-31T14:24:41Z",
-   "last_ok_at": "2026-12-31T14:24:41Z",
+   "checked_at": "2026-12-31T21:25:19Z",
+   "last_ok_at": "2026-12-31T21:25:19Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2026-12-31T21:25:19Z",
+   "kind": "sale",
+   "title": "1991 Land Rover Defender 110 200Tdi 5-Speed",
+   "ref": "https://bringatrailer.com/listing/1991-land-rover-defender-110-175/"
+  },
+  {
+   "at": "2026-12-31T21:25:19Z",
+   "kind": "sale",
+   "title": "16k-Mile 2015 Jaguar F-Type S Convertible",
+   "ref": "https://bringatrailer.com/listing/2015-jaguar-f-type-s-convertible-11/"
+  },
+  {
+   "at": "2026-12-31T21:25:19Z",
+   "kind": "sale",
+   "title": "957-Mile 2016 Chevrolet Corvette Z06 Convertible 7-Speed",
+   "ref": "https://bringatrailer.com/listing/2016-chevrolet-corvette-z06-convertible-51/"
+  },
+  {
+   "at": "2026-12-31T21:25:19Z",
+   "kind": "sale",
+   "title": "36k-Mile 1997 Porsche 911 Carrera 4 Cabriolet 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1997-porsche-911-carrera-4-cabriolet-19/"
+  },
   {
    "at": "2026-12-31T00:00:44Z",
    "kind": "sale",
@@ -366,30 +390,6 @@
    "kind": "sale",
    "title": "2001 Land Rover Range Rover 4.6 HSE Autobiography",
    "ref": "https://bringatrailer.com/listing/2001-land-rover-range-rover-79/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "Modified 1997 Toyota Land Cruiser FZJ80",
-   "ref": "https://bringatrailer.com/listing/1997-toyota-land-cruiser-fzj80-312/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "26k-Mile 2002 Ford Mustang Saleen S281-E Speedster 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2002-ford-mustang-saleen-s281-e-2/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "Single-Family-Owned 1992 Chevrolet Camaro Z28 Convertible",
-   "ref": "https://bringatrailer.com/listing/1992-chevrolet-camaro-z28-convertible-8/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "RoW 1991 Porsche 911 Carrera 2 Coupe",
-   "ref": "https://bringatrailer.com/listing/1991-porsche-911-carrera-2-coupe-58/"
   }
  ]
 }

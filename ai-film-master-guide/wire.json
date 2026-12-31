@@ -1,7 +1,67 @@
 {
  "format": "wire/1",
- "generated_at": "2026-12-31T14:21:58Z",
+ "generated_at": "2026-12-31T21:22:14Z",
  "items": [
+  {
+   "id": "hf-ebfio/MAGI-2-MXFP8-FLARE",
+   "at": "2026-12-31T20:51:49Z",
+   "model": "ebfio/MAGI-2-MXFP8-FLARE",
+   "title": "New text-to-video model listed on Hugging Face: ebfio/MAGI-2-MXFP8-FLARE",
+   "url": "https://huggingface.co/ebfio/MAGI-2-MXFP8-FLARE",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-malaiwah/Wan2.2-TI2V-5B-FLARE",
+   "at": "2026-12-31T20:50:31Z",
+   "model": "malaiwah/Wan2.2-TI2V-5B-FLARE",
+   "title": "New text-to-video model listed on Hugging Face: malaiwah/Wan2.2-TI2V-5B-FLARE",
+   "url": "https://huggingface.co/malaiwah/Wan2.2-TI2V-5B-FLARE",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-FreeVideoAI/FreeVideo-MAGI-2",
+   "at": "2026-12-31T20:35:02Z",
+   "model": "FreeVideoAI/FreeVideo-MAGI-2",
+   "title": "New text-to-video model listed on Hugging Face: FreeVideoAI/FreeVideo-MAGI-2",
+   "url": "https://huggingface.co/FreeVideoAI/FreeVideo-MAGI-2",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "at": "2026-12-31T17:11:51Z",
+   "model": "jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "title": "New text-to-video model listed on Hugging Face: jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "url": "https://huggingface.co/jediknight813/MAGI-2-Realism-Pruned-98GB",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-sfumato-ai/MAGI-2-Dynamic-NVFP4",
+   "at": "2026-12-31T16:55:28Z",
+   "model": "sfumato-ai/MAGI-2-Dynamic-NVFP4",
+   "title": "New text-to-video model listed on Hugging Face: sfumato-ai/MAGI-2-Dynamic-NVFP4",
+   "url": "https://huggingface.co/sfumato-ai/MAGI-2-Dynamic-NVFP4",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
+  {
+   "id": "hf-jnfjentu4v/Wan2.2-TI2V-5B",
+   "at": "2026-12-31T14:28:43Z",
+   "model": "jnfjentu4v/Wan2.2-TI2V-5B",
+   "title": "New text-to-video model listed on Hugging Face: jnfjentu4v/Wan2.2-TI2V-5B",
+   "url": "https://huggingface.co/jnfjentu4v/Wan2.2-TI2V-5B",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "hf-ethangwada/llm-video-multimodal-bf16-09990",
    "at": "2026-12-31T12:34:25Z",
@@ -1439,66 +1499,6 @@
    "title": "Veo 3.1: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.lumeflow.ai/ai-tools/veo-4-release-date/",
    "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Kling 3.0-2026-12-30",
-   "at": "2026-12-30T05:59:34+00:00",
-   "model": "Kling 3.0",
-   "title": "Kling 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.techtimes.com/articles/328285/20260930/kling-40-promises-30-second-4k-video-broadcast-spec-coming-october-not-today.htm",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 3.0-2026-12-30",
-   "at": "2026-12-30T05:59:27+00:00",
-   "model": "Seedance 3.0",
-   "title": "Seedance 3.0: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.highonfilms.com/seedance-3-0-provider-checks/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Seedance 2.5-2026-12-30",
-   "at": "2026-12-30T05:59:21+00:00",
-   "model": "Seedance 2.5",
-   "title": "Seedance 2.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://cellcog.ai/blog/seedance-2-5-pricing/",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-rootonchair/SANA-Video_2.5-nunchaku-lite-int4",
-   "at": "2026-12-30T05:46:14Z",
-   "model": "rootonchair/SANA-Video_2.5-nunchaku-lite-int4",
-   "title": "New text-to-video model listed on Hugging Face: rootonchair/SANA-Video_2.5-nunchaku-lite-int4",
-   "url": "https://huggingface.co/rootonchair/SANA-Video_2.5-nunchaku-lite-int4",
-   "kind": "new-model",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "arxiv-2612.47764v1",
-   "at": "2026-12-30T05:05:05Z",
-   "model": "",
-   "title": "New arXiv paper: Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
-   "url": "http://arxiv.org/abs/2612.47764v1",
-   "kind": "paper",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "hf-rootonchair/SANA-Video_2.5-nunchaku-lite-nvfp4",
-   "at": "2026-12-30T04:54:13Z",
-   "model": "rootonchair/SANA-Video_2.5-nunchaku-lite-nvfp4",
-   "title": "New text-to-video model listed on Hugging Face: rootonchair/SANA-Video_2.5-nunchaku-lite-nvfp4",
-   "url": "https://huggingface.co/rootonchair/SANA-Video_2.5-nunchaku-lite-nvfp4",
-   "kind": "new-model",
    "label": "Unconfirmed",
    "source": "heartbeat"
   }
