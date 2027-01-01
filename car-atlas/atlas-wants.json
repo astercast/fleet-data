@@ -1,6 +1,6 @@
 {
  "format": "atlas-wants/1",
- "generated_at": "2027-01-01T06:39:18Z",
+ "generated_at": "2027-01-01T23:34:13Z",
  "source": {
   "name": "Bring a Trailer",
   "url": "https://bringatrailer.com/auctions/results/"
@@ -19,13 +19,13 @@
   },
   {
    "key": "Chevrolet c10",
-   "sold": 0,
-   "bidTo": 1
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Chevrolet c1500",
-   "sold": 0,
-   "bidTo": 1
+   "sold": 1,
+   "bidTo": 0
   },
   {
    "key": "Dodge ram",
@@ -407,7 +407,7 @@
    "ended": "2026-12-31",
    "noreserve": false,
    "house": "Bring a Trailer",
-   "status": "bid-to",
+   "status": "sold",
    "matched": false,
    "wantsKey": "Chevrolet c1500"
   },
@@ -431,7 +431,7 @@
    "ended": "2026-12-31",
    "noreserve": false,
    "house": "Bring a Trailer",
-   "status": "bid-to",
+   "status": "sold",
    "matched": false,
    "wantsKey": "Chevrolet c10"
   },
