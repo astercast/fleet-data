@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2026-12-31T21:25:19Z",
+ "generated_at": "2027-01-01T06:39:18Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2026-12-31T21:25:19Z",
+ "last_data_change_at": "2027-01-01T06:39:18Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 72,
-   "checked_at": "2026-12-31T21:25:19Z",
-   "last_ok_at": "2026-12-31T21:25:19Z",
+   "items": 36,
+   "checked_at": "2027-01-01T06:39:17Z",
+   "last_ok_at": "2027-01-01T06:39:17Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,19 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12497,
-   "checked_at": "2026-12-31T21:25:19Z",
-   "last_ok_at": "2026-12-31T21:25:19Z",
+   "checked_at": "2027-01-01T06:39:18Z",
+   "last_ok_at": "2027-01-01T06:39:18Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2027-01-01T06:39:18Z",
+   "kind": "sale",
+   "title": "21k-Mile 2016 Chevrolet Corvette Stingray Coupe 3LT",
+   "ref": "https://bringatrailer.com/listing/2016-chevrolet-corvette-stingray-coupe-39/"
+  },
   {
    "at": "2026-12-31T21:25:19Z",
    "kind": "sale",
@@ -384,12 +390,6 @@
    "kind": "sale",
    "title": "40k-Mile 1997 Land Rover Defender 90 NAS",
    "ref": "https://bringatrailer.com/listing/1997-land-rover-defender-90-285/"
-  },
-  {
-   "at": "2026-12-24T01:26:05Z",
-   "kind": "sale",
-   "title": "2001 Land Rover Range Rover 4.6 HSE Autobiography",
-   "ref": "https://bringatrailer.com/listing/2001-land-rover-range-rover-79/"
   }
  ]
 }
