@@ -1,20 +1,20 @@
 {
  "format": "pulse/2",
- "generated_at": "2027-01-02T13:35:35Z",
+ "generated_at": "2027-01-02T20:03:59Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 2,
  "sources_total": 2,
- "last_data_change_at": "2027-01-01T06:39:18Z",
+ "last_data_change_at": "2027-01-02T20:03:59Z",
  "sources": [
   {
    "id": "bat",
    "label": "Bring a Trailer results",
    "url": "https://bringatrailer.com/auctions/results/",
    "ok": true,
-   "items": 36,
-   "checked_at": "2027-01-02T13:35:34Z",
-   "last_ok_at": "2027-01-02T13:35:34Z",
+   "items": 72,
+   "checked_at": "2027-01-02T20:03:58Z",
+   "last_ok_at": "2027-01-02T20:03:58Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,13 +24,67 @@
    "url": "https://vpic.nhtsa.dot.gov/api",
    "ok": true,
    "items": 12497,
-   "checked_at": "2027-01-02T13:35:35Z",
-   "last_ok_at": "2027-01-02T13:35:35Z",
+   "checked_at": "2027-01-02T20:03:59Z",
+   "last_ok_at": "2027-01-02T20:03:59Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "15k-Mile 2011 Porsche 911 GT3 RS",
+   "ref": "https://bringatrailer.com/listing/2011-porsche-911-gt3-rs-50/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "1971 Chevrolet Corvette Coupe 4-Speed",
+   "ref": "https://bringatrailer.com/listing/1971-chevrolet-corvette-coupe-88/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "2,500-Mile 2022 Ford Mustang Shelby GT500 Heritage Edition",
+   "ref": "https://bringatrailer.com/listing/2022-ford-mustang-shelby-gt500-heritage-edition-95/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "2012 Land Rover Range Rover HSE Luxury",
+   "ref": "https://bringatrailer.com/listing/2012-land-rover-range-rover-233/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "14k-Mile 1988 Ferrari Testarossa",
+   "ref": "https://bringatrailer.com/listing/1988-ferrari-testarossa-88/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "2000 Land Rover Discovery II SD",
+   "ref": "https://bringatrailer.com/listing/2000-land-rover-discovery-ii-79/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "2003 Chevrolet Silverado SS Extended Cab",
+   "ref": "https://bringatrailer.com/listing/2003-chevrolet-silverado-ss-25/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "1996 Porsche 911 Carrera Targa 6-Speed",
+   "ref": "https://bringatrailer.com/listing/1996-porsche-911-carrera-targa-67/"
+  },
+  {
+   "at": "2027-01-02T20:03:59Z",
+   "kind": "sale",
+   "title": "1,100-Mile 2008 Pontiac Solstice GXP SCCA T2 Champion Edition 5-Speed",
+   "ref": "https://bringatrailer.com/listing/2008-pontiac-solstice-gxp-26/"
+  },
   {
    "at": "2027-01-01T06:39:18Z",
    "kind": "sale",
@@ -336,60 +390,6 @@
    "kind": "sale",
    "title": "39k-Mile 2019 Porsche Cayenne Turbo",
    "ref": "https://bringatrailer.com/listing/2019-porsche-cayenne-turbo-40/"
-  },
-  {
-   "at": "2026-12-25T01:19:18Z",
-   "kind": "sale",
-   "title": "2026 Porsche Taycan 4S Cross Turismo",
-   "ref": "https://bringatrailer.com/listing/2026-porsche-taycan-4s-cross-turismo/"
-  },
-  {
-   "at": "2026-12-25T01:19:18Z",
-   "kind": "sale",
-   "title": "383-Powered 1957 Chevrolet Corvette",
-   "ref": "https://bringatrailer.com/listing/1957-chevrolet-corvette-193/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "21k-Mile 2015 Bentley Continental GT V8 S Convertible",
-   "ref": "https://bringatrailer.com/listing/2015-bentley-continental-gt-v8-s-convertible-9/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "Canadian-Market 23k-Mile 2011 Porsche 911 Turbo Coupe 6-Speed",
-   "ref": "https://bringatrailer.com/listing/2011-porsche-911-turbo-coupe-31/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "1999 Toyota Land Cruiser UZJ100",
-   "ref": "https://bringatrailer.com/listing/1999-toyota-land-cruiser-159/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "Original-Owner 1987 Porsche 911 Carrera Cabriolet G50",
-   "ref": "https://bringatrailer.com/listing/1987-porsche-911-carrera-cabriolet-162/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "GT500KR-Style, Fuel-Injected 428-Powered 1968 Ford Mustang Convertible 5-Speed",
-   "ref": "https://bringatrailer.com/listing/1968-ford-1968-mustang-convertible-gt500kr-tribute/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "19k-Mile 2009 Jeep Wrangler Unlimited X",
-   "ref": "https://bringatrailer.com/listing/2009-jeep-wrangler-unlimited-20/"
-  },
-  {
-   "at": "2026-12-24T18:44:28Z",
-   "kind": "sale",
-   "title": "40k-Mile 1997 Land Rover Defender 90 NAS",
-   "ref": "https://bringatrailer.com/listing/1997-land-rover-defender-90-285/"
   }
  ]
 }

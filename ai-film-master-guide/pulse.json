@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2027-01-02T13:32:11Z",
+ "generated_at": "2027-01-02T20:00:52Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 5,
  "sources_total": 5,
- "last_data_change_at": "2027-01-02T13:32:11Z",
+ "last_data_change_at": "2027-01-02T20:00:52Z",
  "sources": [
   {
    "id": "arxiv",
@@ -13,8 +13,8 @@
    "url": "http://export.arxiv.org/api/query?search_query=all:%22video+generation%22&start=0&max_results=20&sortBy=submittedDate&sortOrder=descending",
    "ok": true,
    "items": 686,
-   "checked_at": "2027-01-02T13:32:09Z",
-   "last_ok_at": "2027-01-02T13:32:09Z",
+   "checked_at": "2027-01-02T20:00:42Z",
+   "last_ok_at": "2027-01-02T20:00:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://github.com/huggingface/diffusers/releases",
    "ok": true,
    "items": 10,
-   "checked_at": "2027-01-02T13:32:11Z",
-   "last_ok_at": "2027-01-02T13:32:11Z",
+   "checked_at": "2027-01-02T20:00:52Z",
+   "last_ok_at": "2027-01-02T20:00:52Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=lastModified&direction=-1&limit=30",
    "ok": true,
    "items": 30,
-   "checked_at": "2027-01-02T13:32:08Z",
-   "last_ok_at": "2027-01-02T13:32:08Z",
+   "checked_at": "2027-01-02T20:00:41Z",
+   "last_ok_at": "2027-01-02T20:00:41Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,8 +46,8 @@
    "url": "https://hn.algolia.com/api/v1/search?query=AI%20video&tags=story&numericFilters=points%3E%3D50&hitsPerPage=20",
    "ok": true,
    "items": 20,
-   "checked_at": "2027-01-02T13:32:09Z",
-   "last_ok_at": "2027-01-02T13:32:09Z",
+   "checked_at": "2027-01-02T20:00:50Z",
+   "last_ok_at": "2027-01-02T20:00:50Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -57,13 +57,55 @@
    "url": "data/v1/model-checks.json",
    "ok": true,
    "items": 44,
-   "checked_at": "2027-01-02T13:32:08Z",
-   "last_ok_at": "2027-01-02T13:32:08Z",
+   "checked_at": "2027-01-02T20:00:41Z",
+   "last_ok_at": "2027-01-02T20:00:41Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: lopho/LastKV-H3",
+   "ref": "https://huggingface.co/lopho/LastKV-H3"
+  },
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AMAImediacom/LTX-2.5-FP16-MLX-8bit",
+   "ref": "https://huggingface.co/AMAImediacom/LTX-2.5-FP16-MLX-8bit"
+  },
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AMAImediacom/LTX-2.5-MLX-FP16",
+   "ref": "https://huggingface.co/AMAImediacom/LTX-2.5-MLX-FP16"
+  },
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: AtomicChat/MAGI-2-Mini",
+   "ref": "https://huggingface.co/AtomicChat/MAGI-2-Mini"
+  },
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: prostochel097/alphavideo-v2",
+   "ref": "https://huggingface.co/prostochel097/alphavideo-v2"
+  },
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: MATLOWAI/MAGI-2-Audio-Lab",
+   "ref": "https://huggingface.co/MATLOWAI/MAGI-2-Audio-Lab"
+  },
+  {
+   "at": "2027-01-02T20:00:52Z",
+   "kind": "new-model",
+   "title": "New text-to-video model listed on Hugging Face: Anjar9811/MAGI-2",
+   "ref": "https://huggingface.co/Anjar9811/MAGI-2"
+  },
   {
    "at": "2027-01-02T13:32:11Z",
    "kind": "new-model",
@@ -381,48 +423,6 @@
    "kind": "new-model",
    "title": "New text-to-video model listed on Hugging Face: metalteca-tech/Wan2.2-TI2V-5B",
    "ref": "https://huggingface.co/metalteca-tech/Wan2.2-TI2V-5B"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: valentinenzeakor/fly-Video",
-   "ref": "https://huggingface.co/valentinenzeakor/fly-Video"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: EthanAILab1122/MAGI-2-Mixed-W4A8-Pro",
-   "ref": "https://huggingface.co/EthanAILab1122/MAGI-2-Mixed-W4A8-Pro"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: Gaze-tovich-377/DanichAI60",
-   "ref": "https://huggingface.co/Gaze-tovich-377/DanichAI60"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: luxfi/zen-director",
-   "ref": "https://huggingface.co/luxfi/zen-director"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: eladerez/krea-realtime-text-d1",
-   "ref": "https://huggingface.co/eladerez/krea-realtime-text-d1"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: cortex-ai-nova/MAGI-2",
-   "ref": "https://huggingface.co/cortex-ai-nova/MAGI-2"
-  },
-  {
-   "at": "2027-01-01T17:20:41Z",
-   "kind": "new-model",
-   "title": "New text-to-video model listed on Hugging Face: rootonchair/MAGI-2-preview-nunchaku-lite-int4",
-   "ref": "https://huggingface.co/rootonchair/MAGI-2-preview-nunchaku-lite-int4"
   }
  ]
 }
