@@ -1,7 +1,17 @@
 {
  "format": "wire/1",
- "generated_at": "2027-01-02T05:56:08Z",
+ "generated_at": "2027-01-02T13:32:11Z",
  "items": [
+  {
+   "id": "hf-Aazeus/Spark-H3",
+   "at": "2027-01-02T12:46:15Z",
+   "model": "Aazeus/Spark-H3",
+   "title": "New text-to-video model listed on Hugging Face: Aazeus/Spark-H3",
+   "url": "https://huggingface.co/Aazeus/Spark-H3",
+   "kind": "new-model",
+   "label": "Unconfirmed",
+   "source": "heartbeat"
+  },
   {
    "id": "check-Runway Act-Two-2027-01-02",
    "at": "2027-01-02T05:56:00+00:00",
@@ -1488,16 +1498,6 @@
    "model": "Vidu Q4 Preview",
    "title": "Vidu Q4 Preview: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
    "url": "https://www.vidu.com/pricing",
-   "kind": "price-signal",
-   "label": "Unconfirmed",
-   "source": "heartbeat"
-  },
-  {
-   "id": "check-Runway Gen-4.5-2026-12-31",
-   "at": "2026-12-31T06:02:17+00:00",
-   "model": "Runway Gen-4.5",
-   "title": "Runway Gen-4.5: source pages changed - price-shaped text spotted, queued for human review; this job never edits prices",
-   "url": "https://www.techtimes.com/articles/326994/20260908/runway-ai-hits-200m-arr-enterprise-video-adoption-triples-existing-spend.htm",
    "kind": "price-signal",
    "label": "Unconfirmed",
    "source": "heartbeat"
