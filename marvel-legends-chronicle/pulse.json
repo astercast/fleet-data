@@ -1,11 +1,11 @@
 {
  "format": "pulse/2",
- "generated_at": "2027-01-01T13:10:09Z",
+ "generated_at": "2027-01-02T11:44:45Z",
  "stale_after_h": 26,
  "healthy": true,
  "sources_ok": 4,
  "sources_total": 4,
- "last_data_change_at": "2026-12-29T13:01:56Z",
+ "last_data_change_at": "2027-01-02T11:44:45Z",
  "sources": [
   {
    "id": "cmdstore",
@@ -13,8 +13,8 @@
    "url": "https://cmdstore.com/products.json?limit=250",
    "ok": true,
    "items": 53,
-   "checked_at": "2027-01-01T13:10:03Z",
-   "last_ok_at": "2027-01-01T13:10:03Z",
+   "checked_at": "2027-01-02T11:44:42Z",
+   "last_ok_at": "2027-01-02T11:44:42Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -24,8 +24,8 @@
    "url": "https://news.google.com/rss/search?q=%22Marvel+Legends%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "items": 100,
-   "checked_at": "2027-01-01T13:10:09Z",
-   "last_ok_at": "2027-01-01T13:10:09Z",
+   "checked_at": "2027-01-02T11:44:45Z",
+   "last_ok_at": "2027-01-02T11:44:45Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -35,8 +35,8 @@
    "url": null,
    "ok": true,
    "items": 28,
-   "checked_at": "2027-01-01T13:10:09Z",
-   "last_ok_at": "2027-01-01T13:10:09Z",
+   "checked_at": "2027-01-02T11:44:45Z",
+   "last_ok_at": "2027-01-02T11:44:45Z",
    "error": null,
    "fails_in_a_row": 0
   },
@@ -46,13 +46,19 @@
    "url": "https://toyarena.com/products.json?limit=250",
    "ok": true,
    "items": 56,
-   "checked_at": "2027-01-01T13:10:08Z",
-   "last_ok_at": "2027-01-01T13:10:08Z",
+   "checked_at": "2027-01-02T11:44:45Z",
+   "last_ok_at": "2027-01-02T11:44:45Z",
    "error": null,
    "fails_in_a_row": 0
   }
  ],
  "changes": [
+  {
+   "at": "2027-01-02T11:44:45Z",
+   "kind": "story",
+   "title": "Petition update · Happy New Year, everyone! Please help out and share our link! - Change.org",
+   "ref": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnhHNWtuVE84cmxFOFY5V2N2bE9pUFBYZ080M1h1bm5ocU5US241cmRUQTJpZmdyWGo5cWNDT0F1eDRBLWpWdl8tT1BzS2FJNHViaGdhRzZlUC1JRUM2Vm1aRVFJNnlKcEUtbjdEcTNGcUNoNDVham5FTV9HTVY0WFdqNnRULUFrVXBpMDJIdm1mN0lNcHA2aFZmTURiTEdoR2s4?oc=5"
+  },
   {
    "at": "2026-12-29T13:01:56Z",
    "kind": "story",
@@ -406,12 +412,6 @@
    "kind": "story",
    "title": "Hasbro Brings Feral Fury to Marvel Legends with X-Men '97 Sabretooth - Bleeding Cool News",
    "ref": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejJxZmVTNXhOMVEwdnFnVzFxSFh4MkFkR2tUbTZiWmFUc1BFMm5qSGFJMUtJY1EzQnF1ODdUNzh2ZGpFbWcwb29iRlBkSW1CT19IWlgybzNiZXE3aGpwME1SYlk1ZHdpdWNkWThjNVMtUWl4T2xJenMxbVVMLU80QVBfNmpSdThfdnhuajMzTFBVMW55VEVCUVFkbzN1cElvM3J1WTZpWURXdw?oc=5"
-  },
-  {
-   "at": "2026-12-10T20:09:34Z",
-   "kind": "story",
-   "title": "Hasbro Reveals New Marvel Legends Series Figures Inspired by The Spider-Man Universe - Future of the Force",
-   "ref": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWFc1cGlicVZGQy1TRTVUYTh3Y2VRNlRuYmx4dWl0U1ltd0JQTDdwdUh6TDBHYzFiMldiVS0yTUotOGlLTnZSaWlTUDlRWHpZaXdXSzFDNXAtOG5QdWxvdXVjWl9FdURKNFFfaHpfSGlpQWVIci1PZ2FQMmhiZ3FwZURrY3dlcXhJZ0xlN0NOc2kyWlVWY1JyU25EcWZ0Y0EwdC1TNGFpYklIY3BmWGNFb21DVjBPMWRHWmlBSThIUk5NekJpSEU00gHMAUFVX3lxTE0tQXBfcnR0UGdjczc1dmdIblB6WUk2UUhUZV81MUhyUkpWOTZIWUt5TmJSNENPRnFzWGRUT016QWF5Z3dwNGRBaXc4OG44XzRadDlyZmpsRlB1UllUc3NwazlqNjFYVGpNTm5GQjQ3ZlNsdmtxaUxxRk9PSE4xOEFnQThfQTJ2azJHcEFyOUp6M0k1SmZsMFNPMTNlVjFYT0c5REpIamtNZnQybTAyQjl3WmU2enZVbUFUejlVNldSdzhIM0JlZTZNNTZhQg?oc=5"
   }
  ]
 }
